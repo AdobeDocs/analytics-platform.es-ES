@@ -30,12 +30,12 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: b8df7948f34976921078790fe74b57bf4489173b
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1179'
 ht-degree: 1%
 ---
-# Perspectivas de conversación
+# Información de conversación
 
 {{release-limited-testing}}
 
@@ -59,6 +59,11 @@ Con Perspectivas de conversación puede comprender lo siguiente:
 * Cómo afectan las conversaciones a los KPI.
 
 Puede determinar el rendimiento de sus agentes frente a las directivas, la adherencia de los agentes a las directrices de marca y si los resultados justifican el coste de funcionamiento de los agentes.
+
+>[!IMPORTANT]
+>
+>Usted es responsable de garantizar que los datos de conversación que proporcione a Adobe cumplan con sus obligaciones de privacidad y protección de datos aplicables, incluida la eliminación o el envío de información de identificación personal (PII) cuando sea necesario. Adobe no analiza los datos de conversación en busca de PII u otra información confidencial y no sanea, redacta ni elimina automáticamente dicha información de los datos que proporcione.
+
 
 
 ## Conceptos
@@ -176,7 +181,7 @@ Conversation Insights se basa en tres funcionalidades principales:
 * **Extracción de señales y fusión de conversaciones**: transforma las respuestas y mensajes no estructurados (también conocidos como giros) en puntos de datos que se pueden registrar, como intención y opinión. Para que los usuarios puedan informar sobre esos puntos de datos a escala.
 * **Creación de informes**: para determinar la eficacia y el retorno de la inversión de un agente, analice las conversaciones a escala en el contexto del recorrido del cliente.
 
-A continuación se describe el proceso general de recopilación de datos, extracción de señales y fusión de conversaciones.
+El proceso general de recopilación de datos, extracción de señales y fusión de conversaciones se describe en la siguiente sección.
 
 ![Ilustración de cómo funciona Conversation Insights](assets/conversation-insights.png){zoomable="yes"}
 
