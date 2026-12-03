@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ Se han realizado las siguientes actualizaciones en la documentación de Customer
 
 | Función | Descripción |
 |---|---|
+| **Diciembre de 2026** | |
+| Protecciones para filas por conexión por año | Se ha actualizado la [protección para filas por conexión por año](/help/technotes/guardrails.md#data-transfer-limits) con límites más altos para algunos centros de datos. |
 | **Noviembre de 2026** | |
 | Use el colaborador al actualizar a Customer Journey Analytics | Se ha actualizado [Actualizar de Adobe Analytics a Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) con vínculos a nuevas funciones de Adobe CX Enterprise Coworker, como la generación de pasos de actualización y la validación de datos. |
 | Ámbito de deduplicación de métricas | Se eliminó la precaución que se aplicaba cuando el ámbito de deduplicación de una métrica [se establecía en Persona](/help/data-views/component-settings/metric-deduplication.md), que indicaba que la métrica se había evaluado en meses de calendario completos. Para una métrica con un ámbito de anulación de duplicación establecido en Persona, la anulación de duplicación ahora se aplica solo dentro de la ventana de informes seleccionada. |
