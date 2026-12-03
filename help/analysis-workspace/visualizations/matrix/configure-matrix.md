@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
 workflow-type: tm+mt
 source-wordcount: '1323'
-ht-degree: 4%
+ht-degree: 13%
 ---
 
 # Configuración de una visualización de matriz
@@ -81,8 +81,8 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
->title="Recuento de superposiciones frente a intensidad de la correlación"
->abstract="<p>**Recuento de superposiciones** es el valor de la métrica seleccionada en la que se superponen un elemento de dimensión de fila y un elemento de dimensión de columna.</p><p>**Intensidad de correlación** es una correlación lineal, de -1 a +1, de cómo se mueve la métrica de los dos elementos de dimensión juntos a lo largo del tiempo. Un valor de +1 significa que suben y bajan juntos, 0 significa que no hay relación y -1 significa que se mueven en direcciones opuestas. La intensidad de la correlación se calcula separadamente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
+>title="Recuento de superposición frente a intensidad de correlación"
+>abstract="<p>El **recuento de superposición** es el valor de la métrica seleccionada en la que se superponen un elemento de dimensión de fila y un elemento de dimensión de columna.</p><p>La **intensidad de correlación** es una correlación lineal, comprendida entre -1 y +1, que indica en qué medida la métrica de los dos elementos dimensionales evoluciona de forma paralela a lo largo del tiempo. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -94,7 +94,7 @@ Puede alternar la visualización de la matriz para mostrar el recuento de superp
 
    * [!UICONTROL **Recuento de superposición**]: muestra cuánta superposición existe para cada elemento de dimensión de fila con cada elemento de dimensión de columna. Cada celda muestra el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) en los que se producen ambos elementos de dimensión.
 
-   * [!UICONTROL **Intensidad de correlación**]: muestra la proximidad entre la métrica seleccionada para cada elemento de dimensión de fila y cada elemento de dimensión de columna en el intervalo de fechas del panel, como una correlación lineal entre -1 y +1. Un valor de +1 significa que los dos elementos de dimensión siempre suben y bajan juntos, 0 significa que no hay relación y -1 significa que siempre se mueven en direcciones opuestas. La intensidad de la correlación se calcula separadamente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida. La correlación se calcula con la granularidad de tiempo que se muestra en la configuración [!UICONTROL **Granularidad de correlación**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+   * [!UICONTROL **Intensidad de correlación**]: muestra la proximidad entre la métrica seleccionada para cada elemento de dimensión de fila y cada elemento de dimensión de columna en el intervalo de fechas del panel, como una correlación lineal entre -1 y +1. Un valor de +1 significa que los dos elementos de dimensión siempre suben y bajan juntos, 0 significa que no hay relación y -1 significa que siempre se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida. La correlación se calcula con la granularidad de tiempo que se muestra en la configuración [!UICONTROL **Granularidad de correlación**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
    Una leyenda en la esquina superior derecha de la visualización Matriz muestra la escala de colores de la vista actual: de menor a mayor para el recuento de superposición o de negativo (-1) a positivo (+1) para la intensidad de la correlación.
 
@@ -154,7 +154,7 @@ Para ver la superposición en una visualización Venn:
 
 1. En una visualización de matriz, haga clic con el botón derecho en la celda cuya superposición desee ver.
 
-1. Seleccione [!UICONTROL **Mostrar en Venn**].
+1. Select [!UICONTROL **Mostrar en Venn**].
 
    Se agrega una visualización Venn al panel. Un círculo representa el elemento de dimensión de fila y el otro círculo representa el elemento de dimensión de columna. La visualización Venn utiliza la misma métrica que la visualización Matriz. <!-- SME CHECK: Where is the Venn visualization added? Are segments created for each dimension item, and do they use the Matrix container? Is the option available for diagonal cells and in the Correlation strength view? -->
 
