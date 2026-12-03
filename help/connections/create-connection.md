@@ -560,7 +560,7 @@ Puede añadir uno o varios conjuntos de datos de Experience Platform al crear o 
 
    | Columna | Descripción |
    |---|---|
-   | **[!UICONTROL Conjunto de datos]** | Nombre del conjunto de datos. Seleccione el nombre para dirigirle al conjunto de datos en Experience Platform. Seleccione ![InfoOutline](/help/assets/icons/InfoOutline.svg) para mostrar una ventana emergente con más detalles para el conjunto de datos. Puede seleccionar **[!UICONTROL Editar en Platform]** para editar el conjunto de datos directamente en Experience Platform. |
+   | **[!UICONTROL Conjunto de datos]** | Nombre del conjunto de datos. Seleccione el nombre para dirigirle al conjunto de datos en Experience Platform. Select ![InfoOutline](/help/assets/icons/InfoOutline.svg) para mostrar una ventana emergente con más detalles para el conjunto de datos. Puede seleccionar **[!UICONTROL Editar en Platform]** para editar el conjunto de datos directamente en Experience Platform. |
    | **[!UICONTROL Tipo de conjunto de datos]** | El tipo de conjunto de datos: [Evento](#event-dataset), [Perfil](#profile-dataset), [Búsqueda](#lookup-dataset), [Resumen](#summary-dataset), [Ad hoc](#ad-hoc-dataset) o [Relacional](#relational-dataset). |
    | **[!UICONTROL Número de registros]** | El total de registros del mes anterior para el conjunto de datos en Experience Platform. |
    | **[!UICONTROL Esquema]** | El esquema del conjunto de datos. Seleccione el nombre para dirigirle al esquema en Experience Platform. |
@@ -593,11 +593,11 @@ Puede añadir uno o varios conjuntos de datos de Experience Platform al crear o 
    * Para mostrar áreas de nombres para cada una de las columnas de la tabla, habilite **[!UICONTROL Mostrar área de nombres de columna]**.
    * Para buscar en los datos de ejemplo, use ![Buscar](/help/assets/icons/Search.svg).
    * Para configurar qué columnas mostrar, seleccione ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). <br/>En el diálogo **[!UICONTROL Personalizar tabla]**:
-     1. Seleccione las columnas que desea mostrar en la tabla.
-     1. Seleccione **[!UICONTROL Aplicar]** para aplicar la selección o **[!UICONTROL Cancelar]** para cancelar la selección.
+     1. Select muestra las columnas que desea mostrar en la tabla.
+     1. Select **[!UICONTROL Aplicar]** para aplicar la selección o **[!UICONTROL Cancelar]** para cancelar la selección.
    * Para mostrar los datos de las columnas que contienen datos de objetos o matrices, seleccione **[!UICONTROL Valores]**.
 
-   El panel **[!UICONTROL Información del conjunto de datos]** muestra detalles sobre el conjunto de datos. Seleccione el valor de **[!UICONTROL Esquema]** o **[!UICONTROL Conjunto de datos]** para abrir la interfaz correspondiente en Experience Platform en una nueva pestaña del explorador.
+   El panel **[!UICONTROL Información del conjunto de datos]** muestra detalles sobre el conjunto de datos. Select cambió el valor de **[!UICONTROL Esquema]** o **[!UICONTROL Conjunto de datos]** para abrir la interfaz relevante en Experience Platform en una nueva pestaña del explorador.
 
    * Para quitar un conjunto de datos de la conexión, seleccione ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
    * Para retroceder, seleccione **[!UICONTROL Atrás]**.
@@ -656,8 +656,8 @@ Para editar un conjunto de datos que ya está configurado para una conexión, en
 
 #### Para conexiones basadas en personas
 
-1. Seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar conexión]**.
-1. Seleccione ![Más](/help/assets/icons/More.svg) para el conjunto de datos enumerado en la tabla de conjuntos de datos que desea editar.
+1. Select ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar conexión]**.
+1. Select ![Más](/help/assets/icons/More.svg) para el conjunto de datos enumerado en la tabla de conjuntos de datos que desea editar.
 1. Seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar conjunto de datos]**.
 
 1. En ❶ **[!UICONTROL Configuración del conjunto de datos]**, configure [Configuración del conjunto de datos](#dataset-settings) en el cuadro de diálogo **[!UICONTROL Editar conjunto de datos: _Nombre del conjunto de datos_]**.
@@ -685,11 +685,11 @@ Para editar un conjunto de datos que ya está configurado para una conexión, en
    * Para mostrar áreas de nombres para cada una de las columnas de la tabla, habilite **[!UICONTROL Mostrar área de nombres de columna]**.
    * Para buscar en los datos de ejemplo, use ![Buscar](/help/assets/icons/Search.svg).
    * Para configurar qué columnas mostrar, seleccione ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). <br/>En el diálogo **[!UICONTROL Personalizar tabla]**:
-     1. Seleccione las columnas que desea mostrar en la tabla.
-     1. Seleccione **[!UICONTROL Aplicar]** para aplicar la selección o **[!UICONTROL Cancelar]** para cancelar la selección.
+     1. Select muestra las columnas que desea mostrar en la tabla.
+     1. Select **[!UICONTROL Aplicar]** para aplicar la selección o **[!UICONTROL Cancelar]** para cancelar la selección.
    * Para mostrar los datos de las columnas que contienen datos de objetos o matrices, seleccione **[!UICONTROL Valores]**.
 
-   El panel **[!UICONTROL Información del conjunto de datos]** muestra detalles sobre el conjunto de datos. Seleccione el valor de **[!UICONTROL Esquema]** o **[!UICONTROL Conjunto de datos]** para abrir la interfaz correspondiente en Experience Platform en una nueva pestaña del explorador.
+   El panel **[!UICONTROL Información del conjunto de datos]** muestra detalles sobre el conjunto de datos. Select cambió el valor de **[!UICONTROL Esquema]** o **[!UICONTROL Conjunto de datos]** para abrir la interfaz relevante en Experience Platform en una nueva pestaña del explorador.
 
    * Para quitar un conjunto de datos de la conexión, seleccione ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
    * Para retroceder, seleccione **[!UICONTROL Atrás]**.
@@ -700,8 +700,8 @@ Para editar un conjunto de datos que ya está configurado para una conexión, en
 
 #### Para conexiones basadas en cuentas
 
-1. Seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar conexión]**.
-1. Seleccione ![Más](/help/assets/icons/More.svg) para el conjunto de datos enumerado en la tabla de conjuntos de datos que desea editar.
+1. Select ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar conexión]**.
+1. Select ![Más](/help/assets/icons/More.svg) para el conjunto de datos enumerado en la tabla de conjuntos de datos que desea editar.
 1. Seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar conjunto de datos]**.
 
 1. Realice la [configuración del conjunto de datos](#dataset-settings) en el cuadro de diálogo **[!UICONTROL Editar conjunto de datos: _Nombre del conjunto de datos_]**.
@@ -761,7 +761,7 @@ Para un conjunto de datos de evento en una conexión basada en personas, puede e
 | Configuración | Descripción |
 | --- | --- |
 | **[!UICONTROL ID de la persona]** | Seleccione un ID de persona en el menú desplegable de identidades disponibles. Estas identidades se definieron en el esquema del conjunto de datos en Experience Platform. Consulte [Usar mapa de identidad como ID de persona](#use-identity-map-as-a-person-id) para obtener información sobre cómo usar el mapa de identidad como un ID de persona.<p>Si no hay ningún ID de persona para elegir, significa que no se ha definido ningún ID de persona en el esquema. Consulte [Definición de campos de identidad en la IU](https://experienceleague.adobe.com/es/docs/experience-platform/xdm/ui/fields/identity) para obtener más información. <p>El valor del ID de persona seleccionado se considera que distingue entre mayúsculas y minúsculas. Por ejemplo, `abc123` y `ABC123` son dos valores diferentes.<p>Si un registro no contiene un valor para la identidad que ha seleccionado como el ID de persona para el conjunto de datos de evento, se omitirá el registro. |
-| **[!UICONTROL Habilitar vinculación de identidad]** | Seleccione esta opción para [habilitar la vinculación de identidad](/help/stitching/overview.md) para este conjunto de datos de evento. |
+| **[!UICONTROL Habilitar vinculación de identidad]** | Select para [habilitar la vinculación de identidad](/help/stitching/overview.md) para este conjunto de datos de evento. |
 | **[!UICONTROL Marca de tiempo]** | Este valor se establece automáticamente en el campo de marca de tiempo predeterminado a partir de los esquemas basados en eventos de Experience Platform. |
 | **[!UICONTROL Tipo de fuente de datos]** | Seleccione un tipo de fuente de datos. Los tipos de fuentes de datos incluyen los siguientes: <ul><li>[!UICONTROL Datos web]</li><li>[!UICONTROL Datos de aplicación móvil]</li><li>[!UICONTROL Datos POS]</li><li>[!UICONTROL Datos CRM]</li><li>[!UICONTROL Datos de las encuestas]</li><li>[!UICONTROL Datos de centro de llamadas]</li><li>[!UICONTROL Datos del producto]</li><li> [!UICONTROL Datos de cuentas]</li><li> [!UICONTROL Datos de transacción]</li><li>[!UICONTROL Datos de comentarios del cliente]</li><li> [!UICONTROL Otro]</li></ul>Este campo se utiliza para estudiar los tipos de fuentes de datos que se utilizan. |
 | **[!UICONTROL Descripción de la fuente de datos]** | Una descripción de la fuente de datos cuando haya seleccionado Otros como tipo de fuente de datos. |
@@ -777,7 +777,7 @@ Para un conjunto de datos de evento en una conexión basada en cuentas, puede es
 
 | Configuración | Descripción |
 | --- | --- |
-| **[!UICONTROL ID de cuenta global]** | Aplicable cuando se ha añadido una cuenta global como contenedor a la conexión.<br/>Seleccione un ID de cuenta global (el identificador único de una cuenta) de los campos de identidad no personal o no personal disponibles definidos en el esquema del conjunto de datos en Experience Platform. Los valores contenidos se utilizan como identificadores de cuenta únicos a nivel de fila, siempre que la información del ID de cuenta relacionado no esté disponible en el conjunto de datos de persona a cuenta.  <p>Si un registro no contiene un valor para la identidad que ha seleccionado como ID de cuenta para el conjunto de datos de evento, se omitirá el registro. |
+| **[!UICONTROL ID de cuenta global]** | Aplicable cuando se ha añadido una cuenta global como contenedor a la conexión.<br/>Select usa un identificador de cuenta global (el identificador único de una cuenta) de los campos de identidad no personal o no personal disponibles definidos en el esquema del conjunto de datos en Experience Platform. Los valores contenidos se utilizan como identificadores de cuenta únicos a nivel de fila, siempre que la información del ID de cuenta relacionado no esté disponible en el conjunto de datos de persona a cuenta.  <p>Si un registro no contiene un valor para la identidad que ha seleccionado como ID de cuenta para el conjunto de datos de evento, se omitirá el registro. |
 | **[!UICONTROL ID de cuenta]** | Seleccione un ID de cuenta (el identificador único de una cuenta) entre las identidades disponibles definidas en el esquema del conjunto de datos de Experience Platform. Aplicable cuando no ha añadido una cuenta global como contenedor a su conexión. |
 | **[!UICONTROL ID de oportunidad]** | Seleccione un ID de oportunidad (el identificador único de una oportunidad) entre las identidades disponibles definidas en el esquema del conjunto de datos de Experience Platform. |
 | **[!UICONTROL ID del grupo de compras]** | Seleccione un ID del grupo de compras (el identificador único de un grupo de compras) entre las identidades disponibles definidas en el esquema del conjunto de datos de Experience Platform. |
@@ -1017,5 +1017,5 @@ Este cálculo debe realizarse para todos los conjuntos de datos de la conexión.
 >[!MORELIKETHIS]
 >
 >* [Información general sobre la ingesta de datos](/help/data-ingestion/data-ingestion.md)
->* Blog: [Cómo aprovechar los conjuntos de datos de evento, búsqueda y perfil en Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?profile.language=es&lang=es)
+>* Blog: [Cómo aprovechar los conjuntos de datos de evento, búsqueda y perfil en Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=es)
 
