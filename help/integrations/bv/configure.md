@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # Configuración de la integración entrante
@@ -126,15 +126,15 @@ Para habilitar el origen:
 1. En Experience Platform, seleccione la zona protegida en la que desea el conjunto de datos. Un sitio se puede asignar solo una vez, por lo que asegúrese de que esta zona protegida sea la que desee.
 1. Vaya a **[!UICONTROL Sources]**, luego a **[!UICONTROL Catalog]** y después a las aplicaciones de Adobe. En la tarjeta **[!UICONTROL Adobe Brand Visibility]**, selecciona **[!UICONTROL Configurar]** la primera vez. Después, la tarjeta muestra **[!UICONTROL Agregar datos]**.
 
-   ![Seleccionar Visibilidad de la marca de orígenes](assets/aep-sources-select-bv.png)
+   ![Visibilidad de la marca de Select de orígenes](assets/aep-sources-select-bv.png)
 
-1. Seleccione **[!UICONTROL Agregar datos]**.
+1. Select **[!UICONTROL Agregar datos]**.
 
    ![Agregar datos al origen de Visibilidad de la marca](assets/aep-sources-bv-add-data.png)
 
-1. En el paso ➊ **[!UICONTROL Seleccionar datos]**:
+1. En el paso ➊ **[!UICONTROL datos de Select]**:
 
-   1. Seleccione el sitio de la tabla **[!UICONTROL Nombre del sitio]**. Una vez que un sitio se asigna a un flujo de datos, no se puede volver a seleccionar en ese sitio o en cualquier otro entorno limitado.
+   1. Select el sitio desde la tabla **[!UICONTROL Nombre del sitio]**. Una vez que un sitio se asigna a un flujo de datos, no se puede volver a seleccionar en ese sitio o en cualquier otro entorno limitado.
 
       ![Paso 1 de la configuración del origen de Visibilidad de la marca](assets/bv-source-step-1.png)
 
@@ -182,7 +182,7 @@ Utilice el siguiente procedimiento para verificar la integración entrante:
 
    Después de crear el flujo de datos:
    1. Inicie sesión en **[!UICONTROL Experience Platform]**.
-   1. Seleccione la zona protegida en la que ha creado el flujo de datos.
+   1. Select utiliza la zona protegida en la que ha creado el flujo de datos.
    1. Busque el conjunto de datos de su sitio de Visibilidad de la marca en **[!UICONTROL Conjuntos de datos]**.
    1. Confirme que el conjunto de datos está asociado con el sitio de Visibilidad de la marca esperado.
    1. Registre el **[!UICONTROL ID del conjunto de datos]** y el **[!UICONTROL esquema]** vinculado.
@@ -210,7 +210,7 @@ Utilice el siguiente procedimiento para verificar la integración entrante:
    Una vez que el conjunto de datos forme parte de la Conexión:
    1. Inicie sesión en Customer Journey Analytics.
    1. [Cree una nueva vista de datos o edite la vista de datos](/help/data-views/create-dataview.md) asociada con el caso de uso de creación de informes deseado.
-   1. Seleccione la conexión que contiene el conjunto de datos de Visibilidad de la marca administrado.
+   1. Select utiliza la conexión que contiene el conjunto de datos de Visibilidad de la marca administrado.
    1. Añada los campos de esquema requeridos como dimensiones o métricas.
    1. Incluya los campos necesarios para el análisis planificado, como:
       * **[!UICONTROL Tipo de bot de CDN]**
@@ -307,3 +307,8 @@ La integración entrante está lista para la configuración de Customer Journey 
 * Ha agregado el conjunto de datos a la conexión de CJA deseada.
 * Ha configurado los componentes relevantes de la vista de datos de CJA.
 
+>[!MORELIKETHIS]
+>
+>* [Conector de origen de Adobe Brand Visibility](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Conectar Adobe Brand Visibility a Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
