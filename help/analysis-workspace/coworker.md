@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 88e67c92fc170b340149c9ab73ad5eea2122da2b
+source-git-commit: 2a6805aeba3616c6567aa642dcb4b7e1a92baaa5
 workflow-type: tm+mt
-source-wordcount: '1960'
-ht-degree: 1%
+source-wordcount: '1936'
+ht-degree: 0%
 ---
 # Uso de la experiencia del producto para compañeros de trabajo
 
->[!AVAILABILITY]
+>[!NOTE]
 >
->La funcionalidad descrita en esta sección se encuentra en la fase prueba limitada de la versión y es posible que no esté disponible aún en su entorno. Además, el colaborador utiliza IA generativa, que puede producir resultados inexactos o inesperados. Revise las respuestas de los compañeros y los cambios que realice en su proyecto antes de actuar en consecuencia o compartir el proyecto.
+>Los compañeros de trabajo utilizan IA generativa, que puede producir resultados inexactos o inesperados. Revise las respuestas de los compañeros y los cambios que realice en su proyecto antes de actuar en consecuencia o compartir el proyecto.
 
 La experiencia del producto para compañeros de trabajo está disponible en un panel de chat a la derecha de Analysis Workspace. El colaborador utiliza el proyecto abierto como contexto, por lo que puede preguntar sobre su análisis o hacer que el colaborador cree el proyecto sin necesidad de explicar qué contiene.
 
@@ -48,13 +48,13 @@ La experiencia del producto para compañeros de trabajo está disponible en un p
 <!--
 FOLLOW-UP: Coworker permissions are still being finalized. The Coworker permission name below is a placeholder. Confirm the name, category, and Admin Console steps with the SME.
 
-* **Permissions**: In the [!UICONTROL Adobe Admin Console], the [!UICONTROL Reporting Tools] **[!UICONTROL Coworker]** permission determines access to Coworker. A [product profile administrator](https://helpx.adobe.com/es/enterprise/using/manage-product-profiles.html) must add this permission to your product profile. For more information, see [Access control](/help/technotes/access-control.md#access-control).
+* **Permissions**: In the [!UICONTROL Adobe Admin Console], the [!UICONTROL Reporting Tools] **[!UICONTROL Coworker]** permission determines access to Coworker. A [product profile administrator](https://helpx.adobe.com/enterprise/using/manage-product-profiles.html) must add this permission to your product profile. For more information, see [Access control](/help/technotes/access-control.md#access-control).
 
 -->
 
 ### Elija entre el colaborador en Workspace y la aplicación del colaborador
 
-La experiencia del producto para colaboradores tiene muchas de las mismas capacidades que la [aplicación de CX Enterprise Coworker](https://experienceleague.adobe.com/es/docs/coworker/content/chat/use-cases/data-insights/analytics-chat), incluidas las habilidades a las que tiene acceso. Sin embargo, existen diferencias importantes que determinan cuándo se puede utilizar una sobre la otra:
+La experiencia del producto para colaboradores tiene muchas de las mismas capacidades que la [aplicación de CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/analytics-chat), incluidas las habilidades a las que tiene acceso. Sin embargo, existen diferencias importantes que determinan cuándo se puede utilizar una sobre la otra:
 
 | | Experiencia del producto para compañeros de trabajo | Aplicación de compañeros |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ Cuando le pide a un compañero que cree o edite algo en el proyecto, el compañe
 
 1. En Customer Journey Analytics, abra un proyecto existente de Workspace o cree un nuevo proyecto.
 
-1. Seleccione el icono **Coworker** ![Pregunte a Coworker](/help/assets/icons/coworker.svg) en la esquina superior derecha del encabezado para abrir el panel de chat de Coworker.
+1. Icono de **Coworker** en Select ![Pregunta a Coworker](/help/assets/icons/coworker.svg) en la esquina superior derecha del encabezado para abrir el panel de chat de Coworker.
 
 1. En el panel de chat, describa lo que quiere que haga su compañero.
 
@@ -153,7 +153,7 @@ Cuando hace preguntas sobre un proyecto, el colaborador responde en el panel de 
 
 1. En Customer Journey Analytics, abra un proyecto existente de Workspace o cree un nuevo proyecto.
 
-1. Seleccione el icono **Coworker** ![Pregunte a Coworker](/help/assets/icons/coworker.svg) en la esquina superior derecha del encabezado para abrir el panel de chat de Coworker.
+1. Icono de **Coworker** en Select ![Pregunta a Coworker](/help/assets/icons/coworker.svg) en la esquina superior derecha del encabezado para abrir el panel de chat de Coworker.
 
 1. En el panel de chat, describa lo que quiere que haga su compañero.
 
