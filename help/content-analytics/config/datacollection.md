@@ -25,17 +25,23 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d9715c3da9893e1c47b702acb4daef5e666bedd7
+source-git-commit: d46b652e5cc3179fe9d76e67a7abe8e38bbe008d
 workflow-type: tm+mt
-source-wordcount: 1093
-ht-degree: 52%
-
+source-wordcount: '1297'
+ht-degree: 36%
 ---
-
 
 # Recopilación de datos de Content Analytics
 
-Este artículo explica en detalle cómo Content Analytics recopila datos
+Este artículo explica en detalle cómo Content Analytics recopila datos.
+
+>[!IMPORTANT]
+>
+>Cuando configure e implemente Adobe Content Analytics y empiece a recopilar datos de análisis de contenido de forma eficaz, asegúrese de que su configuración no envíe datos personales a Content Analytics.
+>También debe asegurarse de que los datos personales confidenciales no se recopilen, procesen ni almacenen a través de Content Analytics.
+>Para asegurarse de que la información recopilada es adecuada para Content Analytics y cumple con los requisitos de privacidad de su organización, revise la configuración antes de habilitar la recopilación de datos.
+>
+
 
 ## Definiciones
 
@@ -64,10 +70,27 @@ La biblioteca Content Analytics recopila datos cuando:
 * La URL de la página y la URL del recurso están configuradas en la [extensión web de Content Analytics](https://experienceleague.adobe.com/es/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"}, que forma parte de la biblioteca de etiquetas incluida.
 * La dirección URL del recurso, la ubicación del recurso o la ubicación de la experiencia no se excluyen en la [extensión móvil de Content Analytics](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/).
 
+### Experiencias
+
+Content Analytics incluye la versión pública de una página, que es el resultado de su dirección URL.
+
+Si la personalización o el contenido dinámico se implementan mediante parámetros en la configuración de URL relevante (por ejemplo, parámetros de consulta), se capturan todas las diferentes experiencias que resultan de esa personalización o contenido dinámico.
+
+No se capturan las experiencias que resultan de la personalización o el contenido dinámico basado en perfiles, cookies o cambios del DOM.
+
+
+### Recursos
+
+Assets se basa en las direcciones URL de los recursos que se encuentran en HTML cuando se visualiza una página.
+
+Assets cuya dirección URL aparece en el HTML de una página se busca y se cuenta en cada visita. Por lo tanto, las imágenes que aparecen en una versión de una página pero no en otra página debido a la personalización o al contenido dinámico se siguen viendo, destacando y contando.
+
+
+
 
 ## Evento de Content Analytics
 
-Esta sección detalla los eventos específicos de Content Analytics web. Consulte [Seguimiento de experiencias](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking/) para obtener más información sobre los eventos de Content Analytics móvil.
+Esta sección detalla los eventos específicos de Content Analytics web. Consulte [Seguimiento de experiencias](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking) para obtener más información sobre los eventos de Content Analytics móvil.
 Un evento de Content Analytics consta de:
 
 * Campos estándar
@@ -83,7 +106,7 @@ Los eventos de Content Analytics se recopilan como una secuencia de:
 1. [clic o vista grabada](#recorded-view-or-click).
 1. Un [déclencheur para enviar un evento de Content Analytics](#trigger-to-send-a-content-analytics-event).
 
-El análisis de contenido recopila datos de esta manera para reflejar esa secuencia, en lugar de recopilar una vista o un clic por separado de la recopilación del evento inmediatamente posterior a esa vista o clic. Esta forma de recopilar datos de Content Analytics también reduce la cantidad de datos recopilados.
+Content Analytics recopila datos en esta secuencia, en lugar de recopilar una vista o un clic por separado para no recopilar el evento inmediatamente después de esa vista o clic. Este método de recopilación de datos de Content Analytics también reduce la cantidad de datos recopilados.
 
 ### Vista registrada o clic
 
@@ -97,7 +120,7 @@ Se registra un clic en el recurso cuando:
 
 * Se ha visualizado el recurso.
 * La configuración de la extensión de Content Analytics no ha excluido el recurso.
-* Un clic directamente en el recurso, que es un vínculo, lleva a otra página.
+* Se hace clic en el recurso. Para registrar también la URL de destino del recurso, se requiere un vínculo en el recurso y se hace clic en ese vínculo.
 
 Se registra una vista de experiencia cuando:
 
@@ -124,12 +147,12 @@ Para reducir el número de solicitudes de red enviadas desde la página, Content
 
 >[!NOTE]
 >
->Es muy probable que los eventos adicionales de Content Analytics afecten a cualquier definición de tasa de salida hacia otro sitio basada en el número de eventos en una sesión o una página.
+>Los eventos de Content Analytics adicionales afectan a cualquier definición de tasa de salida hacia otro sitio que se base en el número de eventos en una sesión o una página.
 >
 
 ## Identidades
 
-En esta sección se explica cómo gestiona Content Analytics las identidades.
+En esta sección se explica cómo administra Content Analytics las identidades.
 
 ### Web
 
@@ -137,10 +160,10 @@ Content Analytics administra las identidades del canal web de la siguiente maner
 
 * ECID se rellena automáticamente en la parte `identityMap` del esquema de Content Analytics.
 * Si necesita otros valores de identidad en `identityMap`, debe establecer estos valores en la llamada de retorno `onBeforeEventSend` dentro de la extensión del SDK web.
-* No se admite la vinculación basada en campos porque el esquema es propiedad del sistema. Por lo tanto, no se puede añadir otro campo al esquema para admitir la vinculación basada en el campo
+* No se admite la vinculación basada en campos porque el sistema administra el esquema. Para admitir la vinculación basada en el campo, no se puede agregar otro campo al esquema.
 
 
-Para asegurarse de que los datos de identidad de Content Analytics y los datos de identidad de Web SDK se vinculan correctamente en el nivel de campo, modifique la llamada de retorno de Web SDK [en antes del envío de evento](https://experienceleague.adobe.com/es/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
+Para asegurarse de que los datos de identidad de Content Analytics y los datos de identidad de Web SDK se vinculan correctamente en el nivel de campo, modifique la llamada de retorno de Web SDK [en antes del envío de evento](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}.
 
 1. Vaya a la propiedad **[!UICONTROL Etiquetas]** que contiene las extensiones del SDK web de Adobe Experience Platform y de Adobe Content Analytics.
 1. Seleccione ![Complemento](/help/assets/icons/Plug.svg) **[!UICONTROL Extensiones]**.
