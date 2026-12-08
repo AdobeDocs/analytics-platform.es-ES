@@ -26,11 +26,9 @@ topic_v2:
     internal-label: Customer journeys
 source-git-commit: a05097c6a462301be1f1e45e0c1aa3cfa0676ff6
 workflow-type: tm+mt
-source-wordcount: 357
+source-wordcount: '357'
 ht-degree: 88%
-
 ---
-
 # Incluir valores de exclusión configuración de componentes {#include-exclude-values-component-settings}
 
 <!-- markdownlint-disable MD034 -->

@@ -443,7 +443,7 @@ Es probable que esta columna se asigne a docenas de métricas independientes, se
 
 1. Utilice la búsqueda `event.tsv` para asignar cada valor numérico a su nombre de métrica.
 1. Utilice el documento de diseño de la solución para asignar cada nombre de evento de Analytics a su nombre de métrica correspondiente en Customer Journey Analytics.
-1. Seleccione el componente asignado en la interfaz de usuario de las vistas de datos y anote su ID de componente. Si el ID de componente es demasiado difícil de manejar, puede rellenar el campo ID de alias de fuente de datos y utilizarlo en su lugar.
+1. Select el componente asignado en la interfaz de usuario de las vistas de datos y anote su ID de componente. Si el ID de componente es demasiado difícil de manejar, puede rellenar el campo ID de alias de fuente de datos y utilizarlo en su lugar.
 1. Repita el proceso para cada métrica que utilice su organización.
 
 {{cja-df-post}}
@@ -483,7 +483,7 @@ Customer Journey Analytics no acepta &quot;visitas excluidas&quot; de forma pred
 1. Asegúrese de que el campo XDM que marca las visitas excluidas se incluye como componente (dimensión o métrica, según cómo tenga configurado este indicador). Seleccionar [Ocultar componente en los informes](https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-dataviews/component-settings/overview) es probablemente beneficioso para este campo.
 1. En [Configuración de vista de datos](/help/data-views/session-settings.md), seleccione el menú desplegable **[!UICONTROL Agregar segmento]** y seleccione **[!UICONTROL Crear segmento]**.
 1. Cree un segmento que excluya todos los eventos en los que el componente Excluir visita existe o contiene valores que desea excluir.
-1. Seleccione **[!UICONTROL Guardar]** tanto en el segmento como en la vista de datos.
+1. Select **[!UICONTROL Guardar]** tanto en el segmento como en la vista de datos.
 
 Las visitas excluidas ahora no existen en los informes de Customer Journey Analytics, pero siguen estando disponibles en las exportaciones de fuentes de datos.
 

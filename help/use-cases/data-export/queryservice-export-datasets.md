@@ -398,7 +398,7 @@ Se admiten los siguientes destinos de almacenamiento en la nube:
 
 Puede exportar y programar la exportación de los conjuntos de datos de salida a través de la interfaz de usuario de Experience Platform. En esta sección se describen los pasos que debe seguir.
 
-#### Seleccionar destino
+#### Select destination
 
 Determine a qué destino de almacenamiento en la nube desea exportar el conjunto de datos de salida. A continuación, [seleccione el destino](https://experienceleague.adobe.com/es/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination). Cuando aún no haya configurado un destino para su almacenamiento en la nube preferido, debe [crear una nueva conexión de destino](https://experienceleague.adobe.com/es/docs/experience-platform/destinations/ui/connect-destination).
 
@@ -411,7 +411,7 @@ Como parte de la configuración de un destino, puede
 
 #### Seleccionar conjunto de datos
 
-Cuando haya seleccionado el destino, en el siguiente paso **[!UICONTROL Seleccionar conjuntos de datos]** debe seleccionar el conjunto de datos de salida de la lista de conjuntos de datos. Si ha creado varias consultas programadas y desea que los conjuntos de datos de salida se envíen al mismo destino de almacenamiento en la nube, puede seleccionar los conjuntos de datos de salida correspondientes. Consulte [Seleccionar sus conjuntos de datos](https://experienceleague.adobe.com/es/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets) para obtener más información.
+Cuando haya seleccionado el destino, en el siguiente paso de **[!UICONTROL Conjuntos de datos de Select]** debe seleccionar el conjunto de datos de salida de la lista de conjuntos de datos. Si ha creado varias consultas programadas y desea que los conjuntos de datos de salida se envíen al mismo destino de almacenamiento en la nube, puede seleccionar los conjuntos de datos de salida correspondientes. Consulte [Select con sus conjuntos de datos](https://experienceleague.adobe.com/es/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets) para obtener más información.
 
 #### Programación de exportación del conjunto de datos
 
