@@ -107,19 +107,19 @@ Para verificar esta estrategia de ID, ejecute un programa piloto de vinculación
 1. Defina un rango de datos estrecho para importar una cantidad de datos limitada pero representable.
 1. Compruebe la vinculación mediante la configuración de una vista de datos e informes en Workspace. Consulte los pasos siguientes para obtener más información.
 
-Para proporcionar un comportamiento más estable en la ingesta de datos y la administración de identidades, consulte [Migrar la asignación de ECID del conjunto de datos de persona al conjunto de datos de actividad](https://experienceleague.adobe.com/es/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} en la documentación de Experience Platform.
+Para proporcionar un comportamiento más estable en la ingesta de datos y la administración de identidades, consulte [Migrar la asignación de ECID del conjunto de datos de persona al conjunto de datos de actividad](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} en la documentación de Experience Platform.
 
 +++
 
 +++Asignar campos de datos de origen de Marketo a sus destinos XDM
 
-Asigne los objetos [Personas](https://experienceleague.adobe.com/es/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) y [Actividades](https://experienceleague.adobe.com/es/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) a sus respectivos campos de destino de esquema XDM.
+Asigne los objetos [Personas](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) y [Actividades](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) a sus respectivos campos de destino de esquema XDM.
 
 +++
 
 +++Ingesta de datos de Marketo en Adobe Experience Platform
 
-Use el [conector de Marketo Engage](https://experienceleague.adobe.com/es/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) para llevar los datos de Marketo a Experience Platform y mantenerlos actualizados mediante aplicaciones de Experience Platform.
+Use el [conector de Marketo Engage](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) para llevar los datos de Marketo a Experience Platform y mantenerlos actualizados mediante aplicaciones de Experience Platform.
 
 +++
 
@@ -132,7 +132,7 @@ Para informar sobre conjuntos de datos de Experience Platform, primero debe esta
 
 +++Creación de una o más vistas de datos
 
-Una [vista de datos &#x200B;](/help/data-views/data-views.md)es un contenedor específico de Customer Journey Analytics que le permite determinar cómo interpretar los datos de una conexión. Especifica todas las dimensiones y métricas disponibles en Analysis Workspace, incluidas las métricas y dimensiones específicas de Marketo. También especifica de qué columnas obtienen los datos esas dimensiones y métricas. Las vistas de datos se definen a fin de prepararse para la creación de informes en Analysis Workspace.
+Una [vista de datos ](/help/data-views/data-views.md)es un contenedor específico de Customer Journey Analytics que le permite determinar cómo interpretar los datos de una conexión. Especifica todas las dimensiones y métricas disponibles en Analysis Workspace, incluidas las métricas y dimensiones específicas de Marketo. También especifica de qué columnas obtienen los datos esas dimensiones y métricas. Las vistas de datos se definen a fin de prepararse para la creación de informes en Analysis Workspace.
 
 +++ 
 

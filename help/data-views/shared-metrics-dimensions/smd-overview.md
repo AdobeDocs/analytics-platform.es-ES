@@ -39,7 +39,7 @@ Aunque las dimensiones y métricas compartidas permiten el uso de componentes co
 
 ## Permisos
 
-* [Los administradores de productos](https://experienceleague.adobe.com/es/docs/analytics-platform/using/technotes/access-control#product-administrator-role) también necesitan los permisos de **Administrar directivas de uso de datos** y **Ver directivas de uso de datos** para todas las zonas protegidas en [Permisos de Experience Platform](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/home#permissions).
+* [Los administradores de productos](https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/access-control#product-administrator-role) también necesitan los permisos de **Administrar directivas de uso de datos** y **Ver directivas de uso de datos** para todas las zonas protegidas en [Permisos de Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/home#permissions).
 
 ## Flujo de trabajo
 
@@ -71,7 +71,7 @@ Todas las dimensiones y métricas compartidas se muestran debajo de las cuatro t
 
 ![Vista previa de dimensiones y métricas disponibles](assets/shared-metrics-dimensions.png)
 
-* **Filtro**: seleccione el icono ![Filtro](../../assets/icons/Filter.svg) para mostrar u ocultar los filtros disponibles. Los filtros disponibles son los siguientes:
+* **Filtro**: Select usa el ![icono Filtro](../../assets/icons/Filter.svg) para mostrar u ocultar los filtros disponibles. Los filtros disponibles son los siguientes:
   * **[!UICONTROL Tipo de componente]**: ver solo dimensiones o solo métricas.
   * **[!UICONTROL Conjunto de datos]**: vea solo los componentes en los que el conjunto de datos está incluido en las vistas de datos en las que se comparte un componente.
   * **[!UICONTROL Vista de datos]**: vea solo los componentes compartidos con esa vista de datos.
@@ -79,12 +79,12 @@ Todas las dimensiones y métricas compartidas se muestran debajo de las cuatro t
   * **[!UICONTROL Duplicados]**: vea solo los componentes que tienen el mismo ID de componente que otro componente. Estos filtros son idénticos a los componentes de revisión a través de las tarjetas de información general.
 * **Buscar**: Utilice el icono ![Buscar](../../assets/icons/Search.svg) para buscar un componente por nombre.
 * **[!UICONTROL Conexión]**: Menú desplegable que cambia la [conexión](/help/connections/overview.md). Las dimensiones y métricas compartidas siempre son específicas de una sola conexión.
-* **[!UICONTROL Personalizar tabla]**: seleccione el icono ![Personalizar tabla](/help/assets/icons/ColumnSetting.svg) para mostrar u ocultar columnas en la tabla. Las opciones disponibles incluyen:
+* **[!UICONTROL Personalizar tabla]**: Select usa el icono ![Personalizar tabla](/help/assets/icons/ColumnSetting.svg) para mostrar u ocultar columnas en la tabla. Las opciones disponibles incluyen:
   * **[!UICONTROL Nombre de campo]**: El nombre de la dimensión o métrica compartida. Este campo siempre está visible.
   * **[!UICONTROL Tipo]**: indica si el componente es una dimensión o una métrica. Este campo siempre está visible.
   * **[!UICONTROL Tipo de conjunto de datos]**: El tipo de conjunto de datos. La mayoría de los conjuntos de datos son conjuntos de datos de evento.
-  * **[!UICONTROL Compartido en la vista de datos]**: todas las vistas de datos con las que se comparte este componente. Este campo siempre está visible. Seleccione el vínculo para abrir un modal que enumere todas las vistas de datos en las que está disponible este componente.
-  * **[!UICONTROL Conjuntos de datos]**: todos los conjuntos de datos que se incluyen en cada vista de datos con la que se comparte este componente. Seleccione el vínculo para abrir un modal que enumere todos los conjuntos de datos del componente.
+  * **[!UICONTROL Compartido en la vista de datos]**: todas las vistas de datos con las que se comparte este componente. Este campo siempre está visible. Select utiliza el vínculo para abrir un modal que enumera todas las vistas de datos en las que está disponible este componente.
+  * **[!UICONTROL Conjuntos de datos]**: todos los conjuntos de datos que se incluyen en cada vista de datos con la que se comparte este componente. Select utiliza el vínculo para abrir un modal que enumera todos los conjuntos de datos del componente.
   * **[!UICONTROL Creado por]**: Nombre del individuo que creó o importó el componente en la interfaz de métricas y dimensiones compartidas.
   * **[!UICONTROL Tipo de esquema]**: El formato en el que se almacenan los datos. Algunos ejemplos son `string`, `double` o `boolean`.
   * **[!UICONTROL ID de componente]**: ID de componente de la dimensión o métrica. Cualquier componente que comparta el mismo ID de componente en esta interfaz debe revisarse y deduplicarse.
@@ -106,7 +106,7 @@ Todas las dimensiones y métricas compartidas se muestran debajo de las cuatro t
   * **[!UICONTROL Grupo de datos de resumen]**: La configuración de [grupo de datos de resumen](/help/data-views/component-settings/summary-data-group.md) del componente.
   * **[!UICONTROL Fecha de creación]**: La fecha en que se creó o importó el componente.
   * **[!UICONTROL Última modificación]**: si el componente se ha modificado después de crearlo, la fecha en que se modificó por última vez.
-* **[!UICONTROL Historial de trabajos]**: Si importa o comparte un gran número de componentes, se crea automáticamente un trabajo. Seleccione el icono ![Historial](/help/assets/icons/History.svg) para abrir una ventana modal que muestre todas las instancias de importación de dimensiones y métricas desde vistas de datos individuales. Si ninguna de las acciones de importación o uso compartido es lo suficientemente grande como para almacenar en déclencheur un trabajo, este botón no aparece.
+* **[!UICONTROL Historial de trabajos]**: Si importa o comparte un gran número de componentes, se crea automáticamente un trabajo. Icono ![Historial](/help/assets/icons/History.svg) de Select para abrir una ventana modal que muestra todas las instancias de importación de dimensiones y métricas desde vistas de datos individuales. Si ninguna de las acciones de importación o uso compartido es lo suficientemente grande como para almacenar en déclencheur un trabajo, este botón no aparece.
 
 ## Editar componentes o compartir componentes en vistas de datos
 
@@ -115,7 +115,7 @@ Utilice la casilla de verificación situada junto a un componente para mostrar t
 ![Vista previa de acciones disponibles](assets/smd-actions.png)
 
 * ![Icono de lápiz](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]**: abre las dimensiones y métricas seleccionadas en el [editor de componentes compartidos](shared-component-editor.md), que te permite ajustar su [configuración de componentes](/help/data-views/component-settings/overview.md). Cuando se seleccionan varios componentes para editarlos, todos se abren en el editor de componentes. Puede desplazar y hacer clic en los componentes en el editor de componentes para editar el mismo campo para varios componentes.
-* ![Icono de compartir](/help/assets/icons/ShareAlt.svg) **[!UICONTROL Compartir en vista(s) de datos]**: abre una ventana que muestra todas las vistas de datos disponibles en la conexión seleccionada. Seleccione la casilla de verificación de cada vista de datos en la que desee que este componente esté disponible y, a continuación, seleccione **[!UICONTROL Compartir]**.
-* ![Icono de dejar de compartir](/help/assets/icons/SaveTo.svg) **[!UICONTROL Dejar de compartir de las vistas de datos]**: abre una ventana que muestra todas las vistas de datos con las que se comparte actualmente este componente. Seleccione la casilla de verificación de cada vista de datos de la que desee quitar la disponibilidad de este componente y, a continuación, seleccione **[!UICONTROL Dejar de compartir]**.
+* ![Icono de compartir](/help/assets/icons/ShareAlt.svg) **[!UICONTROL Compartir en vista(s) de datos]**: abre una ventana que muestra todas las vistas de datos disponibles en la conexión seleccionada. Select activa la casilla de verificación para cada vista de datos en la que desee que este componente esté disponible y, a continuación, selecciona **[!UICONTROL Compartir]**.
+* ![Icono de dejar de compartir](/help/assets/icons/SaveTo.svg) **[!UICONTROL Dejar de compartir de las vistas de datos]**: abre una ventana que muestra todas las vistas de datos con las que se comparte actualmente este componente. Select activó la casilla de verificación de cada vista de datos de la que desee quitar la disponibilidad de este componente y, a continuación, seleccionó **[!UICONTROL Dejar de compartir]**.
 * ![Icono duplicado](/help/assets/icons/Copy.svg) **[!UICONTROL Duplicado]**: Crea una copia de los componentes seleccionados. Se genera un nuevo ID de componente para los componentes duplicados.
 * ![Icono Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]**: quita los componentes seleccionados de la interfaz. Si los componentes seleccionados se comparten con cualquier vista de datos, dejarán de compartirse.

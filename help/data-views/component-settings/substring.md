@@ -94,7 +94,7 @@ Aplique expresiones regulares a una dimensión para recuperar el valor deseado.
 
 * **[!UICONTROL Regex]**: La fórmula de expresión regular.
 * **[!UICONTROL Formato de salida]**: Campo opcional que permite agregar texto o reordenar la salida del subgrupo regex. Si este campo está en blanco, el resultado de la cadena es la expresión regex evaluada.
-* **[!UICONTROL Distinción entre mayúsculas y minúsculas]**: Casilla de verificación que fuerza a la expresión regular a distinguir entre mayúsculas y minúsculas si está habilitada.
+* **[!UICONTROL Distinción de mayúsculas y minúsculas]**: Casilla de verificación que fuerza a la expresión regular a distinguir entre mayúsculas y minúsculas si está habilitada.
 
 Customer Journey Analytics utiliza un subconjunto de la sintaxis regex de Perl. Si la entrada no coincide con la expresión regular y el campo **[!UICONTROL Formato de salida]** está en blanco, se aplica [Sin opciones de valor](no-value-options.md). Se admiten las expresiones siguientes:
 
