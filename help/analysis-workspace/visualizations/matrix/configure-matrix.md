@@ -18,15 +18,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
+source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
 workflow-type: tm+mt
-source-wordcount: '1323'
-ht-degree: 13%
+source-wordcount: '2073'
+ht-degree: 9%
 ---
 
 # Configuración de una visualización de matriz
 
-La visualización Matriz es una cuadrícula de valores que muestra cómo los elementos de dimensión de dos dimensiones se superponen o se correlacionan entre sí. Cada celda muestra la intersección del elemento de dimensión de la fila con la del elemento de dimensión de la columna.
+La visualización de matriz es una cuadrícula de valores que muestra cómo los elementos de dimensión de dos dimensiones se superponen o se correlacionan entre sí. Cada celda muestra la intersección del elemento de dimensión de la fila con la del elemento de dimensión de la columna.
 
 ![Visualización de matriz](assets/matrix-overview.png)
 
@@ -50,53 +50,70 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 
    <!-- add screenshot of the Matrix configuration fields -->
 
-1. Especifique la siguiente información para configurar la visualización de la matriz:
+1. Especifique la siguiente información para configurar la visualización de matriz. Para ver configuraciones de ejemplo, consulte [Información potencial](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights) en [Información general de matriz](/help/analysis-workspace/visualizations/matrix/matrix.md).
 
    | Campo | Función |
    |---------|----------|
+   | [!UICONTROL **Tipo de matriz**] | Si la visualización de matriz muestra un recuento de superposición o una fuerza de correlación. Algunos ajustes solo están disponibles para un tipo.<ul><li>[!UICONTROL **Recuento de superposiciones**]: cada celda muestra en qué medida el elemento de dimensión de fila y el elemento de dimensión de columna se superponen, como el valor de la métrica seleccionada.</li><li>[!UICONTROL **Intensidad de correlación**]: cada celda muestra en qué medida la métrica seleccionada para el elemento de dimensión de fila y el elemento de dimensión de columna se mantiene unida a lo largo del tiempo.</li></ul><p>Para obtener más información, vea [Comprender el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
    | [!UICONTROL **Dimensión de fila**] | Dimensión cuyos elementos aparecen como filas en la matriz. |
    | [!UICONTROL **Dimensión de columna**] | Dimensión cuyos elementos aparecen como columnas en la matriz. <p>Si selecciona la misma dimensión tanto para la dimensión de fila como para la de columna, la visualización de matriz compara los elementos de dimensión entre sí. Por ejemplo, si ambas dimensiones son _Tipo de dispositivo_, cada celda muestra la superposición o correlación entre dos tipos de dispositivos, como _Teléfono móvil_ y _Tablet_. Los valores por encima y por debajo de la diagonal se reflejan entre sí.</p> |
-   | [!UICONTROL **Métrica**] | La métrica que muestra cada celda para la combinación de su elemento de dimensión de fila y su elemento de dimensión de columna. |
-   | [!UICONTROL **Contenedor**] | El contenedor que determina el ámbito de la superposición entre los elementos de dimensión de fila y los elementos de dimensión de columna. (Si los nombres de contenedor difieren de los nombres predeterminados que se muestran a continuación, se personalizaron en la vista de datos).<ul><li>**Persona:** (predeterminado) Un elemento de dimensión de fila y un elemento de dimensión de columna se superponen cuando se producen para la misma persona, en cualquier número de sesiones.</li><li>**Sesión:** Un elemento de dimensión de fila y un elemento de dimensión de columna se superponen cuando se producen en la misma sesión.</li><li>**Evento:** Un elemento de dimensión de fila y un elemento de dimensión de columna se superponen cuando se producen en el mismo evento.</li></ul><!-- SME CHECK: confirm how each container defines overlap. --> |
+   | [!UICONTROL **Métrica**] | La métrica que muestra cada celda para la combinación de su elemento de dimensión de fila y su elemento de dimensión de columna.<ul><li>**Recuento de superposiciones:** La métrica se calcula para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Con el contenedor de persona o sesión, esto incluye todos los eventos de esas personas o sesiones, incluidos los eventos con otros elementos de dimensión. Para contar las personas o sesiones, elija _Personas_ o _Sesiones_.</li><li>**Intensidad de correlación:** La métrica es de tendencias en el tiempo para cada elemento de dimensión.</li></ul><p>Para obtener más información, vea [Comprender el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).</p> |
+   | [!UICONTROL **Contenedor**]<p>Disponible solo para recuento de superposición</p> | El contenedor que determina el ámbito de la superposición entre los elementos de dimensión de fila y los elementos de dimensión de columna. Cada celda funciona como un segmento de las personas, sesiones o eventos que tenían ambos elementos de dimensión y muestra el valor de la métrica seleccionada para ese segmento. (Si los nombres de contenedor difieren de los nombres predeterminados que se muestran a continuación, se personalizaron en la vista de datos).<ul><li>**Persona:** (predeterminado) Un elemento de dimensión de fila y un elemento de dimensión de columna se superponen cuando la misma persona tenía ambos, en cualquier orden y en cualquier número de sesiones. Por ejemplo, productos vistos o comprados por la misma persona.</li><li>**Sesión:** Un elemento de dimensión de fila y un elemento de dimensión de columna se superponen cuando ambos se producen en la misma sesión, en cualquier orden. Por ejemplo, productos vistos en la misma sesión.</li><li>**Evento:** Un elemento de dimensión de fila y un elemento de dimensión de columna se superponen cuando ambos ocurren en el mismo evento. Por ejemplo, productos comprados en el mismo pedido.</li></ul><!-- SME CHECK: Person container behavior was confirmed in the UI (Dec 7, 2026). Confirm Session and Event container behavior. --> |
+
+1. (Opcional) Elija qué elementos de dimensión aparecen como filas o columnas. De forma predeterminada, la visualización de matriz muestra los elementos de dimensión con los valores más altos para la métrica seleccionada. Para mostrar elementos de dimensión específicos o solo elementos de dimensión que coincidan con una búsqueda:
+
+   1. Select muestra el icono **Filter** ![Filter](/help/assets/icons/Filter.svg) junto a los campos [!UICONTROL **Row dimension**] o [!UICONTROL **Column dimension**]. El icono aparece después de seleccionar una dimensión. No está disponible para dimensiones de tiempo, como _Día_ o _Semana_.
+
+   1. En el cuadro de diálogo [!UICONTROL **Buscar**], escriba una palabra o frase en [!UICONTROL **Buscar palabra o frase**].
+
+      Para buscar por más de un criterio o para excluir siempre elementos de dimensión específicos, seleccione [!UICONTROL **Mostrar avanzado**]. Las opciones avanzadas son las mismas que al filtrar una tabla de forma libre. Para obtener más información, vea [Aplicar filtrado simple o avanzado a una tabla](/help/analysis-workspace/visualizations/freeform-table/filter-and-sort.md#apply-simple-or-advanced-filtering-to-a-table).
+
+      Para mostrar elementos de dimensión específicos, agregue un criterio [!UICONTROL **Es igual a**] para cada elemento de dimensión y, a continuación, seleccione [!UICONTROL **Si se cumple algún criterio**] para [!UICONTROL **Coincidencia**].
+
+   1. Seleccione [!UICONTROL **Aplicar**].
+
+   <!-- SME CHECK: Does Row limit still apply to the dimension items that match the search (for example, 15 matches show only the top 10)? Is there a column limit (a built Matrix showed 10 rows but 9 columns)? The Include unspecified (none) check box appeared unavailable in the Search dialog; when is it available? Does the Filter icon change to show that a search is applied? -->
 
 1. (Opcional) Cambie cualquiera de las siguientes opciones de configuración:
 
    | Campo | Función |
    |---------|----------|
-   | [!UICONTROL **Límite de fila**] | Número máximo de filas que muestra la visualización de la matriz. El valor predeterminado es 10. <!-- SME CHECK: Which items are shown (top items by the metric?)? Does the limit also apply to columns? What's the maximum? --> |
-   | [!UICONTROL **Paleta de superposición**] | Escala de color de las celdas cuando la matriz muestra [recuentos de superposición](#view-overlap-count-or-correlation-strength). |
-   | [!UICONTROL **Paleta de correlación**] | Escala de color de las celdas cuando la matriz muestra [intensidad de correlación](#view-overlap-count-or-correlation-strength). Las correlaciones negativas y positivas utilizan colores diferentes. |
-   | [!UICONTROL **Granularidad de correlación**] | La granularidad de tiempo usada para calcular la [intensidad de la correlación](#view-overlap-count-or-correlation-strength), como **[!UICONTROL Día]**. Este valor se establece automáticamente en función del intervalo de fechas del panel. No lo puedes cambiar. <p>Se eligen las siguientes granularidades, según el intervalo de fechas del panel:</p><ul><li>[!UICONTROL **Hora**]: Elegida para intervalos de fechas de 7 días o menos</li><li>[!UICONTROL **Día**]: se eligió para intervalos de fechas de más de 7 días y hasta 3 meses</li><li>[!UICONTROL **Semana**]: se ha elegido para intervalos de fechas de más de tres meses y hasta un año</li><li>[!UICONTROL **Mes**]: se eligió para intervalos de fechas de más de 1 año</li></ul><!-- SME CHECK: The granularities and date range thresholds in this list are a best guess. Confirm which granularities are used for which date ranges. --> |
+   | [!UICONTROL **Límite de fila**] | Número máximo de filas que muestra la visualización de la matriz. El valor predeterminado es 10 y el máximo es 25. |
+   | [!UICONTROL **Paleta de superposición**]<p>Disponible solo para recuento de superposición</p> | Escala de colores de las celdas que muestran [recuento superpuesto](#understand-overlap-count-and-correlation-strength). |
+   | [!UICONTROL **Paleta de correlación**]<p>Disponible solo para intensidad de correlación</p> | Escala de color de las celdas que muestran [intensidad de correlación](#understand-overlap-count-and-correlation-strength). Las correlaciones negativas y positivas utilizan colores diferentes. |
+   | [!UICONTROL **Granularidad de correlación**]<p>Disponible solo para intensidad de correlación</p> | La granularidad de tiempo usada para calcular [intensidad de correlación](#understand-overlap-count-and-correlation-strength). De forma predeterminada, está seleccionada la granularidad que mejor se corresponde con el intervalo de fechas del panel. Puede seleccionar una granularidad diferente. <p>Las siguientes granularidades están disponibles:</p><ul><li>[!UICONTROL **Hora**]: El valor predeterminado para intervalos de fechas de 7 días o menos</li><li>[!UICONTROL **Día**]: el valor predeterminado para los intervalos de fechas de más de 7 días y hasta 3 meses</li><li>[!UICONTROL **Semana**]: El valor predeterminado para intervalos de fechas superiores a 3 meses, hasta 1 año</li><li>[!UICONTROL **Mes**]: El valor predeterminado para intervalos de fechas superiores a 1 año</li></ul><p>Para obtener más información acerca de cómo afecta la granularidad a la correlación, vea [Comprender el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).</p><!-- SME CHECK: The SME said on Dec 4, 2026 that this setting will be a drop-down list where users choose the granularity, with a default based on the panel date range (the prototype set it automatically). The SME is confirming which granularity options will be available. Also confirm the default for each date range (the thresholds in this list are a best guess; a 14-day panel date range used Day in the prototype), and whether a granularity that you select changes if you later change the panel date range. --> |
    | [!UICONTROL **Valores diagonales de celda**] | Cómo la visualización Matriz muestra las celdas donde se encuentra un elemento de dimensión. Esta configuración solo está disponible cuando la dimensión de fila y la dimensión de columna son la misma.<ul><li>**[!UICONTROL Mostrar]:** Muestra el valor.</li><li>**[!UICONTROL Guión]:** Muestra un guión en lugar del valor.</li><li>**[!UICONTROL En blanco]:** Deja vacía la celda.</li></ul> |
 
 1. Seleccione [!UICONTROL **Generar**].
 
    <!-- add screenshot -->
 
-1. Continúe con la siguiente sección [Ver recuento de superposición o intensidad de correlación](#view-overlap-count-or-correlation-strength).
+1. Continúe con la siguiente sección: [Comprenda el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).
 
-## Ver recuento de superposición o intensidad de correlación
+## Comprender el recuento de superposición y la fuerza de correlación
+
+<!-- FOLLOW-UP: This popover was written for the info icon on the overlap/correlation toggle, which was removed. Confirm where the info icon appears now (for example, next to the Matrix type field in the build settings). -->
 
 <!-- markdownlint-disable MD034 -->
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Recuento de superposición frente a intensidad de correlación"
->abstract="<p>El **recuento de superposición** es el valor de la métrica seleccionada en la que se superponen un elemento de dimensión de fila y un elemento de dimensión de columna.</p><p>La **intensidad de correlación** es una correlación lineal, comprendida entre -1 y +1, que indica en qué medida la métrica de los dos elementos dimensionales evoluciona de forma paralela a lo largo del tiempo. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
+>abstract="<p>**Recuento de superposiciones** es el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Para las personas y las sesiones, esto incluye todos sus eventos, no solo los eventos con esos dos elementos de dimensión.</p><p>La **intensidad de correlación** es una correlación lineal, comprendida entre -1 y +1, que indica en qué medida la métrica de los dos elementos dimensionales evoluciona de forma paralela a lo largo del tiempo. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
-Puede alternar la visualización de la matriz para mostrar el recuento de superposición o la intensidad de la correlación. El recuento de superposición se muestra de forma predeterminada.
+Cuando [crea una visualización de matriz](#build-a-matrix-visualization), elige si muestra el recuento de superposición o la fuerza de correlación en el campo [!UICONTROL **Tipo de matriz**].
 
-1. En Analysis Workspace, abra una visualización de matriz o [cree una nueva](#build-a-matrix-visualization).
+* [!UICONTROL **Recuento de superposición**]: muestra cuánta superposición existe para cada elemento de dimensión de fila con cada elemento de dimensión de columna, dentro del contenedor seleccionado. Cada celda muestra el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Con el contenedor de persona o sesión, esto incluye todos los eventos de esas personas o sesiones, incluidos los eventos con otros elementos de dimensión. Para cambiar qué personas, sesiones o eventos se cuentan como superpuestos, cambie la configuración [!UICONTROL **Contenedor**]. Para obtener más información, vea [Generar una visualización de matriz](#build-a-matrix-visualization).
 
-1. En la esquina superior izquierda de la visualización de la matriz, seleccione una de las siguientes opciones:
+* [!UICONTROL **Intensidad de correlación**]: muestra la proximidad entre la métrica seleccionada para cada elemento de dimensión de fila y cada elemento de dimensión de columna en el intervalo de fechas del panel, como una correlación lineal entre -1 y +1. Un valor de +1 significa que los dos elementos de dimensión siempre suben y bajan juntos, 0 significa que no hay relación y -1 significa que siempre se mueven en direcciones opuestas. La intensidad de la correlación se calcula separadamente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
-   * [!UICONTROL **Recuento de superposición**]: muestra cuánta superposición existe para cada elemento de dimensión de fila con cada elemento de dimensión de columna. Cada celda muestra el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) en los que se producen ambos elementos de dimensión.
+  La correlación se calcula usando la granularidad de tiempo seleccionada en la opción [!UICONTROL **Granularidad de correlación**], que puede afectar al resultado. Por ejemplo, los datos diarios suelen fluctuar más que los datos mensuales, por lo que los mismos dos elementos de dimensión podrían mostrar una correlación más débil con la granularidad de día y una correlación más sólida con la granularidad de mes. De forma predeterminada, la granularidad se basa en el intervalo de fechas del panel, por lo que al cambiar el intervalo de fechas también se puede cambiar la intensidad de la correlación. Para ver la correlación con una granularidad diferente, cambie la configuración de [!UICONTROL **Granularidad de correlación**]. Para obtener más información, consulte [Editar la configuración de la matriz](#edit-the-matrix-settings).
 
-   * [!UICONTROL **Intensidad de correlación**]: muestra la proximidad entre la métrica seleccionada para cada elemento de dimensión de fila y cada elemento de dimensión de columna en el intervalo de fechas del panel, como una correlación lineal entre -1 y +1. Un valor de +1 significa que los dos elementos de dimensión siempre suben y bajan juntos, 0 significa que no hay relación y -1 significa que siempre se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida. La correlación se calcula con la granularidad de tiempo que se muestra en la configuración [!UICONTROL **Granularidad de correlación**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+Una leyenda en la esquina superior derecha de la visualización Matriz muestra la escala de colores: de menor a mayor para el recuento de superposición o de negativo (-1) a positivo (+1) para la intensidad de la correlación.
 
-   Una leyenda en la esquina superior derecha de la visualización Matriz muestra la escala de colores de la vista actual: de menor a mayor para el recuento de superposición o de negativo (-1) a positivo (+1) para la intensidad de la correlación.
+Para ver configuraciones de ejemplo, consulte [Información potencial](/help/analysis-workspace/visualizations/matrix/matrix.md#potential-insights) en [Información general de matriz](/help/analysis-workspace/visualizations/matrix/matrix.md).
 
 ## Ver perspectivas
 
@@ -114,7 +131,7 @@ Para ver información:
 
 ## Editar la configuración de la matriz
 
-Después de crear una visualización de matriz, puede cambiar su configuración, como las dimensiones, la métrica o el contenedor.
+Después de crear una visualización de matriz, puede cambiar su configuración, como el tipo de matriz, las dimensiones, la métrica o el contenedor.
 
 Para editar la configuración de la matriz:
 
@@ -124,11 +141,11 @@ Para editar la configuración de la matriz:
 
 1. Seleccione [!UICONTROL **Generar**].
 
-<!-- SME CHECK: Confirm that the Edit icon reopens the build settings. Does the Matrix keep the Overlap count or Correlation strength view after you rebuild it? -->
+<!-- SME CHECK: Confirm that the Edit icon reopens the build settings. Can you change the Matrix type when you edit the settings (the writer assumes yes), or do you need to build a new Matrix visualization? -->
 
 ## Visualización de datos de tendencias
 
-Puede ver los datos de tendencia de una celda en una [visualización de línea](/help/analysis-workspace/visualizations/line.md). La visualización de líneas muestra cómo cambia la métrica seleccionada en el intervalo de fechas del panel. Las líneas que se muestran dependen de si la matriz muestra [recuento de superposición o intensidad de correlación](#view-overlap-count-or-correlation-strength).
+Puede ver los datos de tendencia de una celda en una [visualización de línea](/help/analysis-workspace/visualizations/line.md). La visualización de líneas muestra cómo cambia la métrica seleccionada en el intervalo de fechas del panel. Las líneas que se muestran dependen de si la matriz muestra [recuento de superposición o intensidad de correlación](#understand-overlap-count-and-correlation-strength).
 
 Para ver los datos de tendencias:
 
@@ -171,5 +188,37 @@ Para aplicar un desglose:
 1. Seleccione la dimensión que desee utilizar para el desglose.
 
    Los elementos de dimensión principales para la dimensión de desglose se muestran en una nueva tabla de forma libre. <!-- SME CHECK: Where is the table added? Does the breakdown use the Matrix metric and container? Can you select multiple cells? Is the option available for diagonal cells and in the Correlation strength view? -->
+
+## Creación de segmentos
+
+Puede crear un segmento basado en el elemento de dimensión de fila y en el elemento de dimensión de columna de una celda. Una vez creado el segmento, puede utilizarlo en cualquier lugar de Analysis Workspace.
+
+<!-- SME CHECK: Is the segment definition the row dimension item AND the column dimension item? Does it use the Matrix container (Person, Session, or Event)? Can you select multiple cells (joined with OR?)? Is the option available for diagonal cells and in the Correlation strength view? Confirm the exact menu label. -->
+
+Para crear un segmento:
+
+1. En una visualización de matriz, haga clic con el botón derecho en la celda que desee utilizar para crear el segmento.
+
+1. Select [!UICONTROL **Crear segmento**].
+
+   Aparecerá el generador de segmentos. En la sección [!UICONTROL **Definición**], la definición del segmento se crea en función del elemento de dimensión de fila y del elemento de dimensión de columna de la celda seleccionada.
+
+1. Especifique un título para el segmento y realice cualquier otro cambio. Para obtener más información sobre cómo crear un segmento, consulte [Generador de segmentos](/help/components/segments/seg-builder.md).
+
+1. Seleccione [!UICONTROL **Guardar**] para guardar el segmento.
+
+## Crear un público
+
+Puede crear una audiencia de las personas que se incluyen en una celda, en función del elemento de dimensión de fila y del elemento de dimensión de columna de la celda.
+
+<!-- SME CHECK: Does the audience definition use the row dimension item AND the column dimension item, and the Matrix container? Can you select multiple cells (joined with OR?)? Is the option available for diagonal cells and in the Correlation strength view? Does the Journey canvas note about calculated metrics and summary dataset metrics apply here? Confirm the exact menu label. -->
+
+Para crear un público:
+
+1. En una visualización de matriz, haga clic con el botón derecho en la celda para la que desee crear una audiencia.
+
+1. Select [!UICONTROL **Crear audiencia**].
+
+1. Siga creando y publicando el público tal como se describe en [Creación y publicación de públicos](/help/components/audiences/publish.md).
 
 
