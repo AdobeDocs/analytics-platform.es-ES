@@ -41,14 +41,14 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
-source-wordcount: '2441'
+source-wordcount: '2491'
 ht-degree: 9%
 ---
 # protecciones de Customer Journey Analytics
 
-Este documento proporciona límites para varios componentes de Customer Journey Analytics. Para obtener protecciones, parámetros de ámbito y derechos, consulte la [Descripción del producto para Customer Journey Analytics](https://helpx.adobe.com/es/legal/product-descriptions/customer-journey-analytics.html?lang=es), la [Descripción del producto para el complemento de Adobe Analytics: Customer Journey Analytics](https://helpx.adobe.com/es/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html?lang=es) o la [Descripción del producto para Customer Journey Analytics B2B edition](https://helpx.adobe.com/es/legal/product-descriptions/customer-journey-analytics-b2b.html).
+Este documento proporciona límites para varios componentes de Customer Journey Analytics. Para obtener protecciones, parámetros de ámbito y derechos, consulte la [Descripción del producto para Customer Journey Analytics](https://helpx.adobe.com/legal/product-descriptions/customer-journey-analytics.html?lang=es), la [Descripción del producto para el complemento de Adobe Analytics: Customer Journey Analytics](https://helpx.adobe.com/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html?lang=es) o la [Descripción del producto para Customer Journey Analytics B2B edition](https://helpx.adobe.com/legal/product-descriptions/customer-journey-analytics-b2b.html).
 
 ## Tipos de límite
 
@@ -88,13 +88,9 @@ Algunas de las funciones y su valor asociado para el límite dependen del paquet
 | Visualizaciones por panel | 25 | Protección impuesta por el sistema | Número máximo de [visualizaciones](../analysis-workspace/home.md#visualizations) por panel. |
 | Campos derivados por tabla de forma libre | 5 | Protección impuesta por el sistema | Número máximo de campos derivados diferentes en una sola tabla de forma libre. |
 | Comentarios por proyecto | 1.000 | Protección impuesta por el sistema | Número máximo de comentarios por proyecto. |
-| Comentarios por proyecto | 1.000 | Protección impuesta por el sistema | Número máximo de comentarios por proyecto. |
 | Respuestas por comentario | 100 | Protección impuesta por el sistema | Número máximo de respuestas por comentario. |
 | Imágenes por comentario | 5 | Protección impuesta por el sistema | Número máximo de imágenes por comentario. |
 | Tamaño de imagen | 2 | Protección impuesta por el sistema | Tamaño máximo de carga por imagen en MB. |
-| Respuestas por comentario | 100 | Protección impuesta por el sistema | Número máximo de respuestas por comentario. |
-| Imágenes por comentario | 5 | Protección impuesta por el sistema | Número máximo de imágenes por comentario. |
-| Tamaño de imagen | 2 | Protección impuesta por el sistema | Tamaño máximo de carga por imagen en MB |
 
 {style="table-layout:auto"}
 
@@ -126,7 +122,7 @@ Algunas de las funciones y su valor asociado para el límite dependen del paquet
 
 {style="table-layout:auto"}
 
-Consulte también [Protecciones de Real-time Customer Data Platform](https://experienceleague.adobe.com/es/docs/experience-platform/rtcdp/guardrails/overview) de Experience Platform.
+Consulte también [Protecciones de Real-time Customer Data Platform](https://experienceleague.adobe.com/en/docs/experience-platform/rtcdp/guardrails/overview) de Experience Platform.
 
 
 ## Caducidad automatizada del conjunto de datos
@@ -144,8 +140,8 @@ Consulte también [Protecciones de Real-time Customer Data Platform](https://exp
 | Nombre | Valor | Tipo de límite | Descripción |
 |---|--:|---|---|
 | Proyectos | 50 000 | Protección impuesta por el sistema | Número máximo de proyectos para una organización. |
-| Vistas de datos | 5.000 | Protección impuesta por el sistema | Número máximo de [vistas de datos](../data-views/data-views.md) para una organización. |
-| Vistas de datos | 500-1000 | Protección impuesta por el sistema | Número máximo de vistas de datos para una conexión. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
+| Vistas de datos por organización | 5.000 | Protección impuesta por el sistema | Número máximo de [vistas de datos](../data-views/data-views.md) para una organización. |
+| Vistas de datos por conexión | 500-1000 | Protección impuesta por el sistema | Número máximo de vistas de datos para una conexión. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
 | Conjuntos de datos | 100 | Protección impuesta por el sistema | Número máximo de [conjuntos de datos](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html?lang=es) por conexión. |
 | Conexiones | 1000 | Protección impuesta por el sistema | Número máximo de [conexiones](../connections/overview.md) para una organización. |
 | Título de conexión | 500 | Protección impuesta por el sistema | Número máximo de caracteres para un título de conexión. |
@@ -173,7 +169,7 @@ Consulte también [Protecciones de Real-time Customer Data Platform](https://exp
 
 {style="table-layout:auto"}
 
-Consulte también [Protecciones de Experience Platform para la ingesta de datos](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=es).
+Consulte también [Protecciones de Experience Platform para la ingesta de datos](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html).
 
 
 ## Exportación de datos de destinos
@@ -185,7 +181,7 @@ Consulte también [Protecciones de Experience Platform para la ingesta de datos]
 
 {style="table-layout:auto"}
 
-Consulte también [Protecciones de exportación de conjuntos de datos](https://experienceleague.adobe.com/es/docs/experience-platform/destinations/guardrails#dataset-exports) de Experience Platform
+Consulte también [Protecciones de exportación de conjuntos de datos](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/guardrails#dataset-exports) de Experience Platform
 
 
 ## Zona de aterrizaje de datos
@@ -204,7 +200,7 @@ Consulte también [Protecciones de exportación de conjuntos de datos](https://e
 |---|--:|---|---|
 | Conjuntos de datos vinculados | 5 - 50 | Protección impuesta por el sistema | Número máximo de conjuntos de datos enlazados por cliente. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
 | Longitud de relleno | 6 - 25 | Protección impuesta por el sistema | Número máximo de meses de datos de relleno. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
-| Ventana retrospectiva/Frecuencia de repetición | 1/1 - 30/7 | Protección impuesta por el sistema | Ventana retrospectiva máxima en días/frecuencia de reproducción. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
+| Ventana de reproducción/Frecuencia de reproducción | 1/1 - 30/7 | Protección impuesta por el sistema | Ventana retrospectiva máxima en días/frecuencia de reproducción. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
 
 {style="table-layout:auto"}
 
@@ -215,7 +211,17 @@ Consulte también [Protecciones de exportación de conjuntos de datos](https://e
 |---|--:|---|---|
 | Conjuntos de datos vinculados | 15 - 50 | Protección impuesta por el sistema | Número máximo de conjuntos de datos enlazados por cliente. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
 | Longitud de relleno | 6 - 25 | Protección impuesta por el sistema | Número máximo de meses de datos de relleno. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
-| Ventana retrospectiva/Frecuencia de repetición | 1/1 - 30/7 | Protección impuesta por el sistema | Ventana retrospectiva máxima en días/frecuencia de reproducción. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
+| Ventana de reproducción/Frecuencia de reproducción | 1/1 - 30/7 | Protección impuesta por el sistema | Ventana retrospectiva máxima en días/frecuencia de reproducción. El valor varía en función del paquete de Customer Journey Analytics (consulte la Descripción del producto). |
+
+
+## Vinculación de persona a cuenta B2B
+
+| Nombre | Valor | Tipo de límite | Descripción |
+|---|--:|---|---|
+| Ventana de reproducción a corto plazo / Frecuencia de reproducción | 7/7 | Protección impuesta por el sistema | Ventana retrospectiva en días / frecuencia de reproducción en días. Cada semana, [vinculación de persona a cuenta de B2B](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule) actualiza los datos de los últimos 7 días. |
+| Ventana de reproducción a largo plazo / Frecuencia de reproducción | De 3 a 6 meses al mes | Protección impuesta por el sistema | Cada mes, la vinculación de personas B2B a cuentas actualiza los datos de los últimos 3 meses (Prime) o 6 meses (Ultimate). |
+
+{style="table-layout:auto"}
 
 
 ## Segmentos y métricas calculadas
@@ -295,15 +301,14 @@ Consulte también [Protecciones de exportación de conjuntos de datos](https://e
 | Nombre | Valor | Tipo de límite | Descripción |
 |---|--:|---|---|
 | Filas portátiles del Perfil de persona de negocios (BPP) | 1 millón | Protección de rendimiento | Promedio de filas notificables por 1000 perfiles notificables de personas de negocios. |
-
-
+| Filas reportables por cuenta | 1 millón - 3 millones | Protección de rendimiento | Número máximo de filas sobre las que se puede realizar un informe por cuenta en un mes determinado (límite flexible). |
 
 
 ## Latencias
 
 >[!NOTE]
 >
->Los tiempos de procesamiento a continuación son protecciones, no acuerdos contractuales de nivel de servicio (SLA). La latencia varía según la configuración del cliente, los volúmenes de datos y las aplicaciones de los consumidores. Los tiempos de procesamiento reales suelen ser más rápidos. Consulte su contrato de Customer Journey Analytics para conocer las condiciones contractuales y los SLA específicos. Consulte [Protecciones para la ingesta de datos](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=es) de Experience Platform para obtener más información.
+>Los tiempos de procesamiento a continuación son protecciones, no acuerdos contractuales de nivel de servicio (SLA). La latencia varía según la configuración del cliente, los volúmenes de datos y las aplicaciones de los consumidores. Los tiempos de procesamiento reales suelen ser más rápidos. Consulte su contrato de Customer Journey Analytics para conocer las condiciones contractuales y los SLA específicos. Consulte [Protecciones para la ingesta de datos](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html) de Experience Platform para obtener más información.
 
 | Flujo de datos | Latencia esperada |
 |---|---|
