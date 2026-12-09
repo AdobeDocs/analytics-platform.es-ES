@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 65%
-
+source-wordcount: '780'
+ht-degree: 64%
 ---
-
 # Etiquetas, políticas y acciones de marketing
 
 Al crear un conjunto de datos en Experience Platform, puede crear [etiquetas del uso de datos](https://experienceleague.adobe.com/es/docs/experience-platform/data-governance/labels/reference) para algunos o todos los elementos del conjunto de datos. Puede ver estas etiquetas y políticas en Customer Journey Analytics.
@@ -50,11 +48,11 @@ Las siguientes etiquetas y acciones de marketing son de especial interés para C
 
 | Etiqueta | Acción de marketing | Definición |
 |---------|----------|---------|
-| `C2` | [!UICONTROL Exportar a terceros] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden exportar a terceros si la directiva DULE correspondiente está habilitada. |
-| `C3` | [!UICONTROL Combinar con datos directamente identificables] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden combinar ni utilizar de otro modo con información directamente identificable, si la directiva DULE correspondiente está habilitada. |
-| `C8` | [!UICONTROL Analytics] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden utilizar para análisis en los sitios web o las aplicaciones de la organización, si la directiva DULE correspondiente está habilitada. |
-| `C9` | [!UICONTROL Ciencia de datos] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden utilizar en flujos de trabajo de ciencia de datos si la directiva DULE correspondiente está habilitada. |
-| `C12` | [!UICONTROL Exportación de datos] | La etiqueta y la acción de marketing asociada significan que los campos de esquema etiquetados de esta manera no se pueden exportar ni descargar desde Customer Journey Analytics (a través de creación de informes, exportación, API, etc.), si la directiva DULE correspondiente está habilitada. |
+| `C2` | [!UICONTROL Exportar a terceros] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden exportar a terceros si la directiva de etiquetas de uso de datos correspondiente está habilitada. |
+| `C3` | [!UICONTROL Combinar con datos directamente identificables] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden combinar ni utilizar de otro modo con información directamente identificable, si la directiva de etiquetas de uso de datos correspondiente está habilitada. |
+| `C8` | [!UICONTROL Analytics] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden usar para análisis en los sitios web o las aplicaciones de la organización, si la directiva de etiquetas de uso de datos correspondiente está habilitada. |
+| `C9` | [!UICONTROL Ciencia de datos] | La etiqueta y la acción de marketing asociada significan que los datos no se pueden utilizar en flujos de trabajo de ciencia de datos si la directiva de etiquetas de uso de datos correspondiente está habilitada. |
+| `C12` | [!UICONTROL Exportación de datos] | La etiqueta y la acción de marketing asociada significan que los campos de esquema etiquetados de esta manera no se pueden exportar ni descargar desde Customer Journey Analytics (a través de creación de informes, exportación, API, etc.), si la directiva de etiquetas de uso de datos correspondiente está habilitada. |
 
 >[!NOTE]
 >

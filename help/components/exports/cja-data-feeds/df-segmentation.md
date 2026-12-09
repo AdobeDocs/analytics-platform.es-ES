@@ -1,6 +1,6 @@
 ---
 title: Segmentación en fuentes de datos
-description: Obtenga información sobre cómo aplicar segmentos a fuentes de datos de Customer Journey Analytics y comprenda cómo los segmentos de intervalo de fechas interactúan con la ventana de informes de la fuente.
+description: Obtenga información sobre cómo aplicar segmentos a fuentes de datos de Customer Journey Analytics y cómo los intervalos de fechas y la ventana de procesamiento de 30 días afectan a la calificación de segmentos.
 keywords: flujo de navegación;fuente de datos;fuente de datos;segmentación;segmentos;intervalo de fechas
 feature: Components
 hide: true
@@ -23,13 +23,11 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: c7fc5df2a0fd7393b48bfe6bdfa7dccdfffde46c
+source-git-commit: 3ac48685b2139425c9954b4edc4b911296ee7cb9
 workflow-type: tm+mt
-source-wordcount: 357
+source-wordcount: '364'
 ht-degree: 0%
-
 ---
-
 
 # Segmentación en fuentes de datos
 
@@ -48,17 +46,19 @@ Cuando se configuran ambos, Customer Journey Analytics los combina; solo se incl
 
 ## Segmentos que incluyen un intervalo de fechas
 
-Puede utilizar segmentos que incluyan intervalos de fechas dentro de una fuente de datos. Sin embargo, la ventana de creación de informes siempre se define mediante la entrega programada de la fuente (por hora o por día). Si un segmento contiene un intervalo de fechas, filtra filas dentro de la ventana de fuente de datos sin desplazar ni expandir la propia ventana.
+Puede utilizar segmentos que incluyan intervalos de fechas dentro de una fuente de datos. Sin embargo, cada entrega siempre contiene los eventos en la ventana de frecuencia de la fuente (una sola hora o día). Si un segmento contiene un intervalo de fechas, filtra filas dentro de la ventana de frecuencia sin desplazar ni expandir la propia ventana.
 
 En cambio, si se aplica un segmento que incluye un intervalo de fechas, la ventana de informes activa cambia para coincidir con el intervalo de fechas del segmento.
 
-## Calificación de segmentos y el intervalo de fechas retrospectivo
+## Calificación de segmentos y la ventana de procesamiento
 
-Para los segmentos que utilizan un contenedor de persona o sesión, la calificación está determinada por la configuración **Intervalo de fechas de retrospectiva**, no solo por la ventana de envío. Si una persona se califica dentro del intervalo de fechas retrospectivas, se incluyen todos los eventos de esa persona en la ventana de envío. La configuración del contenedor determina el ámbito:
+Para los segmentos que utilizan un contenedor de persona o sesión, la calificación viene determinada por los eventos de la ventana de procesamiento, no solo por la ventana de frecuencia. La ventana de procesamiento es un periodo móvil de 30 días que precede e incluye la ventana de frecuencia. No se puede cambiar. Los eventos anteriores a la ventana de procesamiento no se tienen en cuenta.
 
-- **Contenedor de eventos**: solo se incluyen los eventos que coinciden con los criterios del segmento en la ventana de envío.
-- **Contenedor de sesión**: se incluyen todos los eventos de las sesiones de calificación dentro de la ventana de entrega, donde la calificación de la sesión se evalúa dentro del intervalo de fechas retrospectivo.
-- **Contenedor de persona**: todos los eventos de la ventana de envío se incluyen para cualquier persona que cumpla los requisitos durante el intervalo de fechas de retrospectiva.
+La configuración del contenedor determina el ámbito:
 
-Para obtener más información sobre el intervalo de fechas de retrospectiva y cómo afecta a la calificación de segmentos, consulte [Crear una fuente de datos](/help/components/exports/cja-data-feeds/create-feed.md).
+- **Contenedor de eventos**: solo se incluyen los eventos que coinciden con los criterios del segmento en la ventana de frecuencia.
+- **Contenedor de sesión**: se incluyen todos los eventos de las sesiones de calificación dentro de la ventana de frecuencia, donde la calificación de la sesión se evalúa durante la ventana de procesamiento.
+- **Contenedor de persona**: todos los eventos de la ventana de frecuencia se incluyen para cualquier persona que cumpla los requisitos durante la ventana de procesamiento.
+
+Para obtener más información sobre la ventana de procesamiento y cómo afecta a la calificación de segmentos, consulte [Comprender la ventana de procesamiento](/help/components/exports/cja-data-feeds/create-feed.md#data-feed-processing-window).
 

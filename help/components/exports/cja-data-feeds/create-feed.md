@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 6db3ace5744a4277477c2a712c12fdd9a5f57c82
+source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
 workflow-type: tm+mt
-source-wordcount: '4331'
-ht-degree: 15%
+source-wordcount: '4292'
+ht-degree: 14%
 ---
 # Creación de un feed de datos
 
@@ -69,8 +69,8 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 
 >[!CONTEXTUALHELP]
 >id="cja_datafeed_frequency_granularity"
->title="Frecuencia y granularidad"
->abstract="**Frecuencia de envío** (fuentes activas): la frecuencia con la que se envía la fuente de datos. Los envíos por hora contienen los datos correspondientes a una hora, mientras que los envíos diarios contienen los datos correspondientes a un día.<p>Cada envío también revisa una ventana móvil de procesamiento de treinta días para calificar los segmentos, calcular las sesiones y conservar los valores de dimensión. Tanto la ventana de procesamiento como el retraso en el procesamiento pueden influir en los eventos que se incluyen.</p><p>**Granularidad** (fuentes de relleno): el intervalo de tiempo que se utiliza para dividir los datos históricos. Cada fragmento contiene los datos correspondientes a un día y se entrega lo más rápido posible, no una vez al día. Este campo siempre se establece en Diario y no se puede modificar.</p>"
+>title="Frecuencia"
+>abstract="**Frecuencia de envío** (fuentes activas): la frecuencia con la que se envía la fuente de datos. Los envíos por hora contienen los datos correspondientes a una hora, mientras que los envíos diarios contienen los datos correspondientes a un día.<p>Cada envío también revisa una ventana móvil de procesamiento de treinta días para calificar los segmentos, calcular las sesiones y conservar los valores de dimensión. Tanto la ventana de procesamiento como el retraso en el procesamiento pueden influir en los eventos que se incluyen."
 
 <!-- markdownlint-enable MD034 -->
 
@@ -80,9 +80,9 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 
 1. En la barra de navegación superior, vaya a [!UICONTROL **Componentes**] > [!UICONTROL **Exportaciones**].
 
-1. Seleccione la ficha [!UICONTROL **Fuentes de datos**].
+1. Select usa la ficha [!UICONTROL **Fuentes de datos**].
 
-1. Seleccione [!UICONTROL **Crear**] en la esquina superior derecha de la pantalla.
+1. Select [!UICONTROL **Crear**] en la esquina superior derecha de la pantalla.
 
    O bien, si no se han creado fuentes de datos anteriormente, seleccione [!UICONTROL **Crear fuente de datos**] en la tabla vacía.
 
@@ -97,7 +97,7 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
    | [!UICONTROL **Nombre**] | El nombre de la fuente de datos. Los nombres deben ser únicos en la vista de datos seleccionada y pueden tener hasta 255 caracteres de longitud. <!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
    | [!UICONTROL **Etiquetas**] | Aplique cualquier etiqueta a la fuente de datos para facilitar la categorización. <!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
    | [!UICONTROL **Descripción**] | Especifique una descripción para la fuente de datos (máximo 500 caracteres). La descripción que agregue será visible al editar la fuente de datos. |
-   | [!UICONTROL **Vista de datos**] | Seleccione la vista de datos que contiene los datos que desea exportar.<p>Tenga en cuenta lo siguiente al seleccionar una vista de datos:</p> <ul><li>Si se crean varias fuentes de datos para la misma vista de datos, cada fuente de datos debe tener definiciones de columnas diferentes.</li><li>La lista de columnas disponibles depende de la empresa de inicio de sesión a la que pertenezca la vista de datos seleccionada. Si cambia la vista de datos, puede cambiar la lista de columnas disponibles. </li></ul> |
+   | [!UICONTROL **Vista de datos**] | Select muestra la vista de datos que contiene los datos que desea exportar.<p>Tenga en cuenta lo siguiente al seleccionar una vista de datos:</p> <ul><li>Si se crean varias fuentes de datos para la misma vista de datos, cada fuente de datos debe tener definiciones de columnas diferentes.</li><li>La lista de columnas disponibles depende de la empresa de inicio de sesión a la que pertenezca la vista de datos seleccionada. Si cambia la vista de datos, puede cambiar la lista de columnas disponibles. </li></ul> |
 
 1. Seleccione [!UICONTROL **Siguiente**].
 
@@ -122,8 +122,8 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 1. Agregue componentes a la configuración de la fuente de datos. El carril izquierdo muestra solo los componentes válidos para las fuentes de datos.
 
    * **Arrastrar y soltar**: arrastre los componentes desde el carril izquierdo al lienzo. Mantenga presionado **[!UICONTROL Mayús]** o **[!UICONTROL Comando]** (macOS) o **[!UICONTROL Ctrl]** (Windows) para seleccionar y arrastrar varios componentes a la vez.
-   * **Botón Más**: selecciona el icono Más ![Agregar](/help/assets/icons/Add.svg) junto a cualquier componente del carril izquierdo para agregarlo al lienzo.
-   * **[!UICONTROL Mostrar todo]**: seleccione **[!UICONTROL Mostrar todo]** en la parte inferior de la lista de componentes para abrir un cuadro de diálogo que muestre todos los componentes disponibles. Seleccione la casilla que hay junto a cada componente que desee agregar y, a continuación, seleccione **[!UICONTROL Agregar selección]**. Cuando hay una etiqueta de filtro o término de búsqueda activa en el carril izquierdo, también aparece el botón **[!UICONTROL Agregar todo]**, que le permite agregar todos los resultados filtrados a la vez.
+   * **Botón Más**: Select el icono Más ![Agregar](/help/assets/icons/Add.svg) junto a cualquier componente del carril izquierdo para agregarlo al lienzo.
+   * **[!UICONTROL Mostrar todo]**: Select **[!UICONTROL Mostrar todo]** en la parte inferior de la lista de componentes para abrir un cuadro de diálogo que muestre todos los componentes disponibles. Select marca la casilla de verificación que hay junto a cada componente que desea agregar y, a continuación, selecciona **[!UICONTROL Agregar selección]**. Cuando hay una etiqueta de filtro o término de búsqueda activa en el carril izquierdo, también aparece el botón **[!UICONTROL Agregar todo]**, que le permite agregar todos los resultados filtrados a la vez.
 
    Tenga en cuenta lo siguiente al agregar campos:
 
@@ -156,7 +156,7 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 
    1. Pase el ratón sobre un componente del lienzo y seleccione el icono de información ![Información](/help/assets/icons/InfoOutline.svg).
 
-   1. Seleccione el icono de edición ![Editar](/help/assets/icons/Edit.svg) junto al identificador y, a continuación, especifique un nuevo identificador de salida.
+   1. Select usa el icono de edición ![Editar](/help/assets/icons/Edit.svg) junto al identificador y, a continuación, especifica un nuevo identificador de salida.
 
       <!--add screenshot-->
 
@@ -166,7 +166,7 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 
    1. Debajo del panel **[!UICONTROL Vista previa del esquema]**, seleccione **[!UICONTROL Editar masivamente los ID de salida]**.
 
-   1. Seleccione **[!UICONTROL Copiar]** y, a continuación, pegue el JSON en un editor de texto u otra herramienta.
+   1. Select **[!UICONTROL Copie]** y luego pegue el JSON en un editor de texto u otra herramienta.
 
    1. Actualice los valores `id`, que son los identificadores de salida. No puede cambiar los nombres de los componentes (`name`) ni los tipos (`type` y `dataType`).
 
@@ -174,7 +174,7 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 
    1. Revise el número de ID cambiados, ID sin modificar y errores. Si hay errores, seleccione **[!UICONTROL Atrás]** para corregirlos.
 
-   1. Seleccione **[!UICONTROL Aplicar cambios]**.
+   1. Select **[!UICONTROL Aplicar cambios]**.
 
    <!--SME CHECK: How are JSON entries matched to components (order or name)? What happens if entries are reordered, removed, or added? Where are error details shown?-->
 
@@ -194,14 +194,13 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
 
    | Campo | Función |
    |---------|----------|
-   | [!UICONTROL **Tipo de fuente**] | Seleccione el tipo de fuente que desea crear:<ul><li>[!UICONTROL **Fuente activa**]: exporta datos actuales y futuros.</li><li>[!UICONTROL **Fuente de relleno**]: Exporta datos históricos. </li></ul> |
+   | [!UICONTROL **Tipo de fuente**] | Select el tipo de fuente que desea crear:<ul><li>[!UICONTROL **Fuente activa**]: Exporta los datos actuales y futuros cada hora para la fuente por hora o cada día para las fuentes diarias, en función de la ventana de frecuencia.</li><li>[!UICONTROL **Fuente de relleno**]: Exporta datos históricos. Al utilizar una fuente de relleno, los datos históricos se dividen en fragmentos, y cada fragmento contiene datos de un día completo, de medianoche a medianoche en el huso horario de la vista de datos. Los datos se agrupan por día, no se entregan una vez al día. Los datos de relleno se entregan lo más rápido posible.</p></li></ul> |
    | [!UICONTROL **Fecha de inicio**] | La fecha en la que comienza la fuente de datos. Para las fuentes en directo, debe ser hoy o una fecha futura. Para las fuentes de relleno, debe ser una fecha pasada dentro del período de retención de datos de la vista de datos. La fecha de inicio se basa en la zona horaria de la vista de datos. |
    | [!UICONTROL **Fecha de caducidad**] <br/>Disponible solo para las fuentes en directo | La fecha en la que caduca la fuente de datos y ya no se ejecuta. La fecha se basa en la zona horaria de la vista de datos. |
    | [!UICONTROL **Fecha de finalización**]<br/> Disponible solo para fuentes de relleno | La fecha en la que finaliza la fuente de datos. La fecha de finalización no puede ser futura. La fecha se basa en la zona horaria de la vista de datos. |
-   | [!UICONTROL **Frecuencia**]<br/> Disponible solo para las fuentes en directo | Seleccione la frecuencia con la que se debe enviar la fuente de datos. Los eventos con marcas de tiempo incluidas en la ventana de frecuencia se incluyen en la entrega de fuentes de datos. <p>Seleccione esta opción para incluir datos de una hora o datos de un día.</p><ul><li>**Diario**: las fuentes contienen datos de un día completo, de medianoche a medianoche en el huso horario de la vista de datos.</li><li>**Por hora**: las fuentes contienen datos de una sola hora.</li></ul> <p>Cada entrega también utiliza un período de procesamiento móvil de 30 días, que precede e incluye la ventana de frecuencia, para calificar segmentos, calcular sesiones y mantener valores de dimensión. Tanto la ventana de procesamiento como la configuración [!UICONTROL **Demora del procesamiento**] pueden afectar a los eventos que se incluyen. Para obtener más información, consulte [Comprender la ventana de procesamiento](#data-feed-processing-window) y [Comprender el retraso del procesamiento](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Granularidad**]<br/> Disponible solo para fuentes de relleno | Intervalo de tiempo utilizado para dividir los datos históricos en fragmentos. Cada fragmento contiene datos de un día completo, desde la medianoche hasta la medianoche en el huso horario de la vista de datos. <p>La granularidad determina cómo se agrupan los datos, no con qué frecuencia se envían. Los datos de relleno se entregan lo más rápido posible, no una vez al día.</p><p>Este campo siempre está establecido en [!UICONTROL **Daily**] y no se puede modificar.</p> |
+   | [!UICONTROL **Frecuencia**]<br/> Disponible solo para las fuentes en directo | Select indica con qué frecuencia se debe enviar la fuente de datos. Los eventos con marcas de tiempo incluidas en la ventana de frecuencia se incluyen en la entrega de fuentes de datos. <p>Select para incluir datos de una hora o de un día de duración.</p><ul><li>**Diario**: las fuentes contienen datos de un día completo, de medianoche a medianoche en el huso horario de la vista de datos.</li><li>**Por hora**: las fuentes contienen datos de una sola hora.</li></ul> <p>Cada entrega también utiliza un período de procesamiento móvil de 30 días, que precede e incluye la ventana de frecuencia, para calificar segmentos, calcular sesiones y mantener valores de dimensión. Tanto la ventana de procesamiento como la configuración [!UICONTROL **Demora del procesamiento**] pueden afectar a los eventos que se incluyen. Para obtener más información, consulte [Comprender la ventana de procesamiento](#data-feed-processing-window) y [Comprender el retraso del procesamiento](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Retraso de procesamiento**] | La cantidad de tiempo que Customer Journey Analytics espera antes de procesar un archivo de fuente de datos. Los eventos que llegan tarde y que se producen durante el período de tiempo de retraso del procesamiento se incluyen en la fuente de datos. <p>Elija un retraso que sea lo suficientemente largo como para que los datos más lentos de su conexión terminen de procesarse. Si el retraso es demasiado corto, los datos que aún se están procesando no se incluirán en el archivo de la fuente de datos.</p><p>El retraso mínimo del procesamiento es de dos horas. El valor predeterminado se basa en los conjuntos de datos de la conexión. Por ejemplo, si la vinculación está habilitada, el valor predeterminado es de 6 horas. Algunos tipos de datos requieren un retraso más largo. El retraso que elija dependerá de los tipos de datos de la conexión, como datos de flujo continuo, por lotes, vinculados, búsqueda o de perfil.</p><p>Antes de configurar esta opción, vea los detalles y ejemplos descritos en la sección siguiente, [Comprenda el retraso de procesamiento](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Formato de compresión**] | Seleccione el formato de compresión para los archivos de salida de Parquet enviados a su destino de nube. Elija entre los siguientes formatos:<ul><li>[!UICONTROL **Rápido**]: Compresión y descompresión rápidas con tamaños de archivo moderados. Ampliamente compatible con plataformas de datos modernas como BigQuery, Snowflake y Apache Spark.</li><li>[!UICONTROL **GZip**]: Ampliamente compatible, incluso con herramientas que no admiten Snappy de forma nativa. Se recomienda si la canalización descendente requiere un estándar de compresión ampliamente reconocido.</li><li>[!UICONTROL **Z Standard (Zstd)**]: Alta eficiencia de compresión con descompresión rápida. Adecuado si minimizar el tamaño del archivo es una prioridad y sus herramientas admiten Zstd.</li></ul><p>Todos los formatos comprimen los datos dentro de cada archivo de Parquet, una columna a la vez, de modo que el almacén de datos aún puede leer solo las columnas que necesita una consulta.</p><p>Para obtener información sobre las ventajas de Parquet y cómo consultar o cargar los archivos después de enviarlos, vea [Trabajar con archivos de Parquet en las fuentes de datos](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
+   | [!UICONTROL **Formato de compresión**] | Select usa el formato de compresión para los archivos de salida de Parquet que se envían a su destino de nube. Elija entre los siguientes formatos:<ul><li>[!UICONTROL **Rápido**]: Compresión y descompresión rápidas con tamaños de archivo moderados. Ampliamente compatible con plataformas de datos modernas como BigQuery, Snowflake y Apache Spark.</li><li>[!UICONTROL **GZip**]: Ampliamente compatible, incluso con herramientas que no admiten Snappy de forma nativa. Se recomienda si la canalización descendente requiere un estándar de compresión ampliamente reconocido.</li><li>[!UICONTROL **Z Standard (Zstd)**]: Alta eficiencia de compresión con descompresión rápida. Adecuado si minimizar el tamaño del archivo es una prioridad y sus herramientas admiten Zstd.</li></ul><p>Todos los formatos comprimen los datos dentro de cada archivo de Parquet, una columna a la vez, de modo que el almacén de datos aún puede leer solo las columnas que necesita una consulta.</p><p>Para obtener información sobre las ventajas de Parquet y cómo consultar o cargar los archivos después de enviarlos, vea [Trabajar con archivos de Parquet en las fuentes de datos](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. En la ficha [!UICONTROL **Delivery**], en la sección [!UICONTROL **Destination**], configure el destino al que desea enviar los datos.
 
@@ -221,8 +220,8 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
    | Campo | Función |
    |---------|----------|
    | [!UICONTROL **Ver destinos para todos los usuarios**] | Si es administrador del sistema, puede activar esta opción para ver los destinos creados por todos los usuarios de su organización. Cuando esta opción está desactivada, solo se muestran los destinos que ha creado. |
-   | [!UICONTROL **Cuenta**] | Realice cualquiera de los siguientes pasos:<ul><li>**Usar una cuenta existente:** Seleccione el menú desplegable situado junto al campo **[!UICONTROL Cuenta]**. O bien, empiece a escribir el nombre de la cuenta y, a continuación, selecciónela en el menú desplegable. <p>Las cuentas solo están disponibles si las ha configurado o si se comparten con una organización de la que forma parte.</p></li><li>**Crear una nueva cuenta:** Seleccione **[!UICONTROL Agregar cuenta]** en el menú desplegable **[!UICONTROL Cuenta]**. Para obtener información sobre cómo configurar la cuenta, consulte [Configurar cuentas de exportación en la nube](/help/components/exports/cloud-export-accounts.md).</li></ul> |
-   | [!UICONTROL **Ubicación**] | Realice cualquiera de los siguientes pasos:<ul><li>**Usar una ubicación existente:** Seleccione el menú desplegable situado junto al campo **[!UICONTROL Ubicación]**. O bien, empiece a escribir el nombre de la ubicación y, a continuación, selecciónela en el menú desplegable.</li><li>**Crear una nueva ubicación:** Seleccione **[!UICONTROL Agregar ubicación]** en el menú desplegable **[!UICONTROL Ubicación]**. Para obtener información sobre cómo configurar la ubicación, consulte [Configurar ubicaciones de exportación de la nube](/help/components/exports/cloud-export-locations.md).</li></ul> |
+   | [!UICONTROL **Cuenta**] | Realice cualquiera de los siguientes pasos:<ul><li>**Use una cuenta existente:** Select en el menú desplegable situado junto al campo **[!UICONTROL Cuenta]**. O bien, empiece a escribir el nombre de la cuenta y, a continuación, selecciónela en el menú desplegable. <p>Las cuentas solo están disponibles si las ha configurado o si se comparten con una organización de la que forma parte.</p></li><li>**Crear una nueva cuenta:** Select **[!UICONTROL Agregar cuenta]** dentro del menú desplegable **[!UICONTROL Cuenta]**. Para obtener información sobre cómo configurar la cuenta, consulte [Configurar cuentas de exportación en la nube](/help/components/exports/cloud-export-accounts.md).</li></ul> |
+   | [!UICONTROL **Ubicación**] | Realice cualquiera de los siguientes pasos:<ul><li>**Use una ubicación existente:** Select en el menú desplegable situado junto al campo **[!UICONTROL Ubicación]**. O bien, empiece a escribir el nombre de la ubicación y, a continuación, selecciónela en el menú desplegable.</li><li>**Crear una nueva ubicación:** Select **[!UICONTROL Agregar ubicación]** dentro del menú desplegable **[!UICONTROL Ubicación]**. Para obtener información sobre cómo configurar la ubicación, consulte [Configurar ubicaciones de exportación de la nube](/help/components/exports/cloud-export-locations.md).</li></ul> |
    | [!UICONTROL **Anular ruta de acceso o nombre de archivo predeterminado**] | Active esta opción para anular la ruta predeterminada o el nombre de archivo definido para la ubicación seleccionada. La anulación solo se aplica a este feed de datos y determina a qué lugar se envían los archivos del feed de datos.<p>Cuando esta opción está habilitada, se muestra el campo [!UICONTROL **Ruta de acceso o nombre de archivo**].</p> |
    | [!UICONTROL **Ruta de acceso o nombre de archivo**]<br/> Disponible únicamente cuando está habilitada la opción [!UICONTROL **Anular ruta de acceso o nombre de archivo predeterminado**] | Especifique una ruta de acceso o un nombre de archivo (o ambos) para determinar dónde se enviarán los archivos en la ubicación seleccionada. Para guardar archivos en la carpeta de nivel superior de la ubicación, especifique `/`.<p>En el caso de las fuentes activas, puede utilizar cualquiera de las siguientes variables para hacer dinámica la ruta de acceso o el nombre de archivo:</p><ul><li>**{yyyy}**: año natural de 4 dígitos (distingue mayúsculas de minúsculas)</li><li>**{yy}**: año natural de 2 dígitos (distingue mayúsculas de minúsculas)</li><li>**{MM}**: mes de 2 dígitos (distingue mayúsculas de minúsculas)</li><li>**{dd}**: día de 2 dígitos (distingue mayúsculas de minúsculas)</li><li>**{HH}**: hora de 2 dígitos (distingue mayúsculas de minúsculas)</li><li>**{mm}**: minutos de 2 dígitos (distingue mayúsculas de minúsculas)</li><li>**{ss}**: segundos de 2 dígitos (distingue mayúsculas de minúsculas)</li><li>**{fff}**: nanosegundos de 3 dígitos (distingue mayúsculas de minúsculas)</li><li>**{instance_id}**: UUID de solicitud (instancia)</li><li>**{export_id}**: UUID de exportación (programación)</li><li>**{idx}**: inicio del índice desde 0 (incrementado para cada archivo)</li><li>**{total}**: número total de archivos para todo el trabajo de transferencia</li><li>**{completion_millis}**: tiempo de transferencia en milisegundos</li></ul><p>Por ejemplo, si especifica `${yyyy}/${MM}/${dd}/my-feed-${instance_id}-${idx}`, una fuente activa que se entregue el 15 de enero de 2027 tendría la siguiente ruta de acceso y nombre de archivo: `[prefix_folder_name]/2027/01/15/my-feed-[UUID]-1.parquet`</p> |
    | [!UICONTROL **Notificar problemas, cuando se complete y cuando caduque**] | Especifique una o varias direcciones de correo electrónico a las que se debe enviar una notificación cuando se haya completado la fuente de datos, cuando esté a punto de caducar o detecten problemas. Separe varias direcciones de correo electrónico con una coma. |
@@ -280,7 +279,7 @@ La ventana de procesamiento limita la persistencia para cada configuración de c
 
 * [!UICONTROL **Sesión**]: los valores persisten hasta el final de la sesión. Si se inicia una sesión antes de la ventana de procesamiento, no se tienen en cuenta los valores establecidos antes de la ventana de procesamiento.
 * [!UICONTROL **Ventana de informes de personas**]: se usa la ventana de procesamiento de 30 días como caducidad. Solo persisten los valores configurados dentro de la ventana de procesamiento.
-* [!UICONTROL **Tiempo personalizado**]: los valores persisten para el tiempo personalizado establecido en la dimensión. Si el tiempo personalizado supera la ventana de procesamiento de 30 días, la fuente de datos retrocede antes del inicio de la ventana de procesamiento (hasta 90 días) para que los valores de dimensión establecidos antes de la ventana de procesamiento puedan persistir en eventos en la entrega.
+* [!UICONTROL **Tiempo personalizado**]: los valores persisten para el tiempo personalizado establecido en la dimensión. Si el tiempo personalizado supera la ventana de procesamiento de 30 días, la fuente de datos retrocede antes del inicio de la ventana de procesamiento (hasta 90 días o hasta 13 meses en B2B edition) para que los valores de dimensión establecidos antes de la ventana de procesamiento puedan persistir en eventos en la entrega.
 
   <!--FOLLOW-UP: Remove this note when the persistence back-end change (AN-495620) ships. Also remove the matching sentence in df-comparison-workspace.md (Dimension persistence bullet).-->
 
