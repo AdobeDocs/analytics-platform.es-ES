@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Información general sobre Content Analytics
 
@@ -105,7 +103,7 @@ Los datos de medios de pago se recopilan en conjuntos de datos diariamente desde
 
 >[!NOTE]
 >
->Si tiene licencia para el complemento Escudo de seguridad y privacidad, tenga en cuenta que el etiquetado DULE o las claves gestionadas por el cliente no cubren las experiencias y los recursos sujetos a Content Analytics. Además, Content Analytics no es un servicio compatible con HIPAA.
+>Si tiene licencia para el complemento Escudo de seguridad y privacidad, tenga en cuenta que las etiquetas de uso de datos o las claves gestionadas por el cliente no cubren las experiencias y los recursos sujetos a Content Analytics. Además, Content Analytics no es un servicio compatible con HIPAA.
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Los datos de medios de pago se recopilan en conjuntos de datos diariamente desde
 >
 >Informes de [Content Analytics](report/report.md)
 >[Configuración de Content Analytics](config/configuration.md)
->[Cálculo de salidas hacia otro sitio y tasa de salidas hacia otro sitio en Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=es&lang=es)
+>[Cálculo de salidas hacia otro sitio y tasa de salidas hacia otro sitio en Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?lang=es)
 >
 
