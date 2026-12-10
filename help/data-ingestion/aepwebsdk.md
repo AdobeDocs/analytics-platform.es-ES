@@ -315,7 +315,7 @@ Para crear y configurar la extensión del SDK web de Adobe Experience Platform, 
 
    Seleccione **[!UICONTROL Guardar]**.
 
-Consulte [Configurar la extensión del SDK web de Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html) para obtener más información.
+Consulte [Configurar la extensión del SDK web de Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html?lang=es) para obtener más información.
 
 Web SDK obtiene el ECID de Edge Network, por lo que no es necesario agregar la extensión de etiqueta [!UICONTROL Experience Cloud ID Service] a su propiedad.
 
@@ -343,7 +343,7 @@ Para definir un elemento de datos de nombre de página, debe hacer lo siguiente:
 
      ![Crear un elemento de fecha mediante información de página](./assets/create-dataelement-1.png)
 
-     Alternativamente, si su sitio usa la [capa de datos del cliente de Adobe](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), podría haber usado un valor de la capa de datos en su lugar. Instale la extensión de capa de datos del cliente de Adobe y, a continuación, utilice su tipo de elemento de datos [estado calculado de la capa de datos](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con una ruta como `page.name`.
+     Alternativamente, si su sitio usa la [capa de datos del cliente de Adobe](https://experienceleague.adobe.com/es/docs/experience-platform/collection/acdl/overview), podría haber usado un valor de la capa de datos en su lugar. Instale la extensión de capa de datos del cliente de Adobe y, a continuación, utilice su tipo de elemento de datos [estado calculado de la capa de datos](https://experienceleague.adobe.com/es/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con una ruta como `page.name`.
 
    - Seleccione **[!UICONTROL Guardar]**.
 

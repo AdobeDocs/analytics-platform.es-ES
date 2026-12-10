@@ -96,7 +96,7 @@ Los pasos básicos para enviar toda la capa de datos a Customer Journey Analytic
 
 1. Configure la implementación para enviar datos a Adobe en el momento deseado y configure la carga útil JSON para que sea la capa de datos en su totalidad.
 
-   Si su sitio utiliza la capa de datos del cliente de Adobe, envíe su estado calculado en el objeto `data`. Ver [Enviar la capa de datos para su asignación en el conjunto de datos](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data).
+   Si su sitio utiliza la capa de datos del cliente de Adobe, envíe su estado calculado en el objeto `data`. Ver [Enviar la capa de datos para su asignación en el conjunto de datos](https://experienceleague.adobe.com/es/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Asigne cada elemento de capa de datos al campo XDM deseado.
 
