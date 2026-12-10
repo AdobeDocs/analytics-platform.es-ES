@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 Utilice esta página para comparar las herramientas de creación de informes y exportación de Customer Journey Analytics en atributos clave para ayudarle a elegir la herramienta adecuada para sus necesidades de análisis o exportación de datos.
 
-| Nombre del producto y vínculo de ayuda | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Exportación de tablas completas](/help/analysis-workspace/export/export-cloud.md) | [Fuentes de datos](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | Extensión de BI | Compañero |
+| Nombre del producto y vínculo de ayuda | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Exportación de tablas completas](/help/analysis-workspace/export/export-cloud.md) | [Fuentes de datos](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | Extensión de BI | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **Método de acceso** | Explorador | Microsoft Excel | Explorador | Configurar mediante el explorador | Herramientas de API de RESTful | Herramientas compatibles con MCP | Herramientas de BI | Herramientas compatibles con MCP |
 | **Granularidad de los datos** | Agregado | Agregado | Agregado | Evento | Agregado | Agregado | Agregado | Agregado |
 | **ECID disponible** | No | No | No | Sí | No | No | No | No |
 | **Marca de tiempo disponible** | No | No | No | Sí | No | No | No | No |
 | **Nivel de procesamiento** | Procesamiento completo | Procesamiento completo, con informe en tiempo real independiente | Procesamiento completo | Procesamiento completo | Procesamiento completo | Procesamiento completo | Procesamiento completo | Procesamiento completo |
-| **Donde se aplica el filtrado de bots** | Dentro del [flujo de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) o dentro de [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | Dentro del [flujo de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) o dentro de [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | Dentro del [flujo de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) o dentro de [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | Dentro del [flujo de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) o dentro de [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) |  |  | Dentro del [flujo de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) o dentro de [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | |
+| **Donde se aplica el filtrado de bots** <br> [Más información](/help/data-views/create-dataview.md#segment-settings) | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos |
 | **Límite de fila visible (antes de la paginación)** | 400 | 50,000 | Límite de 3 millones, 30 millones, 150 millones o 300 millones, según el nivel | Depende del nivel | 50,000 | 50,000 | 50,000 | 50,000 |
 | **Vistas de datos múltiples** | Sí, un proyecto puede contener datos de varias vistas de datos | Sí, un proyecto puede contener datos de varias vistas de datos | No, una exportación solo puede contener datos de una vista de datos | No, una exportación solo puede contener datos de una vista de datos | No, cada consulta solo puede hacer referencia a una vista de datos | No, cada consulta solo puede hacer referencia a una vista de datos | No, cada consulta solo puede hacer referencia a una vista de datos | Sí, si el usuario lo solicita |
 | **Número de columnas de dimensión** | Hasta 5 | ? | Hasta 10 | Ilimitado | Hasta 5 | ? | ? | ? |

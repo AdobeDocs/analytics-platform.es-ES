@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # Añada la lógica de recopilación de datos XDM a la etiqueta {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ Para definir un elemento de datos de nombre de página:
 
      ![Crear un elemento de fecha mediante información de página](assets/create-dataelement-1.png)
 
-     Como alternativa, podría haber utilizado el valor de una variable de la capa de datos, por ejemplo `pageName`, y el tipo de elemento de datos [!UICONTROL Variable JavaScript] para definir el elemento de datos.
-
-     ![Crear elementos de datos mediante la variable Javascript](assets/create-dataelement-2.png)
+     Alternativamente, si su sitio usa la [capa de datos del cliente de Adobe](https://experienceleague.adobe.com/es/docs/experience-platform/collection/acdl/overview), podría haber usado un valor de la capa de datos en su lugar. Instale la extensión de capa de datos del cliente de Adobe y, a continuación, utilice su tipo de elemento de datos [estado calculado de la capa de datos](https://experienceleague.adobe.com/es/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con una ruta como `page.name`.
 
 1. Seleccione **[!UICONTROL Guardar]**.
 

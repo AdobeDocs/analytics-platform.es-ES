@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # Campos derivados {#derived-fields}
 
@@ -392,6 +392,8 @@ Para utilizar la plantilla, debe especificar los parámetros correctos para cada
 ### Detección de bots simples {#botdetection}
 
 Esta plantilla de función implementa la identificación de bots ligeros.
+
+Si recopila datos a través de Edge Network con la [detección de bots de secuencia de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) habilitada, los eventos ya incluyen una puntuación de bots con la que puede segmentar directamente. Consulte [Configuración (segmentos)](/help/data-views/create-dataview.md#segment-settings).
 
 +++ Detalles
 

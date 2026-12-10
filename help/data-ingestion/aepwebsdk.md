@@ -45,10 +45,10 @@ topic_v2:
     internal-label: Data management
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3516'
-ht-degree: 82%
+source-wordcount: '3551'
+ht-degree: 80%
 ---
 # Ingesta de datos mediante Web SDK
 
@@ -93,7 +93,7 @@ Para configurar el esquema:
 
 1. Seleccione **[!UICONTROL Crear esquema]**.
 
-1. En el paso Seleccionar una clase del asistente Crear esquema:
+1. En Select, un paso de clase del asistente Crear esquema:
 
    1. Seleccione **[!UICONTROL Evento de experiencia]**.
 
@@ -343,9 +343,7 @@ Para definir un elemento de datos de nombre de página, debe hacer lo siguiente:
 
      ![Crear un elemento de fecha mediante información de página](./assets/create-dataelement-1.png)
 
-     Como alternativa, podría haber utilizado el valor de una variable de la capa de datos, por ejemplo `pageName`, y el tipo de elemento de datos [!UICONTROL Variable JavaScript] para definir el elemento de datos.
-
-     ![Crear elementos de datos mediante la variable Javascript](./assets/create-dataelement-2.png)
+     Alternativamente, si su sitio usa la [capa de datos del cliente de Adobe](https://experienceleague.adobe.com/es/docs/experience-platform/collection/acdl/overview), podría haber usado un valor de la capa de datos en su lugar. Instale la extensión de capa de datos del cliente de Adobe y, a continuación, utilice su tipo de elemento de datos [estado calculado de la capa de datos](https://experienceleague.adobe.com/es/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) con una ruta como `page.name`.
 
    - Seleccione **[!UICONTROL Guardar]**.
 
