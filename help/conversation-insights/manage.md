@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 6%
@@ -91,9 +91,9 @@ Para editar una configuración existente de Perspectivas de conversación:
 
 1. Realice una de las siguientes acciones:
 
-   * Seleccione el nombre de la configuración que desea editar.
-   * Seleccione la casilla de verificación situada junto a la configuración que desee editar y, a continuación, seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** en la barra de acciones azul.
-   * Seleccione ![Más](/help/assets/icons/More.svg) para la configuración que desee editar. En el menú contextual, seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]**.
+   * Select especifica el nombre de la configuración que desea editar.
+   * Select marca la casilla de verificación que está junto a la configuración que deseas editar y, a continuación, selecciona ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** en la barra de acciones azul.
+   * Select ![Más](/help/assets/icons/More.svg) para la configuración que desea editar. En el menú contextual, seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]**.
 
 1. Utilice el cuadro de diálogo [**[!UICONTROL Configuración / _nombre de la configuración_]**](./configure.md) para administrar las perspectivas de conversación.
 
@@ -103,7 +103,7 @@ Para eliminar una configuración de Perspectivas de conversación existente:
 
 1. Realice una de las siguientes acciones:
 
-   * Seleccione la casilla de verificación situada junto a la configuración que desee eliminar y, a continuación, seleccione ![Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]** en la barra de acciones azul.
-   * Seleccione ![Más](/help/assets/icons/More.svg) para la configuración que desee editar. En el menú contextual, seleccione ![Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]**.
+   * Select selecciona la casilla de verificación que hay junto a la configuración que deseas eliminar y, a continuación, selecciona ![Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]** en la barra de acciones azul.
+   * Select ![Más](/help/assets/icons/More.svg) para la configuración que desea editar. En el menú contextual, seleccione ![Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]**.
 
 1. En el cuadro de diálogo **[!UICONTROL Eliminar configuración]**, seleccione **[!UICONTROL Eliminar]** para eliminar la configuración. Seleccione **[!UICONTROL Cancelar]** para cancelar.
