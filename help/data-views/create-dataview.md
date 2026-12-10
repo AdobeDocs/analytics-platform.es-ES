@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # Creación o edición de una vista de datos
 
@@ -53,7 +53,7 @@ La creación de una vista de datos implica crear métricas y dimensiones a parti
 
 >[!BEGINSHADEBOX]
 
-Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Crear o editar una vista de datos](https://experienceleague.adobe.com/es/docs/customer-journey-analytics-learn/tutorials/data-views/overview-of-configuring-data-views-for-cja){target="_blank"} para ver un vídeo de demostración.
+Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Crear o editar una vista de datos](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/data-views/overview-of-configuring-data-views-for-cja){target="_blank"} para ver un vídeo de demostración.
 
 >[!ENDSHADEBOX]
 
@@ -130,7 +130,7 @@ Esta sección solo está visible para los administradores que están aprovisiona
 
 <!-- markdownlint-enable MD034 -->
 
-Seleccione **[!UICONTROL Habilitar para Data Insights Agent]** para habilitar la vista de datos para Data Insights Agent. Data Insights Agent es un agente de conversación de IA generativo que le ayuda a analizar rápidamente sus datos con mensajes de texto. El agente crea visualizaciones relevantes en Analysis Workspace utilizando componentes de la vista de datos y utilizando los datos reales.
+Select **[!UICONTROL Habilite para Data Insights Agent]** para habilitar la vista de datos para Data Insights Agent. Data Insights Agent es un agente de conversación de IA generativo que le ayuda a analizar rápidamente sus datos con mensajes de texto. El agente crea visualizaciones relevantes en Analysis Workspace utilizando componentes de la vista de datos y utilizando los datos reales.
 
 
 ### Calendario
@@ -172,17 +172,17 @@ Designa el nombre de los contenedores para la vista de datos. Los nombres de con
 
 | Nombre del contenedor | Nombre para mostrar (predeterminado) | Descripción |
 | --- | --- | --- |
-| globalAccount | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Cuenta global &#x200B;]** | El contenedor de [!UICONTROL Cuenta global] incluye todas las sesiones y eventos de cuentas globales dentro del lapso de tiempo especificado. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
+| globalAccount | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Cuenta global ]** | El contenedor de [!UICONTROL Cuenta global] incluye todas las sesiones y eventos de cuentas globales dentro del lapso de tiempo especificado. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
 | persona | **[!UICONTROL Persona]** | El contenedor [!UICONTROL Persona] incluye todas las sesiones y eventos de las personas en un lapso de tiempo específico. Si su organización utiliza un término diferente (por ejemplo, visitante o usuario), puede cambiar el nombre del contenedor aquí. |
 | sesión | **[!UICONTROL Sesión]** | El contenedor [!UICONTROL Sesión] le permite identificar interacciones de páginas, campañas o conversiones para una sesión específica. Puede cambiar el nombre de este contenedor a Visita o a cualquier otro término que prefiera. |
-| oportunidad | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Oportunidad &#x200B;]** | El contenedor [!UICONTROL Oportunidad] incluye todas las visitas y vistas de página de los visitantes en un lapso de tiempo específico. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
-| purchaseGroup | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Grupo de compra &#x200B;]** | El contenedor [!UICONTROL Grupo de compras] incluye todas las visitas y vistas de página de los visitantes en un lapso de tiempo específico. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
+| oportunidad | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Oportunidad ]** | El contenedor [!UICONTROL Oportunidad] incluye todas las visitas y vistas de página de los visitantes en un lapso de tiempo específico. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
+| purchaseGroup | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Grupo de compra ]** | El contenedor [!UICONTROL Grupo de compras] incluye todas las visitas y vistas de página de los visitantes en un lapso de tiempo específico. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
 | evento | **[!UICONTROL Evento]** | El contenedor [!UICONTROL Evento] define eventos individuales en un conjunto de datos. Si su organización utiliza un término diferente (por ejemplo, Hits o Vistas de página), puede cambiar el nombre del contenedor aquí. |
-| account | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Cuenta &#x200B;]** | El contenedor [!UICONTROL Cuenta] incluye todas las sesiones y eventos de las cuentas dentro del lapso de tiempo especificado. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
+| account | [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/es/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Cuenta ]** | El contenedor [!UICONTROL Cuenta] incluye todas las sesiones y eventos de las cuentas dentro del lapso de tiempo especificado. Si su organización utiliza un término diferente, puede cambiar el nombre del contenedor aquí. |
 
 Para cambiar el nombre de los contenedores del sistema:
 
-1. Seleccione ![Editar](/help/assets/icons/Edit.svg) para editar el **[!UICONTROL nombre para mostrar]** del contenedor.
+1. Select ![Edit](/help/assets/icons/Edit.svg) para editar el **[!UICONTROL nombre para mostrar]** del contenedor.
 1. Defina un nuevo nombre para el contenedor.
 1. Seleccione **[!UICONTROL Guardar]**.
 
@@ -197,16 +197,16 @@ Agrega contenedores personalizados a su vista de datos para que pueda usar estos
 
 Para agregar un contenedor personalizado:
 
-1. Seleccione **[!UICONTROL Agregar contenedor personalizado]**.
+1. Select **[!UICONTROL Agregar contenedor personalizado]**.
 1. En el diálogo **[!UICONTROL Agregar contenedor]**:
-   1. Seleccione un contenedor del menú desplegable **[!UICONTROL Contenedor]**. Por ejemplo: **[!UICONTROL productListItems.productCategories]**. Tras la selección, verá valores actualizados para **[!UICONTROL Ruta de esquema]** y **[!UICONTROL Tipo de esquema]**.
+   1. Select usa un contenedor del menú desplegable **[!UICONTROL Contenedor]**. Por ejemplo: **[!UICONTROL productListItems.productCategories]**. Tras la selección, verá valores actualizados para **[!UICONTROL Ruta de esquema]** y **[!UICONTROL Tipo de esquema]**.
 
    1. Escriba un **[!UICONTROL nombre para mostrar]** para el contenedor. Por ejemplo: `Product Categories`.
    1. Seleccione **[!UICONTROL Guardar]**.
 
 Para editar un contenedor personalizado:
 
-1. Seleccione ![Más](/help/assets/icons/More.svg) para el contenedor personalizado en la columna **[!UICONTROL Nombre para mostrar]**.
+1. Select ![Más](/help/assets/icons/More.svg) para el contenedor personalizado en la columna **[!UICONTROL Nombre para mostrar]**.
 1. Seleccione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** en el menú contextual.
 1. En el diálogo **[!UICONTROL Editar contenedor]**:
    1. Modifique **[!UICONTROL Contenedor]**, **[!UICONTROL Nombre para mostrar]** o ambos.
@@ -214,8 +214,8 @@ Para editar un contenedor personalizado:
 
 Para eliminar un contenedor personalizado:
 
-1. Seleccione ![Más](/help/assets/icons/More.svg) para el contenedor personalizado en la columna Nombre para mostrar.
-1. Seleccione ![Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]** del menú contextual.
+1. Select ![Más](/help/assets/icons/More.svg) para el contenedor personalizado en la columna Nombre para mostrar.
+1. Select ![Eliminar](/help/assets/icons/Delete.svg) **[!UICONTROL Eliminar]** del menú contextual.
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ Para eliminar un contenedor personalizado:
 
 Para cambiar la lista de contenedores personalizados:
 
-1. Seleccione ![ColumnSetting](/help/assets/icons/ColumnSetting.svg).
+1. Select ![ColumnSetting](/help/assets/icons/ColumnSetting.svg).
 1. En **[!UICONTROL Personalizar tabla]**:
-   1. Seleccione las columnas que desea mostrar.
+   1. Select las columnas que se van a mostrar.
    1. Seleccione **[!UICONTROL Guardar]**.
 
 
@@ -269,7 +269,7 @@ Si arrastra una carpeta de campos del esquema desde el carril izquierdo, los cam
 
 ### Duplicado de métricas o dimensiones
 
-Duplicar métricas o dimensiones y luego modificar configuraciones específicas es una manera eficaz de crear varias métricas o dimensiones a partir de un único campo de esquema. Seleccione la configuración [!UICONTROL Duplicate] debajo del nombre de la métrica o dimensión en la parte superior derecha. Modifique la nueva métrica o dimensión, y guárdela con un nombre más descriptivo.
+Duplicar métricas o dimensiones y luego modificar configuraciones específicas es una manera eficaz de crear varias métricas o dimensiones a partir de un único campo de esquema. Select muestra la configuración [!UICONTROL Duplicate] debajo del nombre de la métrica o dimensión en la parte superior derecha. Modifique la nueva métrica o dimensión, y guárdela con un nombre más descriptivo.
 
 ### Filtrado de campos de esquema o conjuntos de datos
 
@@ -340,8 +340,8 @@ La sección **[!UICONTROL Componentes incluidos]** contiene la lista de **[!UICO
 
   * **[!UICONTROL Tipo de datos]**: puede seleccionar uno o más de los siguientes tipos de datos: [!UICONTROL Cadena], [!UICONTROL Entero], [!UICONTROL Corto], [!UICONTROL Booleano], [!UICONTROL Doble], [!UICONTROL Byte], [!UICONTROL Largo], [!UICONTROL Fecha] o [!UICONTROL Fecha-hora].
   * **[!UICONTROL Conjuntos de datos]**: seleccione uno o más conjuntos de datos.
-  * **[!UICONTROL Control de datos]**: seleccione una o más etiquetas de las [!UICONTROL etiquetas personalizadas], [!UICONTROL etiquetas de contrato], [!UICONTROL etiquetas de identidad], [!UICONTROL etiquetas de confidencialidad], [!UICONTROL ecosistema de socios] o subcategorías de [!UICONTROL directivas].
-  * **[!UICONTROL Otro]** - Seleccione una o más de las siguientes opciones:
+  * **[!UICONTROL Control de datos]**: Select usa una o más etiquetas de las [!UICONTROL etiquetas personalizadas], [!UICONTROL etiquetas de contrato], [!UICONTROL etiquetas de identidad], [!UICONTROL etiquetas de confidencialidad], [!UICONTROL ecosistema de socios] o subcategorías de [!UICONTROL directivas].
+  * **[!UICONTROL Otro]** - Select una o más de las siguientes opciones:
 
     * [!UICONTROL Contiene datos]
 
@@ -363,7 +363,7 @@ La sección **[!UICONTROL Componentes incluidos]** contiene la lista de **[!UICO
 
    Configuración de la ![vista de datos](assets/dataview-settings.png)
 
-1. Configure los segmentos para aplicarlos a toda la vista de datos. Consulte [Configuración (segmentos)](#settings-filters) más abajo.
+1. Configure los segmentos para aplicarlos a toda la vista de datos. Consulte [Configuración (segmentos)](#segment-settings) más abajo.
 1. Configure el tiempo de espera de sesión y las métricas. Consulte [Configuración de sesión](#session-settings) más abajo.
 
 1. Seleccionar **[!UICONTROL Guardar y continuar]** para seguir configurando la vista de datos nueva o la existente. Seleccionar **[!UICONTROL Guardar]** para almacenar la configuración para la vista de datos existente.
@@ -371,6 +371,8 @@ La sección **[!UICONTROL Componentes incluidos]** contiene la lista de **[!UICO
 ### Configuración (segmentos) {#segment-settings}
 
 Puede añadir segmentos que se apliquen a una vista de datos entera. Este filtro se aplica a cualquier informe que se ejecute en Worskpace. Arrastre un filtro desde la lista en el carril izquierdo hasta el campo **[!UICONTROL Añadir segmentos]**.
+
+Por ejemplo, si recopila datos a través de Edge Network con [detección de bots de secuencia de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) habilitada, cada evento incluye una puntuación de bots de `0` a `1` en el campo `botDetection.score`. Agregue este campo a la vista de datos como métrica y, a continuación, cree un segmento que excluya eventos en los que esa métrica sea mayor o igual que un umbral que elija. Añada ese segmento aquí para excluir el tráfico de bots de todos los informes que utilicen esta vista de datos.
 
 ### Configuración de sesión
 

@@ -81,10 +81,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3089'
-ht-degree: 97%
+source-wordcount: '3125'
+ht-degree: 96%
 ---
 # Compatibilidad con las funciones de Customer Journey Analytics
 
@@ -130,7 +130,7 @@ En la tabla siguiente se enumeran las funciones disponibles en Customer Journey 
 | **Detección de anomalías** | Compatibilidad total |
 | **Transferencia de recursos** | Compatibilidad total |
 | **Características de atribución** | Compatibilidad total |
-| **Detección de bots** | [Compatibilidad total](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) |
+| **Detección de bots** | Compatibilidad total. [Detección de bots de secuencia de datos](https://experienceleague.adobe.com/es/docs/experience-platform/datastreams/bot-detection) agrega una puntuación de bots a cada evento en el campo `botDetection.score`, lo que le permite crear segmentos para incluir o excluir datos de bots. También puede usar la plantilla de campo derivada [Detección simple de bots](/help/data-views/derived-fields/derived-fields.md#botdetection). |
 | **Métricas calculadas** | Compatibilidad total. Las métricas calculadas existentes en la versión tradicional de Analysis Workspace no se transfieren a Customer Journey Analytics. |
 | **Eventos de calendario** | Compatibilidad total. Los eventos de calendario se han implementado como [Anotaciones](/help/components/annotations/overview.md) en Workspace. |
 | **Descarga de CSV** | Compatibilidad total |

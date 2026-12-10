@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # Alternativa de actualización: envíe la capa de datos a Customer Journey Analytics {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ A continuación se indican las ventajas y desventajas de utilizar esta alternati
 Los pasos básicos para enviar toda la capa de datos a Customer Journey Analytics son los siguientes:
 
 1. Configure la implementación para enviar datos a Adobe en el momento deseado y configure la carga útil JSON para que sea la capa de datos en su totalidad.
+
+   Si su sitio utiliza la capa de datos del cliente de Adobe, envíe su estado calculado en el objeto `data`. Ver [Enviar la capa de datos para su asignación en el conjunto de datos](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Asigne cada elemento de capa de datos al campo XDM deseado.
 
