@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
+source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
 workflow-type: tm+mt
-source-wordcount: '4292'
+source-wordcount: '4344'
 ht-degree: 14%
 ---
 # Creación de un feed de datos
@@ -44,6 +44,8 @@ Al crear un feed de datos, debe proporcionar a Adobe lo siguiente:
 * La frecuencia con la que se envían los datos (incluido el retraso de procesamiento para capturar los eventos que llegan tarde)
 
 Antes de crear un feed de datos, es importante tener una comprensión básica de las fuentes de datos y asegurarse de que cumple todos los requisitos previos. Para obtener más información, consulte [Información general sobre feeds de datos](data-feed-overview.md).
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## Crear o configurar una fuente de datos {#create-and-configure-data-feed}
 
@@ -199,7 +201,7 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
    | [!UICONTROL **Fecha de caducidad**] <br/>Disponible solo para las fuentes en directo | La fecha en la que caduca la fuente de datos y ya no se ejecuta. La fecha se basa en la zona horaria de la vista de datos. |
    | [!UICONTROL **Fecha de finalización**]<br/> Disponible solo para fuentes de relleno | La fecha en la que finaliza la fuente de datos. La fecha de finalización no puede ser futura. La fecha se basa en la zona horaria de la vista de datos. |
    | [!UICONTROL **Frecuencia**]<br/> Disponible solo para las fuentes en directo | Select indica con qué frecuencia se debe enviar la fuente de datos. Los eventos con marcas de tiempo incluidas en la ventana de frecuencia se incluyen en la entrega de fuentes de datos. <p>Select para incluir datos de una hora o de un día de duración.</p><ul><li>**Diario**: las fuentes contienen datos de un día completo, de medianoche a medianoche en el huso horario de la vista de datos.</li><li>**Por hora**: las fuentes contienen datos de una sola hora.</li></ul> <p>Cada entrega también utiliza un período de procesamiento móvil de 30 días, que precede e incluye la ventana de frecuencia, para calificar segmentos, calcular sesiones y mantener valores de dimensión. Tanto la ventana de procesamiento como la configuración [!UICONTROL **Demora del procesamiento**] pueden afectar a los eventos que se incluyen. Para obtener más información, consulte [Comprender la ventana de procesamiento](#data-feed-processing-window) y [Comprender el retraso del procesamiento](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Retraso de procesamiento**] | La cantidad de tiempo que Customer Journey Analytics espera antes de procesar un archivo de fuente de datos. Los eventos que llegan tarde y que se producen durante el período de tiempo de retraso del procesamiento se incluyen en la fuente de datos. <p>Elija un retraso que sea lo suficientemente largo como para que los datos más lentos de su conexión terminen de procesarse. Si el retraso es demasiado corto, los datos que aún se están procesando no se incluirán en el archivo de la fuente de datos.</p><p>El retraso mínimo del procesamiento es de dos horas. El valor predeterminado se basa en los conjuntos de datos de la conexión. Por ejemplo, si la vinculación está habilitada, el valor predeterminado es de 6 horas. Algunos tipos de datos requieren un retraso más largo. El retraso que elija dependerá de los tipos de datos de la conexión, como datos de flujo continuo, por lotes, vinculados, búsqueda o de perfil.</p><p>Antes de configurar esta opción, vea los detalles y ejemplos descritos en la sección siguiente, [Comprenda el retraso de procesamiento](#data-feed-processing-delay).</p> |
+   | [!UICONTROL **Retraso de procesamiento**] | La cantidad de tiempo que Customer Journey Analytics espera antes de procesar un archivo de fuente de datos. Los eventos que llegan tarde y que se producen durante el período de tiempo de retraso del procesamiento se incluyen en la fuente de datos. <p>Elija un retraso que sea lo suficientemente largo como para que los datos más lentos de su conexión terminen de procesarse. Si el retraso es demasiado corto, los datos que aún se están procesando no se incluirán en el archivo de la fuente de datos.</p><p>El retraso mínimo del procesamiento es de dos horas. El valor predeterminado depende de si la conexión incluye conjuntos de datos del conector de origen de Analytics y si la vinculación está habilitada. Algunos tipos de datos requieren un retraso más largo. El retraso que elija dependerá de los tipos de datos de la conexión, como datos de flujo continuo, por lotes, vinculados, búsqueda o de perfil.</p><p>Antes de configurar esta opción, vea los detalles y ejemplos descritos en la sección siguiente, [Comprenda el retraso de procesamiento](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Formato de compresión**] | Select usa el formato de compresión para los archivos de salida de Parquet que se envían a su destino de nube. Elija entre los siguientes formatos:<ul><li>[!UICONTROL **Rápido**]: Compresión y descompresión rápidas con tamaños de archivo moderados. Ampliamente compatible con plataformas de datos modernas como BigQuery, Snowflake y Apache Spark.</li><li>[!UICONTROL **GZip**]: Ampliamente compatible, incluso con herramientas que no admiten Snappy de forma nativa. Se recomienda si la canalización descendente requiere un estándar de compresión ampliamente reconocido.</li><li>[!UICONTROL **Z Standard (Zstd)**]: Alta eficiencia de compresión con descompresión rápida. Adecuado si minimizar el tamaño del archivo es una prioridad y sus herramientas admiten Zstd.</li></ul><p>Todos los formatos comprimen los datos dentro de cada archivo de Parquet, una columna a la vez, de modo que el almacén de datos aún puede leer solo las columnas que necesita una consulta.</p><p>Para obtener información sobre las ventajas de Parquet y cómo consultar o cargar los archivos después de enviarlos, vea [Trabajar con archivos de Parquet en las fuentes de datos](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. En la ficha [!UICONTROL **Delivery**], en la sección [!UICONTROL **Destination**], configure el destino al que desea enviar los datos.
@@ -346,7 +348,16 @@ Los distintos tipos de datos tardan distintos tiempos en estar disponibles en Cu
 
 Elija un retraso de procesamiento lo suficientemente largo como para que los datos más lentos de la conexión completen ambas fases. Si el retraso es demasiado corto, los datos que aún se están procesando no se incluirán en el archivo de la fuente de datos.
 
-Cuando se crea una fuente de datos, el retraso de procesamiento toma de forma predeterminada un valor recomendado en función de los conjuntos de datos de la conexión. Por ejemplo, si la vinculación está habilitada para la conexión, el valor predeterminado es de 6 horas. Puede elegir un retraso más corto, hasta el mínimo de 2 horas, pero aparece una advertencia porque es posible que algunos datos no se incluyan en la fuente de datos.
+Cuando se crea una fuente de datos, el retraso de procesamiento toma de forma predeterminada un valor recomendado en función de los conjuntos de datos de la conexión. El retraso básico es de 2 horas. Incluir un conjunto de datos del conector de origen de Analytics agrega 2 horas y habilitar la vinculación para cualquier conjunto de datos agrega 4 horas:
+
+| Conjuntos de datos de la conexión | Retraso de procesamiento predeterminado |
+|---|---|
+| Al menos un conjunto de datos de conector de origen de Analytics y al menos un conjunto de datos vinculado | 8 horas |
+| Al menos un conjunto de datos de conector de origen de Analytics y ningún conjunto de datos vinculado | 4 horas |
+| Al menos un conjunto de datos vinculado y ningún conjunto de datos del conector de origen de Analytics | 6 horas |
+| No hay conjuntos de datos enlazados ni conjuntos de datos del conector de origen de Analytics | 2 horas |
+
+Puede elegir un retraso más corto, hasta el mínimo de 2 horas, pero aparece una advertencia porque es posible que algunos datos no se incluyan en la fuente de datos.
 
 #### Fase 1: Los datos llegan al lago de datos de Experience Platform
 
@@ -355,8 +366,6 @@ Las horas de llegada varían según el tipo de datos que esté recopilando. Elij
 * **Conjuntos de datos de eventos de Edge Network o de la transmisión por secuencias**: Los datos suelen llegar al lago de datos en un plazo de 60 minutos (consulte [Latencias](/help/technotes/guardrails.md#latencies)).
 
 * **Conjuntos de datos del conector de origen de Analytics**: Los datos suelen llegar al lago de datos en un plazo de 2,25 horas (consulte [Latencias](/help/technotes/guardrails.md#latencies)).
-
-  <!--Default delay for Analytics source connector datasets is TBD (Oct 19 decision); add when confirmed.-->
 
 * **Conjuntos de datos de otros conectores de origen**: la latencia varía según el conector de origen y según el momento en que se envían los lotes. El procesamiento ascendente en Experience Platform, como la preparación de datos, puede añadir más tiempo.
 
@@ -378,7 +387,7 @@ Los tiempos de ingesta de datos varían en función de si el conjunto de datos t
 
 * **Conjuntos de datos no enlazados**: Esto puede tardar hasta 90 minutos (vea [Latencias](/help/technotes/guardrails.md#latencies)).
 
-* **Conjuntos de datos enlazados**: la vinculación puede llevar hasta cuatro horas además de los 90 minutos que tardan los conjuntos de datos no enlazados (consulte [Latencias](/help/technotes/guardrails.md#latencies)). Si la vinculación está habilitada para la conexión, el retraso predeterminado es de 6 horas. Los datos que se actualizan mediante una reproducción de vinculación generalmente no se incluyen en los archivos de fuente de datos que ya se procesaron.
+* **Conjuntos de datos enlazados**: la vinculación puede llevar hasta cuatro horas además de los 90 minutos que tardan los conjuntos de datos no enlazados (consulte [Latencias](/help/technotes/guardrails.md#latencies)). Los datos que se actualizan mediante una reproducción de vinculación generalmente no se incluyen en los archivos de fuente de datos que ya se procesaron.
 
 >[!BEGINSHADEBOX]
 
