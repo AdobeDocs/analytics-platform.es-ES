@@ -127,7 +127,7 @@ Para agregar estas etiquetas de contexto:
 
    1. (Opcional) De forma predeterminada, estas dimensiones son precisas para el nivel de ciudad o código postal en la visualización de mapa y muestran 2 decimales en los informes de Workspace. Puede ajustarlos para que tengan una precisión de un solo metro en la visualización del mapa y para mostrar 5 decimales en los informes de Workspace. Para obtener más información acerca de cómo ajustar el nivel de precisión, vea [Configurar ubicaciones precisas para dimensiones](#configure-precise-locations-for-dimensions).
 
-1. Seleccione **[!UICONTROL Guardar y continuar]** > **[!UICONTROL Guardar y finalizar]**.
+1. Select **[!UICONTROL Guardar y continuar]** > **[!UICONTROL Guardar y finalizar]**.
 
 #### Etiquetas de contexto necesarias para las plantillas geográficas
 
@@ -161,7 +161,7 @@ Para agregar estas etiquetas de contexto:
 
 1. (Condicional) Si tiene dimensiones personalizadas que desea utilizar para los datos geográficos, puede configurar las etiquetas de contexto en los campos personalizados:
 
-   1. Seleccione la dimensión que contiene los datos del país.
+   1. Select dimensión que contiene los datos del país.
 
    1. En la sección **[!UICONTROL Configuración de componentes]** del carril derecho, en el campo **[!UICONTROL Etiquetas de contexto]**, empiece a escribir `Geo Country` y, a continuación, selecciónelo en el menú desplegable.
 
@@ -169,7 +169,7 @@ Para agregar estas etiquetas de contexto:
 
    1. Repita este proceso para agregar la etiqueta de contexto **[!UICONTROL Geo: Geo Region]**, **[!UICONTROL Geo: Geo City]**, **[!UICONTROL Geo: Geo State]** y **[!UICONTROL Geo: Dma]** a cada dimensión que contenga los datos correspondientes.
 
-1. Seleccione **[!UICONTROL Guardar y continuar]** > **[!UICONTROL Guardar y finalizar]**.
+1. Select **[!UICONTROL Guardar y continuar]** > **[!UICONTROL Guardar y finalizar]**.
 
 ### Los controladores gráficos deben admitir la representación WebGL
 
@@ -199,7 +199,7 @@ La visualización de mapas en Customer Journey Analytics difiere de la visualiza
 
 <!-- markdownlint-enable MD034 -->
 
-1. Seleccione el icono [!UICONTROL **Visualizaciones**] en el carril izquierdo y, a continuación, arrastre la visualización **[!UICONTROL Mapa]** ![Mapa](/help/assets/icons/Globe.svg) a un panel que contenga una tabla de forma libre.
+1. Haga clic en el icono [!UICONTROL **Visualizaciones**] de Select en el carril izquierdo y, a continuación, arrastre la visualización **[!UICONTROL Mapa]** ![Mapa](/help/assets/icons/Globe.svg) a un panel que contenga una tabla de forma libre.
 
    O bien
 
@@ -242,7 +242,7 @@ La visualización de mapas en Customer Journey Analytics difiere de la visualiza
 
      * Utilice la rueda de desplazamiento del ratón o una acción similar en el panel táctil.
 
-     * Seleccione el icono de signo + ![icono de ampliación](assets/map-zoomin-icon.png) en la visualización del mapa.
+     * Select muestra el icono de signo más ![zoom de ampliación](assets/map-zoomin-icon.png) en la visualización del mapa.
 
      El mapa amplía en consecuencia. La dimensión requerida (país > estado > ciudad) se actualiza automáticamente, en función del nivel de zoom.
 
@@ -252,7 +252,7 @@ La visualización de mapas en Customer Journey Analytics difiere de la visualiza
 
      * Utilice la rueda de desplazamiento del ratón o una acción similar en el panel táctil.
 
-     * Seleccione el icono menos ![icono de alejar](assets/map-zoomout-icon.png) en la visualización del mapa.
+     * Select muestra el icono menos ![icono de alejar](assets/map-zoomout-icon.png) en la visualización del mapa.
 
      El mapa amplía en consecuencia. La dimensión requerida (país > estado > ciudad) se actualiza automáticamente, en función del nivel de zoom.
 
@@ -276,7 +276,7 @@ La visualización de mapas en Customer Journey Analytics difiere de la visualiza
 
      * El esquema de colores verde y rojo indica positivo y negativo.
 
-   * **Configuración de visualización adicional**: seleccione el icono Configuración ![Setting](/help/assets/icons/Setting.svg) en el encabezado de visualización para ver la configuración adicional para la visualización de mapas. Para obtener más información, consulte [Configurar opciones de visualización](#configure-visualization-settings).
+   * **Configuración de visualización adicional**: Select muestra el icono Configuración ![Setting](/help/assets/icons/Setting.svg) en el encabezado de visualización para ver la configuración adicional para la visualización de mapas. Para obtener más información, consulte [Configurar opciones de visualización](#configure-visualization-settings).
 
 1. **Guarde** el proyecto para guardar toda la configuración del mapa (coordenadas, zoom, rotación).
 1. (Opcional) La tabla de forma libre debajo de la visualización se puede rellenar arrastrando dimensiones de ubicación y métricas desde el carril izquierdo.
@@ -310,11 +310,11 @@ Si tiene conjuntos de datos personalizados con precisión profunda, puede config
 
 1. En Customer Journey Analytics, seleccione **[!UICONTROL Administración de datos]** > **[!UICONTROL Vistas de datos]**.
 
-1. Seleccione la vista de datos que contiene las dimensiones que desea configurar para utilizar ubicaciones más precisas.
+1. Select muestra la vista de datos que contiene las dimensiones que desea configurar para utilizar ubicaciones más precisas.
 
 1. En la vista de datos, seleccione la pestaña **[!UICONTROL Componentes]**.
 
-1. Seleccione las dimensiones que esté utilizando para la latitud y longitud que desee configurar. Para obtener más información acerca de las dimensiones que está usando, vea [Etiquetas de contexto necesarias para latitud y longitud en la visualización de mapas](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
+1. Select muestra las dimensiones que está utilizando para la latitud y longitud que desea configurar. Para obtener más información acerca de las dimensiones que está usando, vea [Etiquetas de contexto necesarias para latitud y longitud en la visualización de mapas](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
 
 1. Configure el nivel de precisión de la dimensión:
 
@@ -338,7 +338,7 @@ Si tiene conjuntos de datos personalizados con precisión profunda, puede config
 
       * **5:** Precisa hasta un solo medidor en la visualización del mapa. Muestra 5 decimales en los informes de Workspace.
 
-1. Seleccione **[!UICONTROL Guardar y continuar]** > **[!UICONTROL Guardar y finalizar]**.
+1. Select **[!UICONTROL Guardar y continuar]** > **[!UICONTROL Guardar y finalizar]**.
 
 ## Creación de segmentos a partir de la visualización de mapas {#map-create-segment}
 

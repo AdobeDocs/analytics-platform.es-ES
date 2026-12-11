@@ -75,7 +75,7 @@ Ahora puede configurar y habilitar la vinculación en conjuntos de datos de even
 
 [![imagen](assets/learn-more-button.svg)](/help/stitching/use-stitching-ui.md)
 
-*Debe tener al menos el paquete Select para habilitar la vinculación.*
+*Debe tener al menos el paquete de Select para habilitar la vinculación.*
 
 
 >[!TAB Análisis de audiencia]

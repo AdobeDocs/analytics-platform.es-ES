@@ -188,7 +188,7 @@ La ilustración siguiente muestra las diferentes variaciones de segmentos (rápi
 
 Para añadir o reemplazar segmentos (rápidos) o desgloses:
 
-1. Seleccione uno o varios componentes del carril Componentes. Use ⇧+![Seleccionar](/help/assets/icons/Select.svg) o ^+![Seleccionar](/help/assets/icons/Select.svg) para seleccionar más de un componente.
+1. Select tiene uno o más componentes del carril Componentes. Use ⇧+![Select](/help/assets/icons/Select.svg) o ^+![Select](/help/assets/icons/Select.svg) para seleccionar más de un componente.
 1. Arrastre la selección a la zona de colocación, con la etiqueta **[!UICONTROL _Suelte un componente para filtrar o desglosar los datos_]** ❶, o sobre un componente existente ya colocado cerca de la zona de colocación.
 1. Tiene dos opciones cuando ve ![Agregar](/help/assets/icons/Add.svg) **[!UICONTROL Agregar (presione &quot;Mayús&quot; para crear el menú desplegable)]** o ![Cambiar](/help/assets/icons/Switch.svg) **[!UICONTROL Reemplazar (presione &quot;Mayús&quot; para agregar el menú desplegable)]**:
 
@@ -249,14 +249,14 @@ Para cualquier métrica, segmento o componente de intervalo de fechas que suelte
 
 Para cualquier componente *dimension* que suelte **mientras mantiene** ⇧, se creará el menú desplegable de segmentos. Ese menú desplegable le permite filtrar el panel en función de los elementos disponibles para los elementos de dimensión colocados (menú desplegable de segmentos [static](#static)) o el componente de dimensión (menú desplegable de segmentos [dynamic](#dynamic)). Para configurar el menú desplegable explícitamente para filtrar un panel mediante segmentos:
 
-* Seleccione ![Desglose](/help/assets/icons/Breakdown.svg) y seleccione ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segmento]** | **[!UICONTROL Filtra los datos del panel]** del menú contextual del componente ❾.
+* Select ![Breakdown](/help/assets/icons/Breakdown.svg) y seleccione ![Filter](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filtra los datos del panel]** del menú contextual del componente ❾.
 
 
 #### Desglose de un panel
 
 Para cualquier componente *dimension* que suelte **mientras mantiene** ⇧, se creará un menú desplegable de segmentos. Puede configurar ese menú desplegable para desglosar el panel en función de los elementos disponibles para los elementos de dimensión colocados ([menú desplegable de desglose estático](#static)) o el componente de dimensión ([menú desplegable de desglose dinámico](#dynamic)). Para configurar el menú desplegable explícitamente para desglosar un panel mediante desgloses:
 
-* Seleccione ![Filter](/help/assets/icons/Filter.svg) y seleccione ![Breakdown](/help/assets/icons/Breakdown.svg) **[!UICONTROL Breakdown]** | **[!UICONTROL Desglosa los datos del panel]** desde el menú contextual del componente ❾.
+* Select ![Filter](/help/assets/icons/Filter.svg) y seleccione ![Desglose](/help/assets/icons/Breakdown.svg) **[!UICONTROL Desglose]** | **[!UICONTROL Desglosa los datos del panel]** desde el menú contextual del componente ❾.
 
 >[!IMPORTANT]
 >
@@ -287,18 +287,18 @@ Puede administrar los componentes de la zona de colocación de la siguiente mane
 
 | Qué hacer en la zona de colocación del panel... | Cómo hacer... |
 |---|---|
-| Para quitar un segmento o segmento rápido. | Seleccione ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro del componente. |
-| Para quitar un elemento seleccionado de un menú desplegable. | Seleccione ![CrossSize100](/help/assets/icons/CrossSize100.svg) dentro del elemento. |
-| Para quitar todos los elementos seleccionados de un menú desplegable. | Seleccione ![CrossSize200](/help/assets/icons/CrossSize200.svg) en el menú desplegable. |
+| Para quitar un segmento o segmento rápido. | Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro del componente. |
+| Para quitar un elemento seleccionado de un menú desplegable. | Select ![CrossSize100](/help/assets/icons/CrossSize100.svg) dentro del elemento. |
+| Para quitar todos los elementos seleccionados de un menú desplegable. | Select ![CrossSize200](/help/assets/icons/CrossSize200.svg) en el menú desplegable. |
 | Para editar la etiqueta de cualquier componente. | Pase el ratón sobre la etiqueta del componente y seleccione ![Editar](/help/assets/icons/Edit.svg). |
 | Para eliminar la etiqueta de cualquier componente. | Pase el ratón sobre la etiqueta del componente y seleccione **[!UICONTROL Eliminar etiqueta]** en el menú contextual del componente. |
-| Para eliminar el componente de la zona de colocación. | Seleccione **[!UICONTROL Eliminar lista desplegable]** en el menú contextual del componente. |
+| Para eliminar el componente de la zona de colocación. | Select **[!UICONTROL Eliminar lista desplegable]** del menú contextual del componente. |
 | Para obtener información sobre un segmento o segmento rápido. | Pase el ratón sobre el componente y seleccione ![Información](/help/assets/icons/Info.svg) para abrir el diccionario de datos con información sobre el componente. |
 | Para obtener información sobre el componente que define un menú desplegable. | Pase el ratón sobre el menú desplegable y seleccione ![InfoOutline](/help/assets/icons/InfoOutline.svg) para abrir el diccionario de datos con información sobre el componente. |
 | Para editar un segmento rápido. | Pase el ratón sobre el segmento rápido y seleccione ![Editar](/help/assets/icons/Edit.svg). Consulte [Segmentos rápidos](/help/components/segments/seg-quick.md) para obtener más información. |
-| Para requerir una selección para un menú desplegable. | Seleccione **[!UICONTROL Requerir selección]** en el menú contextual del componente. |
-| Para no permitir ningún filtro en un menú desplegable. | Seleccione **[!UICONTROL Permitir sin filtro]** en el menú contextual del componente. |
-| Para restablecer todos los componentes y borrar todas las selecciones para los menús desplegables. | Seleccione **[!UICONTROL Restablecer todo]**. |
+| Para requerir una selección para un menú desplegable. | Select **[!UICONTROL Requerir selección]** del menú contextual del componente. |
+| Para no permitir ningún filtro en un menú desplegable. | Select **[!UICONTROL No permitir ningún filtro]** del menú contextual para el componente. |
+| Para restablecer todos los componentes y borrar todas las selecciones para los menús desplegables. | Select **[!UICONTROL Restablecer todo]**. |
 
 
 

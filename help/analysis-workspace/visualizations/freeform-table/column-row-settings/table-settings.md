@@ -91,13 +91,13 @@ Las siguientes opciones de menú contextual adicionales están disponibles al se
 | **[!UICONTROL Descargar selección como CSV]** | Descargue inmediatamente los elementos de dimensión de la visualización en su dispositivo local. |
 | **[!UICONTROL Eliminar selección]** | Eliminar las filas seleccionadas. |
 | **[!UICONTROL Crear alerta a partir de la selección]** | Abra [Generador de alertas](/help/components/c-intelligent-alerts/alert-builder.md) para generar una alerta a partir de la selección. |
-| **[!UICONTROL Desglose]** | Desglose del elemento de dimensión. Seleccione de la lista de **[!UICONTROL dimensiones]**, **[!UICONTROL métricas]**, **[!UICONTROL segmentos]** o **[!UICONTROL intervalos de fechas]**. Búsqueda alternativa para un componente, usando *Buscar*. |
+| **[!UICONTROL Desglose]** | Desglose del elemento de dimensión. Select de la lista de **[!UICONTROL dimensiones]**, **[!UICONTROL métricas]**, **[!UICONTROL segmentos]** o **[!UICONTROL intervalos de fechas]**. Búsqueda alternativa para un componente, usando *Buscar*. |
 | **[!UICONTROL Visualizar]** | Visualice la selección utilizando cualquiera de las visualizaciones disponibles. |
 | **[!UICONTROL Selección de tendencia]** | Cree una visualización de gráfico de líneas de tendencias para la selección. |
 | **[!UICONTROL Mostrar solamente las filas seleccionadas]** | Mostrar solo las filas seleccionadas en la visualización. |
 | **[!UICONTROL Mostrar todas las filas]** | Mostrar todas las filas de la visualización. |
-| **[!UICONTROL Cambiar el nombre de la fila seleccionada]** | Cambie el nombre de la fila seleccionada. Escriba un **[!UICONTROL Nombre]** en el cuadro de diálogo **[!UICONTROL Cambiar nombre de fila seleccionada]**. Seleccione **[!UICONTROL Aceptar]** para confirmar o **[!UICONTROL Cancelar]** para cancelar. Una vez que se cambia el nombre de una fila de una tabla de forma libre, el nombre de la dimensión de la columna de encabezado se anexa con **[!UICONTROL (modificado)]** y un icono ![Gear](/help/assets/icons/Gear.svg) está disponible para restablecer las filas modificadas en la columna de encabezado de dimensión. Ver [clasificaciones en línea](#inline-classifications-example). |
-| **[!UICONTROL Combinar filas seleccionadas]** | Combine las filas seleccionadas. Escriba un **[!UICONTROL Nombre]** en el cuadro de diálogo **[!UICONTROL Combinar filas seleccionadas]**. Seleccione **[!UICONTROL Aceptar]** para confirmar o **[!UICONTROL Cancelar]** para cancelar. Una vez combinadas las filas de una tabla de forma libre, el nombre de dimensión de la columna de encabezado se anexa con **[!UICONTROL (modificado)]** y un icono ![Gear](/help/assets/icons/Gear.svg) está disponible para restablecer las filas modificadas de la columna de encabezado de dimensión. Ver [clasificaciones en línea](#inline-classifications-example). |
+| **[!UICONTROL Cambiar el nombre de la fila seleccionada]** | Cambie el nombre de la fila seleccionada. Escriba un **[!UICONTROL Nombre]** en el cuadro de diálogo **[!UICONTROL Cambiar nombre de fila seleccionada]**. Select **[!UICONTROL Aceptar]** para confirmar o **[!UICONTROL Cancelar]** para cancelar. Una vez que se cambia el nombre de una fila de una tabla de forma libre, el nombre de la dimensión de la columna de encabezado se anexa con **[!UICONTROL (modificado)]** y un icono ![Gear](/help/assets/icons/Gear.svg) está disponible para restablecer las filas modificadas en la columna de encabezado de dimensión. Ver [clasificaciones en línea](#inline-classifications-example). |
+| **[!UICONTROL Combinar filas seleccionadas]** | Combine las filas seleccionadas. Escriba un **[!UICONTROL Nombre]** en el cuadro de diálogo **[!UICONTROL Combinar filas seleccionadas]**. Select **[!UICONTROL Aceptar]** para confirmar o **[!UICONTROL Cancelar]** para cancelar. Una vez combinadas las filas de una tabla de forma libre, el nombre de dimensión de la columna de encabezado se anexa con **[!UICONTROL (modificado)]** y un icono ![Gear](/help/assets/icons/Gear.svg) está disponible para restablecer las filas modificadas de la columna de encabezado de dimensión. Ver [clasificaciones en línea](#inline-classifications-example). |
 | **[!UICONTROL Crear filas modificadas como campo derivado]** | *Debe ser administrador de productos de Customer Journey Analytics para ver esta opción de menú contextual.*<br/> Disponible en cualquier fila seleccionada de una tabla de forma libre que se modifique como resultado de cambiar el nombre de las filas o combinarlas. Cuando se selecciona, la [interfaz de campo derivada](/help/data-views/derived-fields/derived-fields.md#create-a-derived-field) se abre con las modificaciones que ya se han prerrellenado en la tabla de forma libre. Ver [clasificaciones en línea](#inline-classifications-example). |
 | **[!UICONTROL Crear anotación a partir de la selección]** | Abra [Generador de anotaciones](/help/components/annotations/create-annotations.md#annotation-builder) para generar una anotación para la selección. |
 | **[!UICONTROL Crear segmento de selección]** | Abra [Generador de segmentos](/help/components/segments/seg-builder.md) para generar un segmento a partir de la selección. |
@@ -131,30 +131,30 @@ El ejemplo siguiente ilustra cómo usar las opciones de menú contextual **[!UIC
 
 * Cambie el nombre de la fila **[!UICONTROL Sin valor]** a **[!UICONTROL Otro]**.
 
-  1. Seleccione **[!UICONTROL Cambiar el nombre de la fila seleccionada]** en el menú contextual de la fila **[!UICONTROL Sin valor]** seleccionada.
+  1. Select **[!UICONTROL Cambiar el nombre de la fila seleccionada]** del menú contextual en la fila **[!UICONTROL Sin valor]** seleccionada.
 
-     ![Seleccionar la opción de menú contextual Cambiar nombre de fila seleccionada](assets/context-rename.png)
+     ![Opción de menú contextual Cambiar el nombre de la fila seleccionada](assets/context-rename.png)
 
   1. En el cuadro de diálogo **[!UICONTROL Cambiar nombre de fila seleccionada]**:
 
      ![Cambiar el nombre del cuadro de diálogo de fila seleccionado](assets/dialog-rename.png)
 
      1. Escriba <code>Otro</code> para **[!UICONTROL Name]**.
-     1. Seleccione **[!UICONTROL Aceptar]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Combine **[!UICONTROL Hombres]** y **[!UICONTROL Mujeres]** filas a una fila de **[!UICONTROL Adultos]**.
 
-  1. Seleccione **[!UICONTROL Hombres]** y **[!UICONTROL Mujeres]** filas.
-  1. Seleccione **[!UICONTROL Combinar filas seleccionadas]** en el menú contextual de cualquiera de las filas seleccionadas.
+  1. Filas **[!UICONTROL Hombres]** y **[!UICONTROL Mujeres]** de Select.
+  1. Select **[!UICONTROL Combina las filas seleccionadas]** del menú contextual de cualquiera de las filas seleccionadas.
 
-     ![Seleccione la opción de menú Combinar filas seleccionadas](assets/context-combine.png)
+     ![Opción de menú Combinar filas seleccionadas de Select](assets/context-combine.png)
 
   1. En el diálogo **[!UICONTROL Combinar filas seleccionadas]**:
 
      ![Combinar diálogo de fila seleccionado](assets/dialog-combine.png)
 
      1. Ingresar <code>adultos</code> para **[!UICONTROL Name]**.
-     1. Seleccione **[!UICONTROL Aceptar]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Cree un campo derivado de las modificaciones en la tabla de forma libre.
 
@@ -163,9 +163,9 @@ El ejemplo siguiente ilustra cómo usar las opciones de menú contextual **[!UIC
   >  Solo puede crear un campo derivado a partir de modificaciones en la tabla de forma libre cuando es administrador de productos de Customer Journey Analytics.
 
 
-  1. Seleccione **[!UICONTROL Crear filas modificadas como campo derivado]** del menú contextual para cualquier fila seleccionada en la tabla modificada.
+  1. Select **[!UICONTROL Crear filas modificadas como campo derivado]** del menú contextual para cualquier fila seleccionada en la tabla modificada.
 
-     ![Seleccione la opción de menú Crear filas modificadas como campo derivado](assets/context-derived.png)
+     ![Select Crear filas modificadas como opción de menú de campo derivado](assets/context-derived.png)
 
   1. Inspeccione, modifique y guarde opcionalmente la definición del campo derivado en función de todas las modificaciones realizadas en la tabla.
 
@@ -173,7 +173,7 @@ El ejemplo siguiente ilustra cómo usar las opciones de menú contextual **[!UIC
 
 * Restablezca la tabla de forma libre al estado antes de realizar modificaciones.
 
-  1. Seleccione ![engranaje](/help/assets/icons/Gear.svg) junto al **[!UICONTROL _nombre de dimensión _(modificado)]**.
-  1. Seleccione **[!UICONTROL Restablecer filas modificadas]** en la ventana emergente **[!UICONTROL Filas modificadas]**.
+  1. Select ![engranaje](/help/assets/icons/Gear.svg) junto a **[!UICONTROL _nombre de dimensión _(modificado)]**.
+  1. Select **[!UICONTROL Restablecer filas modificadas]** desde la ventana emergente **[!UICONTROL Filas modificadas]**.
 
      ![Restablecer tabla de forma libre](assets/popup-reset.png)
