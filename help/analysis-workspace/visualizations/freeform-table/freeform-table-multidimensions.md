@@ -71,7 +71,7 @@ Puede agregar varias columnas de dimensión de una en una o de forma masiva.
 
      ![Arrastrar dimensiones individuales](assets/dimensions-add-individually.png)
 
-   * Seleccione hasta 5 dimensiones en el menú de componentes y arrástrelas a la tabla de forma libre. Las dimensiones se añaden a la tabla de izquierda a derecha en el orden en que se seleccionan.
+   * Select tiene hasta 5 dimensiones en el menú de componentes y arrástrelas a la tabla de forma libre. Las dimensiones se añaden a la tabla de izquierda a derecha en el orden en que se seleccionan.
 
      Para seleccionar varias dimensiones, mantenga presionada la tecla ***Comando*** (en Mac) o la tecla ***Ctrl*** (en Windows).
 

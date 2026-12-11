@@ -33,11 +33,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a05097c6a462301be1f1e45e0c1aa3cfa0676ff6
 workflow-type: tm+mt
-source-wordcount: 1517
-ht-degree: 0%
-
+source-wordcount: '1517'
+ht-degree: 1%
 ---
-
 # Casos de uso de Audience Analysis {#analyze-audiences-use-cases}
 
 Audience Analysis permite crear informes con los datos de pertenencia a audiencias de Experience Platform en Customer Journey Analytics. Esto se logra mediante configuraciones administradas mediante el asistente de configuraciones de Análisis de audiencia, que le ayuda a determinar qué conjunto de datos de perfil está ingiriendo, además de otros parámetros y detalles de configuración. (Para obtener información general más detallada, consulte [Resumen de análisis de audiencia](/help/connections/audience-analysis/audience-analysis-overview.md). )
@@ -62,7 +60,7 @@ La versión inicial de Audience Analysis establece las bases esenciales necesari
 
   * Ejemplo: Para un conjunto de datos de evento vinculado que combina CRM y ECID, y la configuración de Análisis de audiencia utiliza el ID de CRM, solo las filas que contengan un ID de CRM se reconocerán como parte de la audiencia de la que se puede realizar un informe en CJA. Por lo tanto, el tamaño de audiencia resultante puede ser menor de lo previsto.
 
-## Casos de uso de ejemplo
+## Ejemplos de casos de uso
 
 ### Caso de uso 1
 
