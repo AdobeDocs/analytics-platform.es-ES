@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 14%
@@ -353,8 +353,8 @@ Cuando se crea una fuente de datos, el retraso de procesamiento toma de forma pr
 | Conjuntos de datos de la conexión | Retraso de procesamiento predeterminado |
 |---|---|
 | Al menos un conjunto de datos de conector de origen de Analytics y al menos un conjunto de datos vinculado | 8 horas |
-| Al menos un conjunto de datos de conector de origen de Analytics y ningún conjunto de datos vinculado | 4 horas |
 | Al menos un conjunto de datos vinculado y ningún conjunto de datos del conector de origen de Analytics | 6 horas |
+| Al menos un conjunto de datos de conector de origen de Analytics y ningún conjunto de datos vinculado | 4 horas |
 | No hay conjuntos de datos enlazados ni conjuntos de datos del conector de origen de Analytics | 2 horas |
 
 Puede elegir un retraso más corto, hasta el mínimo de 2 horas, pero aparece una advertencia porque es posible que algunos datos no se incluyan en la fuente de datos.
