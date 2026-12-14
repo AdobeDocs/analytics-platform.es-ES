@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Una vez que tenga una definición de sesiones comprometidas, la tasa de particip
 
 ### Porcentaje de rebote
 
-En GA4, una devolución es lo contrario a una sesión iniciada, por lo que la tasa de devolución de GA4 es igual a `1 - Engagement Rate`. Compruébelo en Customer Journey Analytics como una segunda métrica calculada mediante esa fórmula.
-
-Customer Journey Analytics también proporciona una métrica **[!UICONTROL Tasa de salida hacia otro sitio]** integrada, pero su definición predeterminada difiere: cuenta sesiones en las que solo se registró un evento, lo que es opuesto a la definición de GA4 para muchos sitios. La comparación de la tasa de salida hacia otro sitio de GA4 con la métrica predeterminada [!UICONTROL Tasa de salida hacia otro sitio], en lugar del cálculo de `1 - Engagement Rate`, produce números sustancialmente diferentes.
+En GA4, una devolución es lo contrario a una sesión iniciada, por lo que la tasa de devolución de GA4 es igual a `1 - Engagement Rate`. Customer Journey Analytics no proporciona una métrica de **[!UICONTROL tasa de devolución]** predeterminada. Puede configurar una definición de una métrica de tasa de salida hacia otro sitio por vista de datos similar a la definición de GA4.
 
 >[!TIP]
 >
