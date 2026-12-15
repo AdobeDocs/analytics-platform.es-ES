@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # Crear o editar una conexión {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ Todos los conjuntos de datos y tipos de conjuntos de datos tienen [configuració
 
 #### Conjunto de datos de evento {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="Habilitar filtrado de filas"
->abstract="Los filtros de fila determinan qué eventos se incorporan a Customer Journey Analytics. Solo se incorporan los eventos que coinciden con las reglas de inclusión. El resto de eventos se excluyen permanentemente y no están disponibles para la creación de informes, la segmentación o el análisis en Customer Journey Analytics.<ul><li>Puede crear hasta diez filtros.</li><li> Los cambios en los filtros se aplican únicamente a los nuevos datos introducidos después del cambio y no afectan de forma retroactiva a los datos introducidos anteriormente ni activan un relleno histórico.</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="Campo"
->abstract="Select un campo del conjunto de datos que se utilizará para la condición. Puede utilizar cualquier campo de cualquier tipo."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="Condición"
->abstract="Seleccione un operador. El operador se utiliza para validar el campo seleccionado con respecto a los valores."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="Valores"
->abstract="Introduzca uno o varios valores. Se utilizará el valor de cadena exacto. Utilice una coma para separar valores. Cada valor separado por comas se considera distinto y se incluye en la condición."
 
 La configuración específica de un conjunto de datos de evento depende del tipo de conexión.
 
@@ -791,43 +770,67 @@ Para un conjunto de datos de evento en una conexión basada en cuentas, puede es
 
 ##### Habilitar filtrado de filas
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="Habilitar filtrado de filas"
+>abstract="Los filtros de fila determinan qué eventos se incorporan a Customer Journey Analytics. Solo se incorporan eventos coincidentes; todos los demás se excluyen permanentemente y no están disponibles para la creación de informes, segmentación o análisis.<ul><li>Puede crear hasta diez filtros.</li><li> Los cambios en las condiciones se aplican únicamente a los nuevos datos y no afectan de forma retroactiva a los datos introducidos anteriormente ni almacenan en déclencheur un relleno histórico.</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="Campo"
+>abstract="Select un campo del conjunto de datos que se utilizará para la condición. Puede utilizar cualquier campo de cualquier tipo."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="Condición"
+>abstract="Seleccione un operador. El operador se utiliza para validar el campo seleccionado con respecto a los valores."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="Valores"
+>abstract="Introduzca uno o varios valores. Se utilizará el valor de cadena exacto. Utilice una coma para separar valores. Cada valor separado por comas se considera distinto y se incluye en la condición."
+
+El filtrado de filas limita la cantidad de datos introducidos de un conjunto de datos de evento, lo que restringe los datos disponibles en el contenedor de eventos de Customer Journey Analytics para la creación de informes y análisis. Considere el filtrado de filas cuando no desee que los datos específicos de un conjunto de datos de evento estén disponibles en Customer Journey Analytics.
+
 {{release-limited-testing-section}}
 
 Para determinar qué eventos se incorporan a Customer Journey Analytics, habilite el filtrado de filas. Solo se incorporan los eventos que cumplen las condiciones. El resto de eventos se excluyen permanentemente y no están disponibles para la creación de informes, la segmentación o el análisis en Customer Journey Analytics.
 
 * Puede crear hasta 10 condiciones.
-* Los cambios en las condiciones del filtrado de filas se aplican solo a los nuevos datos introducidos después del cambio y no afectan a los datos introducidos anteriormente de forma retroactiva ni almacenan en déclencheur un relleno histórico.
+* Los cambios en las condiciones del filtro de filas se aplican solo a los nuevos datos introducidos después del cambio y no afectan a los datos anteriores ni al déclencheur de un relleno histórico.
 
 >[!CAUTION]
 >
 >Utilice cuidadosamente el filtrado de filas. Las filas excluidas durante la ingesta no se pueden recuperar eliminando el filtro. La recuperación de datos históricos excluidos requiere un relleno completo.
 >
 
+Para habilitar el filtrado de filas, seleccione **[!UICONTROL Habilitar el filtrado de filas]**. A continuación, puede agregar, modificar, combinar y eliminar condiciones.
+
+![Activar filtrado de filas](./assets/enable-row-filtering.png)
+
+* Para agregar una condición:
+
+  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Agregar condición]**.
+  1. Proporcione detalles para la condición.
+     1. Para seleccionar un campo de los datos del evento, usa el menú desplegable **[!UICONTROL Campo]**. Todos los campos definidos en el esquema asociado al conjunto de datos de evento están disponibles para su selección.
+     1. Para seleccionar un operador, utilice el menú desplegable **[!UICONTROL Operador]**. Puede seleccionar entre:
+        * **[!UICONTROL Es igual a]**. Incluir filas donde el campo seleccionado sea igual al valor especificado.
+        * **[!UICONTROL Es igual a cualquiera de]**. Incluya filas donde el campo seleccionado sea igual a cualquiera de los valores especificados.
+        * **[!UICONTROL No es igual a]**. Incluya filas donde el campo seleccionado no sea igual al valor especificado.
+        * **[!UICONTROL No es igual a ninguno de]**. Incluya filas donde el campo seleccionado no sea igual a ninguno de los valores especificados.
+     1. Introduzca uno o varios valores. Se utilizan los valores de cadena exactos. Use una coma (`,`) para separar valores. Cada valor separado por comas se considera distinto y se incluye en la condición. Una ![marca de verificación](/help/assets/icons/Checkmark.svg) verde indica una entrada válida.
+
+* Para eliminar una condición:
+
+  * Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro de la condición.
+
+* Para combinar condiciones:
+
+  * Cada condición adicional se une a la condición anterior con un operador: **[!UICONTROL AND]** o **[!UICONTROL OR]**. Select permite al operador alternar entre los valores.
+
 Una vez guardada la conexión, el filtrado de filas habilitado para cualquier conjunto de datos de evento se aplica a las nuevas filas que se incorporan a partir de ese momento. Las filas introducidas actuales que ya están en Customer Journey Analytics no se actualizan.
 
 Los datos históricos introducidos existentes no se vuelven a procesar automáticamente. Si es necesario aplicar las condiciones de filtrado de filas a los datos históricos, se requiere un relleno de conjunto de datos. Por ahora, los rellenos históricos requieren la asistencia de ingeniería y los clientes no pueden iniciar rellenos históricos directamente.
-
-
-![Activar filtrado de filas](./assets/enable-row-filtering.png)
-Para agregar una condición:
-
-1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Agregar condición]**.
-1. Proporcione detalles para la condición.
-   1. Para seleccionar un campo de los datos del evento, usa el menú desplegable **[!UICONTROL Campo]**. Todos los campos definidos en el esquema asociado al conjunto de datos de evento están disponibles para su selección.
-   1. Para seleccionar un operador, utilice el menú desplegable **[!UICONTROL Operador]**. Puede seleccionar entre:
-      * **[!UICONTROL Es igual a]**. Incluir filas donde el campo seleccionado sea igual al valor especificado.
-      * **[!UICONTROL Es igual a cualquiera de]**. Incluya filas donde el campo seleccionado sea igual a cualquiera de los valores especificados.
-      * **[!UICONTROL No es igual a]**. Incluya filas donde el campo seleccionado no sea igual al valor especificado.
-      * **[!UICONTROL No es igual a ninguno de]**. Incluya filas donde el campo seleccionado no sea igual a ninguno de los valores especificados.
-   1. Introduzca uno o varios valores. Se utilizan los valores de cadena exactos. Use una coma (`,`) para separar valores. Cada valor separado por comas se considera distinto y se incluye en la condición. Una ![marca de verificación](/help/assets/icons/Checkmark.svg) verde indica una entrada válida.
-
-Para eliminar una condición:
-
-* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro de la condición.
-
-Para combinar condiciones:
-
-* Cada condición adicional se une a la condición anterior con un operador: **[!UICONTROL AND]** o **[!UICONTROL OR]**. Select permite al operador alternar entre los valores.
 
 #### Conjunto de datos del perfil
 
@@ -998,7 +1001,7 @@ Para ver un mapa de las relaciones entre los conjuntos de datos que forman parte
 
 ![Mapa de conexión](assets/connectionmap.png)
 
-Este mapa le ayuda a comprender mejor cómo ha definido su conexión. Y cómo ha configurado la relación entre los conjuntos de datos de evento, perfil, búsqueda y resumen mediante contenedores e identificadores.
+Este mapa le ayuda a comprender cómo ha definido la conexión. Y cómo ha configurado la relación entre los conjuntos de datos de evento, perfil, búsqueda y resumen mediante contenedores e identificadores.
 
 
 ## Usar campos numéricos como claves y valores de búsqueda {#numeric}
