@@ -18,15 +18,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '2073'
-ht-degree: 9%
+source-wordcount: '2077'
+ht-degree: 8%
 ---
 
 # Configuración de una visualización de matriz
 
-La visualización de matriz es una cuadrícula de valores que muestra cómo los elementos de dimensión de dos dimensiones se superponen o se correlacionan entre sí. Cada celda muestra la intersección del elemento de dimensión de la fila con la del elemento de dimensión de la columna.
+La visualización de matriz es una cuadrícula de valores que muestra cómo los elementos de dimensión de dos dimensiones se superponen o se correlacionan entre sí. Cada celda muestra la intersección de un elemento de dimensión de fila y un elemento de dimensión de columna.
 
 ![Visualización de matriz](assets/matrix-overview.png)
 
@@ -54,7 +54,7 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 
    | Campo | Función |
    |---------|----------|
-   | [!UICONTROL **Tipo de matriz**] | Si la visualización de matriz muestra un recuento de superposición o una fuerza de correlación. Algunos ajustes solo están disponibles para un tipo.<ul><li>[!UICONTROL **Recuento de superposiciones**]: cada celda muestra en qué medida el elemento de dimensión de fila y el elemento de dimensión de columna se superponen, como el valor de la métrica seleccionada.</li><li>[!UICONTROL **Intensidad de correlación**]: cada celda muestra en qué medida la métrica seleccionada para el elemento de dimensión de fila y el elemento de dimensión de columna se mantiene unida a lo largo del tiempo.</li></ul><p>Para obtener más información, vea [Comprender el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
+   | [!UICONTROL **Tipo de matriz**] | Si la visualización de matriz muestra un recuento de superposición o una fuerza de correlación. Algunos ajustes solo están disponibles para un tipo.<ul><li>[!UICONTROL **Recuento de superposiciones**]: cada celda muestra en qué medida el elemento de dimensión de fila y el elemento de dimensión de columna se superponen, como el valor de la métrica seleccionada.</li><li>[!UICONTROL **Intensidad de correlación**]: cada celda muestra la proximidad entre el elemento de dimensión de fila y el elemento de dimensión de columna en el tiempo para la métrica seleccionada.</li></ul><p>Para obtener más información, vea [Comprender el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
    | [!UICONTROL **Dimensión de fila**] | Dimensión cuyos elementos aparecen como filas en la matriz. |
    | [!UICONTROL **Dimensión de columna**] | Dimensión cuyos elementos aparecen como columnas en la matriz. <p>Si selecciona la misma dimensión tanto para la dimensión de fila como para la de columna, la visualización de matriz compara los elementos de dimensión entre sí. Por ejemplo, si ambas dimensiones son _Tipo de dispositivo_, cada celda muestra la superposición o correlación entre dos tipos de dispositivos, como _Teléfono móvil_ y _Tablet_. Los valores por encima y por debajo de la diagonal se reflejan entre sí.</p> |
    | [!UICONTROL **Métrica**] | La métrica que muestra cada celda para la combinación de su elemento de dimensión de fila y su elemento de dimensión de columna.<ul><li>**Recuento de superposiciones:** La métrica se calcula para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Con el contenedor de persona o sesión, esto incluye todos los eventos de esas personas o sesiones, incluidos los eventos con otros elementos de dimensión. Para contar las personas o sesiones, elija _Personas_ o _Sesiones_.</li><li>**Intensidad de correlación:** La métrica es de tendencias en el tiempo para cada elemento de dimensión.</li></ul><p>Para obtener más información, vea [Comprender el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).</p> |
@@ -62,7 +62,7 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 
 1. (Opcional) Elija qué elementos de dimensión aparecen como filas o columnas. De forma predeterminada, la visualización de matriz muestra los elementos de dimensión con los valores más altos para la métrica seleccionada. Para mostrar elementos de dimensión específicos o solo elementos de dimensión que coincidan con una búsqueda:
 
-   1. Select muestra el icono **Filter** ![Filter](/help/assets/icons/Filter.svg) junto a los campos [!UICONTROL **Row dimension**] o [!UICONTROL **Column dimension**]. El icono aparece después de seleccionar una dimensión. No está disponible para dimensiones de tiempo, como _Día_ o _Semana_.
+   1. Select muestra el icono **Filter** ![Filter](/help/assets/icons/Filter.svg) junto al campo [!UICONTROL **Dimensión de fila**] o el campo [!UICONTROL **Dimensión de columna**]. El icono aparece después de seleccionar una dimensión. No está disponible para dimensiones de tiempo, como _Día_ o _Semana_.
 
    1. En el cuadro de diálogo [!UICONTROL **Buscar**], escriba una palabra o frase en [!UICONTROL **Buscar palabra o frase**].
 
@@ -99,7 +99,7 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Recuento de superposición frente a intensidad de correlación"
->abstract="<p>**Recuento de superposiciones** es el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Para las personas y las sesiones, esto incluye todos sus eventos, no solo los eventos con esos dos elementos de dimensión.</p><p>La **intensidad de correlación** es una correlación lineal, comprendida entre -1 y +1, que indica en qué medida la métrica de los dos elementos dimensionales evoluciona de forma paralela a lo largo del tiempo. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
+>abstract="<p>**Recuento de superposiciones** es el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Para las personas y las sesiones, esto incluye todos sus eventos, no solo los eventos con esos dos elementos de dimensión.</p><p>**Intensidad de la correlación** es una correlación lineal, de -1 a +1, de cómo se mueven juntos los dos elementos de dimensión en el tiempo para la métrica. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -107,7 +107,7 @@ Cuando [crea una visualización de matriz](#build-a-matrix-visualization), elige
 
 * [!UICONTROL **Recuento de superposición**]: muestra cuánta superposición existe para cada elemento de dimensión de fila con cada elemento de dimensión de columna, dentro del contenedor seleccionado. Cada celda muestra el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Con el contenedor de persona o sesión, esto incluye todos los eventos de esas personas o sesiones, incluidos los eventos con otros elementos de dimensión. Para cambiar qué personas, sesiones o eventos se cuentan como superpuestos, cambie la configuración [!UICONTROL **Contenedor**]. Para obtener más información, vea [Generar una visualización de matriz](#build-a-matrix-visualization).
 
-* [!UICONTROL **Intensidad de correlación**]: muestra la proximidad entre la métrica seleccionada para cada elemento de dimensión de fila y cada elemento de dimensión de columna en el intervalo de fechas del panel, como una correlación lineal entre -1 y +1. Un valor de +1 significa que los dos elementos de dimensión siempre suben y bajan juntos, 0 significa que no hay relación y -1 significa que siempre se mueven en direcciones opuestas. La intensidad de la correlación se calcula separadamente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+* [!UICONTROL **Intensidad de correlación**]: muestra la proximidad entre cada elemento de dimensión de fila y cada elemento de dimensión de columna en el intervalo de fechas del panel para la métrica seleccionada, como una correlación lineal de -1 a +1. Un valor de +1 significa que los dos elementos de dimensión siempre suben y bajan juntos, 0 significa que no hay relación y -1 significa que siempre se mueven en direcciones opuestas. La intensidad de la correlación se calcula separadamente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
   La correlación se calcula usando la granularidad de tiempo seleccionada en la opción [!UICONTROL **Granularidad de correlación**], que puede afectar al resultado. Por ejemplo, los datos diarios suelen fluctuar más que los datos mensuales, por lo que los mismos dos elementos de dimensión podrían mostrar una correlación más débil con la granularidad de día y una correlación más sólida con la granularidad de mes. De forma predeterminada, la granularidad se basa en el intervalo de fechas del panel, por lo que al cambiar el intervalo de fechas también se puede cambiar la intensidad de la correlación. Para ver la correlación con una granularidad diferente, cambie la configuración de [!UICONTROL **Granularidad de correlación**]. Para obtener más información, consulte [Editar la configuración de la matriz](#edit-the-matrix-settings).
 
@@ -135,7 +135,7 @@ Después de crear una visualización de matriz, puede cambiar su configuración,
 
 Para editar la configuración de la matriz:
 
-1. En una visualización de matriz, seleccione ![Editar](/help/assets/icons/Edit.svg) junto al subtítulo en la parte superior de la visualización. El subtítulo resume la configuración actual, como la métrica y las dimensiones.
+1. En una visualización de matriz, seleccione el icono **Editar** ![Editar](/help/assets/icons/Edit.svg) junto al subtítulo en la parte superior de la visualización. El subtítulo resume la configuración actual, como la métrica y las dimensiones.
 
 1. Cambie cualquiera de las opciones de configuración descritas en [Generar una visualización de matriz](#build-a-matrix-visualization).
 
@@ -201,7 +201,7 @@ Para crear un segmento:
 
 1. Select [!UICONTROL **Crear segmento**].
 
-   Aparecerá el generador de segmentos. En la sección [!UICONTROL **Definición**], la definición del segmento se crea en función del elemento de dimensión de fila y del elemento de dimensión de columna de la celda seleccionada.
+   Se abre el Generador de segmentos. En la sección [!UICONTROL **Definición**], la definición del segmento se crea en función del elemento de dimensión de fila y del elemento de dimensión de columna de la celda seleccionada.
 
 1. Especifique un título para el segmento y realice cualquier otro cambio. Para obtener más información sobre cómo crear un segmento, consulte [Generador de segmentos](/help/components/segments/seg-builder.md).
 
