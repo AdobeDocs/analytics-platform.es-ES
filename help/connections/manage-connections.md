@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 86%
+source-wordcount: '7300'
+ht-degree: 83%
 ---
 # Administrar conexiones {#manage-connections}
 
@@ -113,7 +114,7 @@ Para aplicar un filtro a la lista de conexiones, seleccione ![Filtro](/help/asse
 | **[!UICONTROL Usar en CJA]** | Seleccione **[!UICONTROL Activado]** para mostrar solo las conexiones habilitadas para usar con Customer Journey Analytics. Seleccione **[!UICONTROL Desactivado]** para mostrar solamente las conexiones que aún no se han habilitado para usar con Customer Journey Analytics. |
 | **[!UICONTROL Integraciones]** | Solo se muestran las conexiones con las integraciones seleccionadas. |
 
-Seleccione ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Ocultar filtros]** para ocultar el panel de filtros.
+Select ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Ocultar filtros]** para ocultar el panel de filtros.
 
 ### Edición de una conexión
 
@@ -469,22 +470,22 @@ Cuando se selecciona una fila de conjunto de datos en la tabla de conjuntos de d
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="Filas notificables del perfil del profesional principal"
 >abstract="El número total de filas disponibles notificables del perfil de la empresa durante los últimos 13 meses para el mes actual, con un cambio porcentual en comparación con el mes anterior.  Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de evento de enero de 2023 a enero de 2024."
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="Filas notificables históricas de la empresa"
 >abstract="El número total de filas disponibles notificables de la empresa durante un período anterior a 13 meses para el mes actual, con un cambio porcentual en comparación con el mes anterior. Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de evento anterior a enero de 2023."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="Filas notificables del perfil de la empresa"
 >abstract="Las filas principales notificables del perfil de la empresa son valores de instantáneas, no totales agregados. Estos valores se actualizan de forma dinámica en función del último mes del intervalo de fecha seleccionado. Los valores reflejan la instantánea del mes seleccionado."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="Filas notificables históricas de la empresa"
 >abstract="Las filas históricas notificables del perfil de la empresa son valores de instantáneas, no totales agregados. Estos valores se actualizan de forma dinámica en función del último mes del intervalo de fecha seleccionado. Los valores reflejan la instantánea del mes seleccionado."
 
@@ -512,26 +513,25 @@ Esta interfaz le ayuda a determinar si el uso de Customer Journey Analytics cump
 
 Para cada módulo al que tiene derecho, hay disponible una sección contraíble con detalles de uso.
 
-### Uso de CJA
+### Uso de Customer Journey Analytics
 
-La interfaz **[!UICONTROL Uso de CJA]** usa las siguientes métricas:
+
+La interfaz **[!UICONTROL Customer Journey Analytics usage]** usa las siguientes métricas:
 
 | Nombre de la métrica | Descripción |
 |---|---|
-| **Filas notificables de datos históricos** | Recuento de filas para el período superior a 13 meses. |
-| **Filas notificables de datos principales** | Recuento de filas de los últimos 13 meses. |
+| **Filas de datos principales de las que se puede informar** | Recuento de filas de los últimos 13 meses. |
+| **Filas de capacidad de datos extendidas** | Recuento de filas disponibles durante un periodo superior a 13 meses. |
+| **Filas ingeridas** | Cantidad de filas introducidas para un periodo específico. |
 | **Volumen de datos principales** | La cantidad total de datos almacenados en el disco. |
 | **Tamaño promedio de fila** | La cantidad promedio de almacenamiento consumido para cada fila de datos introducidos y almacenados. |
-| **Filas ingeridas** | Cuántas filas se ingieren para el período específico. |
-| **Filas notificables** | Cuántas filas de datos tiene como parte de la conexión durante el período específico. |
-| **Filas acumuladas** | Cuántas filas se incorporan hasta el mes específico. |
 
 >[!NOTE]
 >
 >A partir de julio de 2024, se recopilan los datos de los registros principales, históricos y totales. Póngase en contacto con el administrador de cuentas para obtener los datos históricos anteriores.
 >
 
-La interfaz **[!UICONTROL Uso de CJA]** consta de dos paneles:
+La interfaz **[!UICONTROL Uso de Customer Journey Analytics]** consta de dos paneles:
 
 * El panel **[!UICONTROL Métricas de uso de claves]** que muestra:
 
@@ -583,7 +583,7 @@ La interfaz **[!UICONTROL Uso de CJA]** consta de dos paneles:
     | **[!UICONTROL Zona protegida]** | **[!UICONTROL Conexión]** |
     | **[!UICONTROL Etiqueta]** | **[!UICONTROL Conexión]** |
 
-  Puede seleccionar el mes para el que desea realizar el desglose. Seleccione un mes de **[!UICONTROL mes de desglose]**.
+  Puede seleccionar el mes para el que desea realizar el desglose. Select por mes a partir de **[!UICONTROL mes de desglose]**.
 
 
   +++
@@ -608,8 +608,8 @@ La interfaz **[!UICONTROL Uso de Content Analytics]** consta de dos paneles:
 
   * Dos visualizaciones de resumen que muestran los cambios totales y porcentuales desde el mes anterior para:
 
-    * **[!UICONTROL Filas Principales De Informes De Analytics Core]**. El número total de filas disponibles de Content Analytics durante los últimos 13 meses para el mes actual, con un cambio porcentual en comparación con el mes anterior.  Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de evento de enero de 2023 a enero de 2024.
-    * **Filas mensuales de Content Analytics**. Realiza el seguimiento del número de filas de Content Analytics disponibles para la creación de informes. Las filas notificables son las filas introducidas menos las filas que se omiten y eliminan durante la ingesta. Las filas notificables sirven como métrica clave para la facturación y el uso de datos.
+    * **[!UICONTROL Filas principales de Analytics de las que se puede realizar informes]**. El número total de filas disponibles de Content Analytics durante los últimos 13 meses para el mes actual, con un cambio porcentual en comparación con el mes anterior.  Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de evento de enero de 2023 a enero de 2024.
+    * **[!UICONTROL Filas mensuales de Content Analytics]**. Realiza el seguimiento del número de filas de Content Analytics disponibles para la creación de informes. Las filas notificables son las filas introducidas menos las filas que se omiten y eliminan durante la ingesta. Las filas notificables sirven como métrica clave para la facturación y el uso de datos.
 
   * Una visualización de barras verticales apiladas que muestra las **[!UICONTROL filas principales de informes de Content Analytics]** durante los últimos 13 meses.
 
@@ -640,40 +640,44 @@ La interfaz **[!UICONTROL Uso de Content Analytics]** consta de dos paneles:
     | **[!UICONTROL Zona protegida]** | **[!UICONTROL Conexión]** |
     | **[!UICONTROL Etiqueta]** | **[!UICONTROL Conexión]** |
 
-  Puede seleccionar el mes para el que desea realizar el desglose. Seleccione un mes de **[!UICONTROL mes de desglose]**.
+  Puede seleccionar el mes para el que desea realizar el desglose. Select por mes a partir de **[!UICONTROL mes de desglose]**.
 
   +++
 
 
-### Uso de CJA B2B Edition
+### Uso de Customer Journey Analytics B2B Edition
 
-La interfaz **[!UICONTROL Uso de CJA B2B edition]** usa las siguientes métricas:
+La interfaz **[!UICONTROL Uso de Customer Journey Analytics B2B edition]** usa las siguientes métricas:
 
 | Nombre de la métrica | Descripción |
 |---|---|
-| **BPP principal de informe** | Número total de filas del perfil de una persona de negocios disponibles durante los últimos 13 meses para el mes actual, con un cambio porcentual en comparación con el mes anterior.  Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de eventos de enero de 2023 a enero de 2024. |
-| **Informe histórico BPP** | Número total de filas del perfil de una persona de negocios a las que se puede realizar un informe disponibles durante un período de más de 13 meses en el mes actual, con un cambio porcentual en comparación con el mes anterior. Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de evento anterior a enero de 2023. |
+| **Perfiles principales de personas de negocios de los que se puede informar** | Número total de filas del perfil de una persona de negocios disponibles durante los últimos 13 meses para el mes actual, con un cambio porcentual en comparación con el mes anterior.  Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de eventos de enero de 2023 a enero de 2024. |
+| **Perfiles históricos de personas de negocios de los que se puede informar** | Número total de filas del perfil de una persona de negocios a las que se puede realizar un informe disponibles durante un período de más de 13 meses en el mes actual, con un cambio porcentual en comparación con el mes anterior. Por ejemplo, el 1 de febrero de 2024, el número muestra el total de filas disponibles con una marca de tiempo de evento anterior a enero de 2023. |
+
+>[!IMPORTANT]
+>
+>Los números de perfiles de personas de negocios notificados son la suma de los perfiles de personas de negocios de cada conexión. los perfiles empresariales no se deduplican en todas las conexiones, pero son aditivos.
 
 >[!NOTE]
 >
 >A partir de julio de 2024, se recopilan los datos de los registros principales, históricos y totales. Póngase en contacto con el administrador de cuentas para obtener los datos históricos anteriores.
 >
 
-La interfaz **[!UICONTROL Uso de CJA B2B edition]** consta de un panel que muestra subpaneles para:
+La interfaz **[!UICONTROL Uso de Customer Journey Analytics B2B edition]** consta de un panel que muestra subpaneles para:
 
-+++ BPP de informes principales.
++++ Perfiles principales de personas de negocios notificables.
 
-El subpanel **[!UICONTROL BPP principal sujeto a informes]** mide el número total de registros de perfil de persona de negocios principales notificables mensuales agregados al sistema cada mes, lo que proporciona a insight información sobre el crecimiento de los datos y las tasas de ingesta. El subpanel ofrece un resumen del total de filas introducidas de este mes y el cambio con respecto al mes anterior.
+El subpanel **[!UICONTROL Perfiles de personas de negocios notificables principales]** mide el número total de registros de perfiles de personas de negocios notificables principales mensuales agregados al sistema cada mes, lo que proporciona a insight información sobre el crecimiento de los datos y las tasas de ingesta. El subpanel ofrece un resumen del total de filas introducidas de este mes y el cambio con respecto al mes anterior.
 
-Puede pasar el ratón sobre los puntos de datos de la visualización para mostrar una ventana emergente con más detalles que se apliquen a **[!UICONTROL Core Reportable BPP]** y a **[!UICONTROL Historical Reportable BPP]**. Utilice ![Calendario](/help/assets/icons/Calendar.svg) para seleccionar el intervalo de tiempo.
+Puede pasar el ratón sobre los puntos de datos de la visualización para mostrar una ventana emergente con más detalles que se apliquen a los **[!UICONTROL perfiles principales de personas de negocios que se pueden incluir en informes]** y a los **[!UICONTROL perfiles históricos de personas de negocios que se pueden incluir en informes]**. Utilice ![Calendario](/help/assets/icons/Calendar.svg) para seleccionar el intervalo de tiempo.
 
 +++
 
-+++ BPP histórico reportable.
++++ Perfiles históricos de empresarios notificables.
 
-El subpanel **[!UICONTROL BPP]** de informe histórico mide el número total de registros de perfil de persona de negocios de informe histórico mensuales agregados al sistema cada mes, lo que proporciona a insight información sobre el crecimiento de los datos y las tasas de ingesta. El subpanel ofrece un resumen del total de filas introducidas de este mes y el cambio con respecto al mes anterior.
+El subpanel **[!UICONTROL Perfiles históricos de personas de negocios notificables]** mide la cantidad total de registros mensuales de perfiles históricos de personas de negocios notificables agregados al sistema cada mes, lo que proporciona insight en el crecimiento de los datos y las tasas de ingesta. El subpanel ofrece un resumen del total de filas introducidas de este mes y el cambio con respecto al mes anterior.
 
-Puede pasar el ratón sobre los puntos de datos de la visualización para mostrar una ventana emergente con más detalles que se apliquen a **[!UICONTROL Core Reportable BPP]** y a **[!UICONTROL Historical Reportable BPP]**. Utilice ![Calendario](/help/assets/icons/Calendar.svg) para seleccionar el intervalo de tiempo.
+Puede pasar el ratón sobre los puntos de datos de la visualización para mostrar una ventana emergente con más detalles que se apliquen a los **[!UICONTROL perfiles principales de personas de negocios que se pueden incluir en informes]** y a los **[!UICONTROL perfiles históricos de personas de negocios que se pueden incluir en informes]**. Utilice ![Calendario](/help/assets/icons/Calendar.svg) para seleccionar el intervalo de tiempo.
 
 +++
 
@@ -688,14 +692,31 @@ Para los meses anteriores a septiembre de 2024, los datos se recopilaron en el n
   | Opciones de **[!UICONTROL Ver por]** | Opciones de **[!UICONTROL Desglosar por]** |
   |---|---|
   | **[!UICONTROL Conexión]** | **[!UICONTROL -]** y **[!UICONTROL Conjunto de datos]** |
-  | **[!UICONTROL Conjunto de datos]** | **[!UICONTROL -]** |
   | **[!UICONTROL Zona protegida]** | **[!UICONTROL Conexión]** |
   | **[!UICONTROL Etiqueta]** | **[!UICONTROL Conexión]** |
 
-Puede seleccionar el mes para el que desea realizar el desglose. Seleccione un mes de **[!UICONTROL mes de desglose]**.
+Puede seleccionar el mes para el que desea realizar el desglose. Select por mes a partir de **[!UICONTROL mes de desglose]**.
 
 +++
 
+
+#### Informar sobre perfiles de personas de negocios para una conexión
+
+Puede obtener perfiles aproximados de personas de negocios para una sola conexión en Analysis Workspace a través de un informe simple.
+
+1. Utilice una vista de datos que contenga todos los eventos de una sola conexión sin aplicar filtros de evento.
+1. Cree una tabla de forma libre.
+   1. Utilice la dimensión **[!UICONTROL Mes]**.
+   1. Usar la métrica **[!UICONTROL Personas]**.
+   1. Aplique una segmentación por conjunto de datos para ver los perfiles empresariales por conjunto de datos.
+
+
+   ![Proyecto de Workspace para informar sobre perfiles de personas de negocios en una sola conexión](assets/report-bpp-connection.png)
+
+La métrica mensual **[!UICONTROL Personas]** coincide con los perfiles de personas de negocios porque:
+
+* En una conexión basada en cuentas, cuando se incorporan datos, se crea un ID único para cada cuenta + par de personas que se encuentran en el conjunto de datos de evento. Este par cuenta + persona es lo que se utiliza como identificador de persona para la métrica personas. Si un ID de persona está vinculado a dos cuentas diferentes, se trata como dos personas.
+* Analysis Workspace solo informa sobre los recuentos de eventos y la facturación de Adobe solo observa los conjuntos de datos de eventos.
 
 ### Uso de medios de streaming
 
@@ -748,7 +769,7 @@ La interfaz **[!UICONTROL Uso de medios de transmisión]** consta de dos paneles
     | **[!UICONTROL Zona protegida]** | **[!UICONTROL Conexión]** |
     | **[!UICONTROL Etiqueta]** | **[!UICONTROL Conexión]** |
 
-  Puede seleccionar el mes para el que desea realizar el desglose. Seleccione un mes de **[!UICONTROL mes de desglose]**.
+  Puede seleccionar el mes para el que desea realizar el desglose. Select por mes a partir de **[!UICONTROL mes de desglose]**.
 
   +++
 
