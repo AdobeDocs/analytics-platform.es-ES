@@ -2,7 +2,7 @@
 user-guide-title: Guía de Customer Journey Analytics
 user-guide-description: Obtenga información acerca de Customer Journey Analytics y sobre cómo utilizar Analysis Workspace con datos de Experience Platform.
 breadcrumb-title: Guía de Customer Journey Analytics
-source-git-commit: d4dd3614d45f87aed10125d7119eb502ef979276
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
 source-wordcount: '1535'
 ht-degree: 88%
@@ -32,7 +32,7 @@ ht-degree: 88%
     + [Página de destino](../getting-started/landing.md)
     + [Preguntas frecuentes](../getting-started/cja-faq.md)
     + [Comparar soluciones con las soluciones de BI](../getting-started/cja-vs-bi.md)
-    + {hide-from-toc}[Transformar y filtrar datos](../getting-started/transform-filter-data.md)
+    + [Transformación y filtrado de datos](../getting-started/transform-filter-data.md)
     + {hide-from-toc}[Comparación de productos de Analytics](/help/getting-started/analytics-product-comparison.md)
   + Customer Journey Analytics B2B Edition {#cja-b2b}
     + [Información general](/help/getting-started/cja-b2b-edition.md)
