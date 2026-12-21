@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '4344'
+source-wordcount: '4403'
 ht-degree: 14%
 ---
 # Creación de un feed de datos
@@ -97,8 +97,8 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
    | Campo | Función |
    |---------|----------|
    | [!UICONTROL **Nombre**] | El nombre de la fuente de datos. Los nombres deben ser únicos en la vista de datos seleccionada y pueden tener hasta 255 caracteres de longitud. <!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
-   | [!UICONTROL **Etiquetas**] | Aplique cualquier etiqueta a la fuente de datos para facilitar la categorización. <!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
-   | [!UICONTROL **Descripción**] | Especifique una descripción para la fuente de datos (máximo 500 caracteres). La descripción que agregue será visible al editar la fuente de datos. |
+   | [!UICONTROL **Etiquetas**] | Aplique cualquier etiqueta a la fuente de datos para facilitar la categorización. También puede agregar etiquetas más adelante, tal como se describe en [Etiquetar una fuente de datos](/help/components/exports/cja-data-feeds/df-manage-feeds.md#tag-a-data-feed). |
+   | [!UICONTROL **Descripción**] | Especifique una descripción para la fuente de datos (máximo 500 caracteres). La descripción que agregue será visible al [ver los detalles de la fuente de datos](/help/components/exports/cja-data-feeds/df-manage-feeds.md#view-data-feed-details) o al [editar la fuente de datos](/help/components/exports/cja-data-feeds/df-manage-feeds.md#edit-a-data-feed). |
    | [!UICONTROL **Vista de datos**] | Select muestra la vista de datos que contiene los datos que desea exportar.<p>Tenga en cuenta lo siguiente al seleccionar una vista de datos:</p> <ul><li>Si se crean varias fuentes de datos para la misma vista de datos, cada fuente de datos debe tener definiciones de columnas diferentes.</li><li>La lista de columnas disponibles depende de la empresa de inicio de sesión a la que pertenezca la vista de datos seleccionada. Si cambia la vista de datos, puede cambiar la lista de columnas disponibles. </li></ul> |
 
 1. Seleccione [!UICONTROL **Siguiente**].
@@ -230,6 +230,8 @@ Antes de crear un feed de datos, es importante tener una comprensión básica de
    | [!UICONTROL **Habilitar manifiesto**] | Elija si desea incluir un archivo de manifiesto con cada entrega de feed de datos. El archivo de manifiesto contiene información para cada archivo incluido en la fuente de datos. |
 
 1. Seleccione **[!UICONTROL Guardar]**.
+
+   La fuente de datos se ha agregado a la pestaña [!UICONTROL Fuentes de datos] de la página [!UICONTROL Exportaciones]. Para obtener información sobre cómo editar, detener, pausar, activar, etiquetar y archivar fuentes de datos, así como ver su historial de trabajos, consulte [Administrar fuentes de datos](/help/components/exports/cja-data-feeds/df-manage-feeds.md).
 
 ## Comprender la ventana de procesamiento {#data-feed-processing-window}
 

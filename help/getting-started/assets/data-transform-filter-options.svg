@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="990" viewBox="0 0 860 990" font-family="Adobe Clean, Source Sans Pro, Helvetica Neue, Arial, sans-serif">
+  <title>Options to transform and filter data from Experience Platform to Customer Journey Analytics</title>
+  <style>
+    .box { font-size: 18px; font-weight: 700; fill: #FFFFFF; }
+    .in { font-size: 15px; font-weight: 700; fill: #2C2C2C; }
+    .zone { font-size: 15px; font-weight: 700; fill: #2C2C2C; }
+    .hdt { font-size: 18px; font-weight: 700; fill: #8A5A12; }
+    .hdf { font-size: 18px; font-weight: 700; fill: #1E6B53; }
+    .sub { font-size: 14px; fill: #2C2C2C; }
+    .tt { font-size: 15px; font-weight: 700; fill: #8A5A12; }
+    .tf { font-size: 15px; font-weight: 700; fill: #1E6B53; }
+    .n { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+    .b { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    .lg { font-size: 14px; fill: #2C2C2C; }
+    .ct { stroke: #B7832F; stroke-width: 2; fill: none; }
+    .cf { stroke: #3A8F74; stroke-width: 2; fill: none; }
+    .flow { stroke: #4B4B4B; stroke-width: 2.5; fill: none; }
+    .flowr { stroke: #E34850; stroke-width: 2.5; fill: none; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4B4B4B"/>
+    </marker>
+    <marker id="arrowr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E34850"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="990" fill="#FAFAFA"/>
+
+  <!-- Inputs -->
+  <rect x="314" y="16" width="200" height="52" fill="#FFFFFF" stroke="#4B4B4B" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="414" y="38" class="in" text-anchor="middle">Web, mobile,</text>
+  <text x="414" y="58" class="in" text-anchor="middle">and server</text>
+  <rect x="660" y="16" width="190" height="52" fill="#FFFFFF" stroke="#4B4B4B" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="755" y="38" class="in" text-anchor="middle">Batch and</text>
+  <text x="755" y="58" class="in" text-anchor="middle">streaming sources</text>
+
+  <!-- Column headers -->
+  <text x="147" y="104" class="hdt" text-anchor="middle">Transform</text>
+  <text x="147" y="124" class="sub" text-anchor="middle">Changes or adds values</text>
+  <text x="681" y="104" class="hdf" text-anchor="middle">Filter</text>
+  <text x="681" y="124" class="sub" text-anchor="middle">Routes, removes, or hides rows</text>
+
+  <!-- Zones -->
+  <rect x="10" y="144" width="804" height="284" rx="12" fill="#FFFFFF" stroke="#2C2C2C" stroke-width="2"/>
+  <text x="26" y="166" class="zone">Experience Platform</text>
+  <rect x="10" y="452" width="804" height="438" rx="12" fill="#FBEAEA" stroke="#E34850" stroke-width="2"/>
+  <text x="26" y="474" class="zone">Customer Journey Analytics</text>
+
+  <!-- Flow -->
+  <line x1="414" y1="68" x2="414" y2="178" class="flow" marker-end="url(#arrow)"/>
+  <line x1="414" y1="328" x2="414" y2="350" class="flow" marker-end="url(#arrow)"/>
+  <polyline points="830,68 830,382 516,382" class="flow" marker-end="url(#arrow)"/>
+  <line x1="414" y1="412" x2="414" y2="486" class="flow" marker-end="url(#arrow)"/>
+  <line x1="414" y1="618" x2="414" y2="640" class="flowr" marker-end="url(#arrowr)"/>
+  <line x1="414" y1="790" x2="414" y2="812" class="flowr" marker-end="url(#arrowr)"/>
+
+  <!-- Data Prep (3) on source connectors -->
+  <circle cx="690" cy="382" r="13" fill="#8A5A12"/>
+  <text x="690" y="387" class="n" text-anchor="middle">3</text>
+
+  <!-- Connectors: transform (left) -->
+  <line x1="272" y1="219" x2="314" y2="219" class="ct"/>
+  <line x1="272" y1="298" x2="314" y2="298" class="ct"/>
+  <line x1="272" y1="382" x2="314" y2="382" class="ct"/>
+  <line x1="272" y1="518" x2="314" y2="518" class="ct"/>
+  <line x1="272" y1="672" x2="314" y2="672" class="ct"/>
+  <line x1="272" y1="742" x2="314" y2="742" class="ct"/>
+
+  <!-- Connectors: filter (right) -->
+  <line x1="514" y1="219" x2="556" y2="219" class="cf"/>
+  <line x1="514" y1="518" x2="556" y2="518" class="cf"/>
+  <line x1="514" y1="588" x2="556" y2="588" class="cf"/>
+  <line x1="514" y1="681" x2="556" y2="681" class="cf"/>
+  <line x1="514" y1="760" x2="556" y2="760" class="cf"/>
+  <line x1="514" y1="844" x2="556" y2="844" class="cf"/>
+
+  <!-- Pipeline boxes -->
+  <rect x="314" y="180" width="200" height="148" fill="#4B4B4B"/>
+  <text x="414" y="260" class="box" text-anchor="middle">Edge Network</text>
+  <rect x="314" y="352" width="200" height="60" fill="#4B4B4B"/>
+  <text x="414" y="388" class="box" text-anchor="middle">Data lake</text>
+  <rect x="314" y="488" width="200" height="130" fill="#E34850"/>
+  <text x="414" y="559" class="box" text-anchor="middle">Connection</text>
+  <rect x="314" y="642" width="200" height="148" fill="#E34850"/>
+  <text x="414" y="722" class="box" text-anchor="middle">Data view</text>
+  <rect x="314" y="814" width="200" height="60" fill="#E34850"/>
+  <text x="414" y="850" class="box" text-anchor="middle" style="font-size:17px">Workspace and APIs</text>
+
+  <!-- Transform callouts (left) -->
+  <g transform="translate(22,180)">
+    <rect width="250" height="78" rx="8" fill="#F9EBD7" stroke="#B7832F" stroke-width="2"/>
+    <circle cx="24" cy="39" r="13" fill="#8A5A12"/>
+    <text x="24" y="44" class="n" text-anchor="middle">1</text>
+    <text x="48" y="25" class="tt">Datastream bot</text>
+    <text x="48" y="43" class="tt">detection</text>
+    <rect x="48" y="51" width="124" height="20" rx="4" fill="#4B4B4B"/>
+    <text x="110" y="65" class="b" text-anchor="middle">Go-forward only</text>
+  </g>
+  <g transform="translate(22,268)">
+    <rect width="250" height="60" rx="8" fill="#F9EBD7" stroke="#B7832F" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#8A5A12"/>
+    <text x="24" y="35" class="n" text-anchor="middle">3</text>
+    <text x="48" y="25" class="tt">Data Prep</text>
+    <rect x="48" y="33" width="124" height="20" rx="4" fill="#4B4B4B"/>
+    <text x="110" y="47" class="b" text-anchor="middle">Go-forward only</text>
+  </g>
+  <g transform="translate(22,352)">
+    <rect width="250" height="60" rx="8" fill="#F9EBD7" stroke="#B7832F" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#8A5A12"/>
+    <text x="24" y="35" class="n" text-anchor="middle">4</text>
+    <text x="48" y="25" class="tt">Data Distiller</text>
+    <rect x="48" y="33" width="190" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="143" y="47" class="b" text-anchor="middle">Historical (new dataset)</text>
+  </g>
+  <g transform="translate(22,488)">
+    <rect width="250" height="60" rx="8" fill="#F9EBD7" stroke="#B7832F" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#8A5A12"/>
+    <text x="24" y="35" class="n" text-anchor="middle">7</text>
+    <text x="48" y="25" class="tt">Lookup data</text>
+    <rect x="48" y="33" width="88" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="92" y="47" class="b" text-anchor="middle">Historical</text>
+  </g>
+  <g transform="translate(22,642)">
+    <rect width="250" height="60" rx="8" fill="#F9EBD7" stroke="#B7832F" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#8A5A12"/>
+    <text x="24" y="35" class="n" text-anchor="middle">8</text>
+    <text x="48" y="25" class="tt">Derived fields</text>
+    <rect x="48" y="33" width="88" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="92" y="47" class="b" text-anchor="middle">Historical</text>
+  </g>
+  <g transform="translate(22,712)">
+    <rect width="250" height="60" rx="8" fill="#F9EBD7" stroke="#B7832F" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#8A5A12"/>
+    <text x="24" y="35" class="n" text-anchor="middle">9</text>
+    <text x="48" y="25" class="tt">Component settings</text>
+    <rect x="48" y="33" width="88" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="92" y="47" class="b" text-anchor="middle">Historical</text>
+  </g>
+
+  <!-- Filter callouts (right) -->
+  <g transform="translate(556,180)">
+    <rect width="250" height="78" rx="8" fill="#E0F2EC" stroke="#3A8F74" stroke-width="2"/>
+    <circle cx="24" cy="39" r="13" fill="#1E6B53"/>
+    <text x="24" y="44" class="n" text-anchor="middle">2</text>
+    <text x="48" y="25" class="tf">Dynamic Datastream</text>
+    <text x="48" y="43" class="tf">Configurations</text>
+    <rect x="48" y="51" width="124" height="20" rx="4" fill="#4B4B4B"/>
+    <text x="110" y="65" class="b" text-anchor="middle">Go-forward only</text>
+  </g>
+  <g transform="translate(556,488)">
+    <rect width="250" height="60" rx="8" fill="#E0F2EC" stroke="#3A8F74" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#1E6B53"/>
+    <text x="24" y="35" class="n" text-anchor="middle">5</text>
+    <text x="48" y="25" class="tf">Filter in Connections</text>
+    <rect x="48" y="33" width="132" height="20" rx="4" fill="#8C5A1E"/>
+    <text x="114" y="47" class="b" text-anchor="middle">Limited backfill</text>
+  </g>
+  <g transform="translate(556,558)">
+    <rect width="250" height="60" rx="8" fill="#E0F2EC" stroke="#3A8F74" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#1E6B53"/>
+    <text x="24" y="35" class="n" text-anchor="middle">6</text>
+    <text x="48" y="25" class="tf">Consent filtering</text>
+    <rect x="48" y="33" width="124" height="20" rx="4" fill="#4B4B4B"/>
+    <text x="110" y="47" class="b" text-anchor="middle">Go-forward only</text>
+  </g>
+  <g transform="translate(556,642)">
+    <rect width="250" height="78" rx="8" fill="#E0F2EC" stroke="#3A8F74" stroke-width="2"/>
+    <circle cx="24" cy="39" r="13" fill="#1E6B53"/>
+    <text x="24" y="44" class="n" text-anchor="middle">10</text>
+    <text x="48" y="25" class="tf">Include/exclude</text>
+    <text x="48" y="43" class="tf">values</text>
+    <rect x="48" y="51" width="88" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="92" y="65" class="b" text-anchor="middle">Historical</text>
+  </g>
+  <g transform="translate(556,730)">
+    <rect width="250" height="60" rx="8" fill="#E0F2EC" stroke="#3A8F74" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#1E6B53"/>
+    <text x="24" y="35" class="n" text-anchor="middle">11</text>
+    <text x="48" y="25" class="tf">Data view segments</text>
+    <rect x="48" y="33" width="88" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="92" y="47" class="b" text-anchor="middle">Historical</text>
+  </g>
+  <g transform="translate(556,814)">
+    <rect width="250" height="60" rx="8" fill="#E0F2EC" stroke="#3A8F74" stroke-width="2"/>
+    <circle cx="24" cy="30" r="13" fill="#1E6B53"/>
+    <text x="24" y="35" class="n" text-anchor="middle">12</text>
+    <text x="48" y="25" class="tf">Segments</text>
+    <rect x="48" y="33" width="88" height="20" rx="4" fill="#1E7A5E"/>
+    <text x="92" y="47" class="b" text-anchor="middle">Historical</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="22" y="914" width="124" height="22" rx="4" fill="#4B4B4B"/>
+  <text x="84" y="930" class="b" text-anchor="middle">Go-forward only</text>
+  <text x="156" y="930" class="lg">Go-forward data only</text>
+  <rect x="330" y="914" width="88" height="22" rx="4" fill="#1E7A5E"/>
+  <text x="374" y="930" class="b" text-anchor="middle">Historical</text>
+  <text x="428" y="930" class="lg">Historical and go-forward data</text>
+  <rect x="22" y="946" width="132" height="22" rx="4" fill="#8C5A1E"/>
+  <text x="88" y="962" class="b" text-anchor="middle">Limited backfill</text>
+  <text x="164" y="962" class="lg">Go-forward data only, unless Adobe runs a backfill</text>
+</svg>

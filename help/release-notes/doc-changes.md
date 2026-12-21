@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '7581'
+source-wordcount: '7634'
 ht-degree: 90%
 ---
 
@@ -70,6 +70,7 @@ Se han realizado las siguientes actualizaciones en la documentación de Customer
 | Función | Descripción |
 |---|---|
 | **Diciembre de 2026** | |
+| Transformación y filtrado de datos | Se agregó [Transformar y filtrar datos](/help/getting-started/transform-filter-data.md), que compara las opciones para transformar y filtrar datos en Experience Platform y Customer Journey Analytics. Para cada opción, el artículo explica dónde se aplica en el flujo de datos, si afecta a los datos históricos y otras aplicaciones de Experience Platform, y sus ventajas y limitaciones. |
 | Protecciones para la vinculación de cuentas entre personas B2B | Se agregaron [protecciones](/help/technotes/guardrails.md) para filas notificables por cuenta y para que la persona B2B vincule la ventana retrospectiva y la frecuencia de reproducción. También se eliminaron las filas duplicadas y se aclararon los nombres de las protecciones de la vista de datos. |
 | Protecciones para filas por conexión por año | Se ha actualizado la [protección para filas por conexión por año](/help/technotes/guardrails.md#data-transfer-limits) con límites más altos para algunos centros de datos. |
 | **Noviembre de 2026** | |

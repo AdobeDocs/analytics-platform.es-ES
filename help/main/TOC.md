@@ -2,9 +2,9 @@
 user-guide-title: Guía de Customer Journey Analytics
 user-guide-description: Obtenga información acerca de Customer Journey Analytics y sobre cómo utilizar Analysis Workspace con datos de Experience Platform.
 breadcrumb-title: Guía de Customer Journey Analytics
-source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '1528'
+source-wordcount: '1535'
 ht-degree: 88%
 ---
 
@@ -32,6 +32,7 @@ ht-degree: 88%
     + [Página de destino](../getting-started/landing.md)
     + [Preguntas frecuentes](../getting-started/cja-faq.md)
     + [Comparar soluciones con las soluciones de BI](../getting-started/cja-vs-bi.md)
+    + [Transformación y filtrado de datos](../getting-started/transform-filter-data.md)
     + {hide-from-toc}[Comparación de productos de Analytics](/help/getting-started/analytics-product-comparison.md)
   + Customer Journey Analytics B2B Edition {#cja-b2b}
     + [Información general](/help/getting-started/cja-b2b-edition.md)
@@ -442,6 +443,7 @@ ht-degree: 88%
       + {hide-from-toc}[Preparar para asignar columnas](/help/components/exports/cja-data-feeds/df-column-mapping-prep.md)
       + {hide-from-toc}[Asignar columnas](/help/components/exports/cja-data-feeds/aa-cja-column-reference.md)
       + {hide-from-toc}[Crear fuentes de datos](/help/components/exports/cja-data-feeds/create-feed.md)
+      + {hide-from-toc}[Administrar fuentes de datos](/help/components/exports/cja-data-feeds/df-manage-feeds.md)
       + {hide-from-toc}[Segmentación en fuentes de datos](/help/components/exports/cja-data-feeds/df-segmentation.md)
       + {hide-from-toc}[Aplicar transformaciones de datos](/help/components/exports/cja-data-feeds/df-data-transformations.md)
       + {hide-from-toc}[Componentes de subevento](/help/components/exports/cja-data-feeds/df-sub-event.md)

@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
 source-wordcount: '2077'
-ht-degree: 8%
+ht-degree: 11%
 ---
 
 # Configuración de una visualización de matriz
@@ -30,7 +30,7 @@ La visualización de matriz es una cuadrícula de valores que muestra cómo los 
 
 ![Visualización de matriz](assets/matrix-overview.png)
 
-## Información general de matriz
+## Información general de la matriz
 
 Consulte [Información general de matriz](/help/analysis-workspace/visualizations/matrix/matrix.md) para obtener más información acerca de la visualización de matriz, lo que incluye:
 
@@ -90,7 +90,7 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 
 1. Continúe con la siguiente sección: [Comprenda el recuento de superposición y la intensidad de la correlación](#understand-overlap-count-and-correlation-strength).
 
-## Comprender el recuento de superposición y la fuerza de correlación
+## Comprensión del recuento de superposición y la intensidad de correlación
 
 <!-- FOLLOW-UP: This popover was written for the info icon on the overlap/correlation toggle, which was removed. Confirm where the info icon appears now (for example, next to the Matrix type field in the build settings). -->
 
@@ -99,7 +99,7 @@ Consulte [Información general de matriz](/help/analysis-workspace/visualization
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Recuento de superposición frente a intensidad de correlación"
->abstract="<p>**Recuento de superposiciones** es el valor de la métrica seleccionada para las personas, sesiones o eventos (según el contenedor) que tenían el elemento de dimensión de fila y el elemento de dimensión de columna. Para las personas y las sesiones, esto incluye todos sus eventos, no solo los eventos con esos dos elementos de dimensión.</p><p>**Intensidad de la correlación** es una correlación lineal, de -1 a +1, de cómo se mueven juntos los dos elementos de dimensión en el tiempo para la métrica. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
+>abstract="<p>**Recuento de superposición** es el valor de la métrica seleccionada para las personas, las sesiones o los eventos (según el contenedor) que tenían tanto el elemento de dimensión de fila como el elemento de dimensión de columna. Para las personas y las sesiones, esto incluye todos sus eventos, no solo los eventos con esos dos elementos de dimensión.</p><p>**Intensidad de la correlación** es una correlación lineal, de -1 a +1, de cómo se mueven juntos los dos elementos de dimensión en el tiempo para la métrica. Un valor de +1 significa que suben y bajan juntos, 0 que no hay relación y -1 que se mueven en direcciones opuestas. La intensidad de correlación se calcula independientemente de la superposición, por lo que los elementos de dimensión con poca superposición pueden seguir teniendo una correlación sólida.</p>"
 
 <!-- markdownlint-enable MD034 -->
 

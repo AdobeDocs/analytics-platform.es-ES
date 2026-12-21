@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: bd396cb4909d131ed60c97e7101cf85946555e38
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '582'
 ht-degree: 1%
 ---
 # Resumen de fuentes de datos
@@ -67,7 +67,7 @@ Asegúrese de cumplir todos los requisitos antes de utilizar fuentes de datos:
 
 ## Introducción
 
-Utilice los siguientes artículos para planificar, migrar y crear sus fuentes de datos.
+Utilice los siguientes artículos para planificar, migrar, crear y administrar sus fuentes de datos.
 
 ### Planifique sus fuentes de datos
 
@@ -85,9 +85,11 @@ Utilice los siguientes artículos para planificar, migrar y crear sus fuentes de
 
 1. [Asignar columnas de fuentes de datos de Adobe Analytics a Customer Journey Analytics](/help/components/exports/cja-data-feeds/aa-cja-column-reference.md): busque el equivalente de Customer Journey Analytics de cada columna de Adobe Analytics que desee conservar.
 
-### Creación y configuración de fuentes de datos
+### Creación, configuración y administración de fuentes de datos
 
 * [Crear una fuente de datos](/help/components/exports/cja-data-feeds/create-feed.md): elija componentes, configure la programación y configure la entrega.
+
+* [Administrar fuentes de datos](/help/components/exports/cja-data-feeds/df-manage-feeds.md): editar, detener, pausar, activar, etiquetar y archivar fuentes de datos. Vea también el historial de trabajos de fuentes de datos.
 
 * [Segmentación en fuentes de datos](/help/components/exports/cja-data-feeds/df-segmentation.md): aplique segmentos para filtrar los datos en una fuente de datos.
 

@@ -124,7 +124,7 @@ Los artículos de datos constan de una diapositiva de título, una diapositiva d
 
 1. Vaya al proyecto de Workspace que contiene los datos que desea utilizar como base para la presentación de diapositivas.
 
-1. Seleccione **[!UICONTROL Generar diapositivas]** en la esquina superior derecha de la página.
+1. Select **[!UICONTROL Generar diapositivas]** en la esquina superior derecha de la página.
 
    Aparece el cuadro de diálogo Generar diapositivas.
 
@@ -144,13 +144,13 @@ Los artículos de datos constan de una diapositiva de título, una diapositiva d
    - **[!UICONTROL Annotations]** - Choose whether annotations are visible in your generated slide presentation. For more information about annotations, see [Annotations overview](/help/components/annotations/overview.md).  -  
    -->
 
-1. (Condicional) Seleccione **[!UICONTROL Tema predeterminado]** si desea generar diapositivas en menos pasos y si no se requiere un tema corporativo para la presentación de diapositivas.
+1. (Condicional) Select **[!UICONTROL Tema predeterminado]** si desea generar diapositivas en menos pasos y si no se requiere un tema corporativo para la presentación de diapositivas.
 
    Simplemente elija el tema de color de la presentación seleccionando el color deseado.
 
    ![Generar diapositivas con el tema predeterminado](assets/generate-slides-default-theme.png)
 
-1. (Condicional) Seleccione **[!UICONTROL Cargar plantilla]** si la presentación de diapositivas debe coincidir con un tema corporativo. Esta opción requiere que cargue una plantilla personalizada y aplique los estilos personalizados.
+1. (Condicional) Select **[!UICONTROL Cargar plantilla]** si la presentación de diapositivas debe coincidir con un tema corporativo. Esta opción requiere que cargue una plantilla personalizada y aplique los estilos personalizados.
 
    La plantilla personalizada más reciente que cargue se almacenará localmente en la caché del explorador y estará disponible al generar futuras presentaciones de diapositivas.
 
@@ -170,7 +170,7 @@ Los artículos de datos constan de una diapositiva de título, una diapositiva d
 
       O bien
 
-      Seleccione **[!UICONTROL Examinar]**, luego busque y seleccione la plantilla en blanco que tenga los estilos personalizados aplicados desde el sistema de archivos.
+      Select **[!UICONTROL Examinar]**, busque y seleccione la plantilla en blanco que tenga los estilos personalizados aplicados desde el sistema de archivos.
 
    1. En la sección **[!UICONTROL Asignación de diseños]**, cada diseño de diapositiva que se usa en las presentaciones generadas se asigna automáticamente a una diapositiva del tema cargado. Revise las selecciones para asegurarse de que son correctas.
 
@@ -188,7 +188,7 @@ Los artículos de datos constan de una diapositiva de título, una diapositiva d
 
       O bien
 
-      Seleccione **[!UICONTROL Examinar]**, luego busque y seleccione su plantilla personalizada del sistema de archivos.
+      Select **[!UICONTROL Examinar]**, busque y seleccione su plantilla personalizada en el sistema de archivos.
 
       Asegúrese de que el archivo cargado tenga diseños de patrón con los siguientes nombres: &quot;Title_Slide&quot;, &quot;Section_Divider&quot;, &quot;Title_Text&quot;, &quot;Title_Chart&quot;, &quot;Title_Two_Content_Mixed&quot;, &quot;Title_Three_Content_Mixed&quot;.
 
@@ -206,7 +206,7 @@ Los artículos de datos constan de una diapositiva de título, una diapositiva d
 
    +++
 
-1. Seleccione **[!UICONTROL Exportar PPT]**.
+1. Select **[!UICONTROL Exportar PPT]**.
 
    La presentación .pptx se descarga automáticamente en su estación de trabajo.
 
@@ -224,10 +224,10 @@ Los administradores de perfil de productos cuyas organizaciones tengan licencia 
 
 En [!UICONTROL Adobe Admin Console], el permiso de [!UICONTROL herramientas de informes] y **[!UICONTROL narración de datos]** determina el acceso a esta capacidad. Un [administrador de perfil de producto](https://helpx.adobe.com/es/enterprise/using/manage-product-profiles.html?lang=es) debe seguir estos pasos en [!UICONTROL Admin Console] si desea deshabilitar el acceso:
 1. Vaya a **[!UICONTROL Admin Console]** > **[!UICONTROL Productos y servicios]** > **[!UICONTROL Customer Journey Analytics]** > **[!UICONTROL Perfiles de productos]**.
-1. Seleccione el título del perfil de producto para el que desea proporcionar acceso a [!UICONTROL narración de datos].
+1. Select especifica el título del perfil de producto para el que desea proporcionar acceso a [!UICONTROL narración de datos].
 1. En el perfil de producto específico, seleccione **[!UICONTROL Permisos]**.
 1. Seleccione ![Editar](/help/assets/icons/Edit.svg) para editar **[!UICONTROL Herramientas de creación de informes]**.
-1. Seleccione ![AddCircle](/help/assets/icons/RemoveCircle.svg) para quitar **Data storytold** de **[!UICONTROL los elementos de permiso incluidos]**.
+1. Select ![AddCircle](/help/assets/icons/RemoveCircle.svg) para quitar **Data storytell** de los **[!UICONTROL elementos de permiso incluidos]**.
 
    <!--add screenshot of permission in the admin console-->
 
