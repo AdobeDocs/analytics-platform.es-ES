@@ -1,6 +1,6 @@
 ---
 title: Comparación de productos de Customer Journey Analytics
-description: Compare los atributos del cliente de las herramientas de creación de informes y exportación de Recorrido Analytics, como Analysis Workspace, Report Builder, Full Table Export, Fuentes de datos, API y MCP.
+description: Compare atributos de las herramientas de creación de informes y exportación de Customer Journey Analytics, como Analysis Workspace, Report Builder, Full Table Export, Fuentes de datos, API y MCP.
 keywords: flujo de navegación;fuente de datos;fuente de datos;fuente de datos;comparación de productos;Analysis Workspace;Report Builder;Exportación de tabla completa
 feature: Components
 hold: true
@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '399'
-ht-degree: 43%
+source-wordcount: '411'
+ht-degree: 42%
 ---
 
 # Comparación de productos de Analytics
@@ -43,12 +43,12 @@ Utilice esta página para comparar las herramientas de creación de informes y e
 | **Donde se aplica el filtrado de bots** <br> [Más información](/help/data-views/create-dataview.md#segment-settings) | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos | Vista de datos |
 | **Límite de fila visible (antes de la paginación)** | 400 | 50,000 | Límite de 3 millones, 30 millones, 150 millones o 300 millones, según el nivel | Depende del nivel | 50,000 | 50,000 | 50,000 | 50,000 |
 | **Vistas de datos múltiples** | Sí, un proyecto puede contener datos de varias vistas de datos | Sí, un proyecto puede contener datos de varias vistas de datos | No, una exportación solo puede contener datos de una vista de datos | No, una exportación solo puede contener datos de una vista de datos | No, cada consulta solo puede hacer referencia a una vista de datos | No, cada consulta solo puede hacer referencia a una vista de datos | No, cada consulta solo puede hacer referencia a una vista de datos | Sí, si el usuario lo solicita |
-| **Número de columnas de dimensión** | Hasta 5 | ? | Hasta 10 | Ilimitado | Hasta 5 | ? | ? | ? |
-| **Número de columnas de métricas** | ? | ? | Hasta 10 | Ilimitado | ? | ? | ? | ? |
+| **Número de columnas de dimensión** | Hasta 5 | ? | Hasta 10 | Sin límite, para [dimensiones admitidas](/help/components/exports/cja-data-feeds/df-components.md#unsupported-dimensions) | Hasta 5 | ? | ? | ? |
+| **Número de columnas de métricas** | ? | ? | Hasta 10 | Ilimitado, para [métricas compatibles](/help/components/exports/cja-data-feeds/df-components.md#unsupported-metrics) | ? | ? | ? | ? |
 | **Segmentación** <br> [Más información](/help/components/segments/seg-overview.md) | Sí | Sí | Sí | Sí, con [limitaciones](/help/components/exports/cja-data-feeds/df-segmentation.md) | Sí | Sí | Sí | Sí |
 | **Métricas calculadas** <br> [Más información](/help/components/calc-metrics/calc-metr-overview.md) | Sí | Sí | Sí, con [limitaciones](/help/analysis-workspace/export/export-cloud.md#calculated-metric-functions-support) | No | Sí | Sí | Sí | Sí |
 | **Campos derivados** <br> [Más información](/help/data-views/derived-fields/derived-fields.md) | Sí | Sí | Sí | Sí | Sí | Sí | Sí | Sí |
-| **Atribución** <br> [Más información](/help/analysis-workspace/attribution/overview.md) | Sí | Limitado | Sí, con [limitaciones](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | No | Sí | Sí | Sí | Sí |
+| **Atribución** <br> [Más información](/help/analysis-workspace/attribution/overview.md) | Sí | Limitado | Sí, con [limitaciones](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | No<p>Se aplica la configuración de persistencia de vista de datos.</p> | Sí | Sí | Sí | Sí |
 | **Envío programado** | Sí | Sí | Sí | Sí | — | — | — | — |
 | **Destinos de envío** | Correo electrónico | Correo electrónico | Amazon S3, Azure RBAC, Azure SAS, GCP | Amazon S3, Azure RBAC, Azure SAS, GCP | — | — | — | — |
 
